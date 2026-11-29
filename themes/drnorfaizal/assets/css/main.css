@@ -643,6 +643,15 @@ nav {
   opacity: 0.95;
 }
 
+.hero p.hero-tagline {
+  font-size: 1.25rem;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  color: var(--cream);
+  margin-bottom: var(--spacing-sm);
+  opacity: 1;
+}
+
 .hero-cta {
   display: flex;
   gap: var(--spacing-md);
@@ -690,6 +699,10 @@ nav {
 
   .hero p {
     font-size: 1.125rem;
+  }
+
+  .hero p.hero-tagline {
+    font-size: 1.05rem;
   }
 
   .hero-content {
