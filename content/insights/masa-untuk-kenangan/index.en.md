@@ -23,7 +23,7 @@ faq_schema:
     answer: "An MRI can suggest what kind of tumour is present, but only tissue examined under the microscope (histopathology) confirms its true grade. High grade glioma needs complete treatment: surgery, chemotherapy and radiotherapy."
 ---
 
-*A young girl, an aggressive brain tumour, and a family who chose to keep going. I almost lost hope. They did not.*
+*A young girl, an aggressive brain tumour, and a family who chose to keep fighting. I almost lost hope. They did not.*
 
 It began with a seizure. Sudden, without warning. The MRI showed a lesion in the left temporal lobe. It did not take up contrast, a sign that usually points to a low grade glioma.
 
@@ -31,13 +31,13 @@ A few months later she had another seizure, and her parents brought her to me. T
 
 Then the pathology came back. High grade glioma. Aggressive. Chemotherapy and radiotherapy had to begin. At the same time, the funding for her treatment stopped.
 
-That was the moment I almost lost hope. Treatment for high grade glioma cannot be done halfway. You go all in, or you stop. I told her parents that truth, all of it, without softening it.
+That was the moment I almost lost hope. Treatment for high grade glioma cannot be done halfway. You go all in, or you stop. I told her parents that truth, all of it, unfiltered.
 
-They did not stop. They sold the car. They sold the jewellery. They kept only what they truly needed. Their daughter kept fighting, and they fought beside her. This is not a story about surgery. This is courage: a child and her parents who know how hard the road ahead is, and keep walking it.
+They made the decision not to stop. They sold the car. They sold the jewellery. They kept only what they truly needed. Their daughter kept fighting, and they fought beside her. This is not a story about surgery. This is courage: a child and her parents who know how hard the road ahead is, and keep walking it.
 
 The latest scan shows the tumour has spread to the right side of the brain. Her mother, her father and I sat in one room. We cried. And we are still fighting. This is the time for making memories, while there is still time.
 
-This family taught me something. The truth hurts, but it heals better than a lie. An honest plan, risks named early, and communication with empathy: that is the ground good treatment stands on.
+This family taught me something. The truth hurts, but it is better than being lied to. An honest plan, risks named early, and communication with empathy: that is the ground good treatment stands on.
 
 Her parents wanted this story shared so that other parents seek care early and do not give up.
 
