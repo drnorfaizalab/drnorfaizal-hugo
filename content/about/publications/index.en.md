@@ -1,5 +1,5 @@
 ---
-title: "Publications | Dr Nor Faizal Ahmad Bahuri"
+title: "Academic Publications | Dr Nor Faizal Ahmad Bahuri"
 description: "Peer-reviewed publications by Dr Nor Faizal Ahmad Bahuri, DPhil (Oxon): neuro-oncology, functional neurosurgery, paediatric neurosurgery, training and digital health."
 type: "page"
 draft: false
