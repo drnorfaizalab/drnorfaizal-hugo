@@ -27,12 +27,11 @@ theme = "drnorfaizal"
   ogImage         = "/images/og-default.jpg"
   ogType          = "website"
   twitterCard     = "summary_large_image"
-  twitterHandle   = "@drnorfaizalab"
 
   # -- Doctor identity (used in schema) --
   doctorName      = "Dr Nor Faizal Ahmad Bahuri"
   doctorTitle     = "Consultant Neurosurgeon & Interventional Pain Specialist"
-  credentials     = "MBBS (Malaya), MS (Universiti Malaya), DPhil (Oxon)"
+  credentials     = "DPhil (Oxon) · MS (Universiti Malaya) · MBBS (Malaya)"
   hospital        = "Tawakkal Specialist Hospital"
   hospitalAddress = "Jalan Pahang Barat, Pekeliling, 53000 Kuala Lumpur, Malaysia"
   bookingURL      = "https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri"
@@ -75,7 +74,7 @@ theme = "drnorfaizal"
   [languages.en]
     languageName = "English"
     weight = 1
-    homePageTitle = "Consultant Neurosurgeon & Pain Specialist | Dr Nor Faizal | Brain - Head - Pain"
+    homePageTitle = "Consultant Neurosurgeon & Pain Specialist | Dr Nor Faizal | Head - Brain - Pain"
 
     [languages.en.params]
       description = "Oxford-trained Consultant Neurosurgeon & Interventional Pain Specialist practising in Kuala Lumpur. Expert in brain tumours, spinal surgery, and chronic pain management."
@@ -115,7 +114,7 @@ theme = "drnorfaizal"
   [languages.ms]
     languageName = "Bahasa"
     weight = 2
-    homePageTitle = "Pakar Runding Bedah Saraf & Intervensi Kesakitan | Dr Nor Faizal | Otak - Kepala - Kesakitan"
+    homePageTitle = "Pakar Runding Bedah Saraf & Intervensi Kesakitan | Dr Nor Faizal | Kepala - Otak - Kesakitan"
 
     [languages.ms.params]
       description = "Pakar Runding Bedah Saraf & Intervensi Kesakitan berkelayakan Oxford, berkhidmat di Kuala Lumpur. Pakar dalam pembedahan tumor otak, tulang belakang, dan pengurusan kesakitan kronik."

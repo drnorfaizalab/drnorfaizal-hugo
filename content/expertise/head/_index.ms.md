@@ -6,7 +6,7 @@ lastmod: 2026-11-25
 draft: false
 
 type: "Kepala"
-weight: 2
+weight: 1
 
 keywords: "pakar sakit kepala, rawatan migrain, neuralgia trigeminal, sakit kepala kronik, sakit muka, pakar bedah saraf Malaysia, neuralgia oksipital, sakit kepala kluster"
 

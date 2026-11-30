@@ -6,7 +6,7 @@ lastmod: 2026-11-25
 draft: false
 
 type: "Otak"
-weight: 1
+weight: 2
 
 # SEO
 keywords: "neuro-onkologi, pakar bedah saraf kanak-kanak, pembedahan tumor otak, meningioma, glioma, medulloblastoma, tumor saraf tunjang, Malaysia, pakar bedah saraf"

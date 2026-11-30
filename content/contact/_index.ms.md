@@ -7,23 +7,26 @@ show_appointment_button: true
 lastmod: 2026-11-25
 ---
 
-# Hubungi Klinik
+# Hubungi Dr Nor Faizal
 
 **Dr Nor Faizal Ahmad Bahuri**
-Pakar Bedah Saraf & Pakar Pengurusan Sakit Intervensional
+Pakar Bedah Otak dan Saraf serta Pakar Pengurusan Kesakitan Intervensi
 
 *Disiplin · Kesederhanaan · Keanggunan*
 
 ---
 
-## Alamat Klinik
+## Di Mana Dr Nor Faizal Menerima Pesakit
 
-**Hospital Pakar Tawakkal**
-Jalan Pahang
+**Hospital Pakar Tawakkal** (klinik utama)
+Jalan Pahang Barat
 Kuala Lumpur
 Wilayah Persekutuan, Malaysia
 
-Hospital Pakar Tawakkal adalah hospital pakar yang kukuh di tengah-tengah Kuala Lumpur, menyediakan perkhidmatan bedah saraf komprehensif, pengimejan diagnostik, dan perkhidmatan onkologi pelbagai disiplin. Hospital ini dilengkapi dengan pengimejan MRI dan CT terkini, teater bedah saraf khusus, dan kemudahan penjagaan rapi.
+**Hospital Pakar Ampang Puteri** (dengan temujanji)
+Ampang, Selangor
+
+Dr Nor Faizal menjalankan klinik bedah saraf dan kesakitan utamanya di Hospital Pakar Tawakkal, Kuala Lumpur. Di sinilah beliau menerima pesakit, membedah dan menjalankan prosedur intervensi kesakitan. Beliau juga menerima pesakit dengan temujanji di Hospital Pakar Ampang Puteri.
 
 ---
 
@@ -47,18 +50,18 @@ Hospital Pakar Tawakkal adalah hospital pakar yang kukuh di tengah-tengah Kuala 
 | Isnin – Jumaat | 9:00 PG – 4:00 PTG | Hospital Pakar Tawakkal |
 | Sabtu | 9:00 PG – 12:00 TGH | Hospital Pakar Tawakkal |
 | Ahad & Cuti Umum | Ditutup | — |
-| Dengan temujanji | Sila hubungi untuk mengatur | Hospital Ampang Puteri |
+| Dengan temujanji | Sila hubungi untuk mengatur | Hospital Pakar Ampang Puteri |
 
 *Waktu klinik mungkin berubah-ubah. Sila hubungi terlebih dahulu untuk mengesahkan ketersediaan, terutama bagi temujanji hari Sabtu.*
 
-Komitmen teater pembedahan dan tugas panggilan kecemasan mungkin kadang-kala mempengaruhi ketersediaan klinik. Pasukan klinik akan memaklumkan sekiranya terdapat sebarang perubahan pada hari temujanji anda.
+Komitmen teater pembedahan dan tugas panggilan kecemasan mungkin kadang-kala mempengaruhi ketersediaan klinik. Pasukan klinik Dr Nor Faizal akan memaklumkan sekiranya terdapat sebarang perubahan pada hari temujanji anda.
 
 ---
 
 ## Cara Sampai ke Klinik
 
 ### Dengan Kereta
-Hospital Pakar Tawakkal terletak di sepanjang Jalan Pahang, salah satu jalan utama Kuala Lumpur, mudah dicapai dari pusat bandar dan lebuh raya utama termasuk MRR2, Lebuhraya DUKE, dan Lebuhraya KL-Karak. Tempat letak kereta berbayar tersedia di dalam kawasan hospital dan kemudahan berbilang tingkat berdekatan.
+Hospital Pakar Tawakkal terletak di Jalan Pahang Barat, berhampiran Jalan Pahang, salah satu jalan utama Kuala Lumpur, mudah dicapai dari pusat bandar dan lebuh raya utama termasuk MRR2, Lebuhraya DUKE, dan Lebuhraya KL-Karak. Tempat letak kereta berbayar tersedia di dalam kawasan hospital dan kemudahan berbilang tingkat berdekatan.
 
 ### Dengan Pengangkutan Awam
 Hospital ini boleh dicapai dari beberapa hab transit Kuala Lumpur. Sambungan LRT dan bas terdekat di sepanjang koridor Jalan Pahang menyediakan akses dari pusat bandar, Chow Kit, dan kawasan sekitarnya. Sila rujuk perancang perjalanan Rapid KL atau Google Maps untuk laluan pengangkutan awam terkini dari lokasi anda.
@@ -70,15 +73,17 @@ Hospital Pakar Tawakkal adalah destinasi yang diiktiraf untuk perkhidmatan Grab,
 
 ## Peta
 
-*(Peta — Hospital Pakar Tawakkal, Jalan Pahang, Kuala Lumpur)*
+Klinik Dr Nor Faizal di Hospital Pakar Tawakkal, Kuala Lumpur.
 
-[Lihat di Google Maps](https://maps.google.com/?q=Tawakkal+Specialist+Hospital+Kuala+Lumpur)
+{{< iframe "https://maps.google.com/maps?q=Dr%20Nor%20Faizal%20Ahmad%20Bahuri%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur&output=embed" >}}
+
+[Buka di Google Maps](https://www.google.com/maps/search/?api=1&query=Dr%20Nor%20Faizal%20Ahmad%20Bahuri%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur)
 
 ---
 
 ## Media Sosial
 
-Dr Nor Faizal mengekalkan kehadiran dalam talian yang profesional bagi tujuan pendidikan kesihatan dan kesedaran awam. Ikuti saluran klinik untuk mendapatkan kemas kini mengenai topik bedah saraf, kandungan pendidikan pesakit, dan berita klinik.
+Dr Nor Faizal mengekalkan kehadiran dalam talian yang profesional bagi tujuan pendidikan kesihatan dan kesedaran awam. Ikuti saluran beliau untuk pendidikan pesakit tentang sakit kepala, tumor otak dan kesakitan kronik.
 
 - **Facebook:** [@drnorfaizalbahuri](https://www.facebook.com/drnorfaizalbahuri)
 - **Instagram:** [@drnorfaizalbahuri](https://www.instagram.com/drnorfaizalbahuri)
@@ -91,7 +96,7 @@ Dr Nor Faizal mengekalkan kehadiran dalam talian yang profesional bagi tujuan pe
 
 ## Pertanyaan Media
 
-Wartawan, editor, dan penerbit media yang memerlukan ulasan pakar dalam bidang bedah saraf, neuro-onkologi, tumor otak, pengurusan sakit intervensional, atau topik berkaitan boleh menghubungi klinik secara terus.
+Wartawan, editor, dan penerbit media yang memerlukan ulasan pakar dalam bidang bedah saraf, neuro-onkologi, tumor otak, pengurusan sakit intervensional, atau topik berkaitan boleh menghubungi Dr Nor Faizal secara terus.
 
 Dr Nor Faizal boleh ditemui untuk temu bual, ulasan pakar, dan sumbangan media dalam bidang kepakaran klinikalnya. Sila hantar pertanyaan media melalui e-mel berserta nama, organisasi, penerbitan atau saluran penyiaran, dan penerangan ringkas mengenai topik atau soalan anda.
 

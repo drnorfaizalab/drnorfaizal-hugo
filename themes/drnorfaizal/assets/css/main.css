@@ -1786,3 +1786,12 @@ html.dark-mode .social-embed-instagram-container {
     font-size: 0.875rem;
   }
 }
+
+/* Credentials line under the hero H1 (Oxford leads) */
+.hero p.hero-credentials {
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: var(--mist);
+  margin-bottom: var(--spacing-sm);
+  opacity: 1;
+}
