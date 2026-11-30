@@ -48,6 +48,8 @@ My doctorate (DPhil) from the **University of Oxford** is a testament to my comm
 * **Master of Surgery (General Surgery)** — Universiti Malaya
 * **MBBS** — Universiti Malaya (UM)
 
+My peer-reviewed papers are listed on the [Publications](/about/publications/) page.
+
 ---
 
 ## Clinical Focus
