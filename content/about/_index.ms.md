@@ -45,6 +45,8 @@ Ijazah kedoktoran (DPhil) saya dari **Universiti Oxford** adalah bukti komitmen 
 * **Master of Surgery (Surgeri Am)** — Universiti Malaya
 * **MBBS** — Universiti Malaya (UM)
 
+Kertas kajian saya yang disemak rakan sejawat disenaraikan di halaman [Penerbitan](/ms/about/publications/).
+
 ---
 
 ## Fokus Klinikal
