@@ -6,7 +6,7 @@ This repo is PUBLIC. Never commit secrets, patient data or `.env`.
 
 ## Brand
 
-- Single source of truth: the FAB Brand Playbook, the files `brand/01` to `brand/07` in the private repo `drnorfaizalab/myAI-profile` (index and rules in `brand/README.md`). It overrides any brand, voice, colour or naming rule anywhere in this repo. The old Google Doc is only a pointer to it; do not use it as a source.
+- Single source of truth: the FAB Brand Playbook, the files `brand/01` to `brand/08` in the private repo `drnorfaizalab/myAI-profile` (index and rules in `brand/README.md`). It overrides any brand, voice, colour or naming rule anywhere in this repo. The old Google Doc is only a pointer to it; do not use it as a source.
 - `tools/brand-context.md` is a read-only snapshot of that Playbook (Gemini tools cannot read the private repo). Every Gemini tool and the editorial skill read it. Never edit it directly and never hardcode brand facts in a tool. To change a brand rule: edit the Playbook in myAI-profile by pull request, then "sync brand" regenerates the snapshot here (`brand/06-gemini-handoff.md`, section 6.3), also by pull request. Never copy MMC or NSR numbers into this public repo.
 
 ## Build
