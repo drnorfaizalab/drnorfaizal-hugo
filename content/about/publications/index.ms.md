@@ -1,5 +1,5 @@
 ---
-title: "Penerbitan | Dr Nor Faizal Ahmad Bahuri"
+title: "Penerbitan Akademik | Dr Nor Faizal Ahmad Bahuri"
 description: "Penerbitan akademik Dr Nor Faizal Ahmad Bahuri, DPhil (Oxon): neuro-onkologi, bedah saraf fungsian, bedah saraf kanak-kanak, latihan dan kesihatan digital."
 type: "page"
 draft: false
