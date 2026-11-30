@@ -1,5 +1,5 @@
 ---
-title: "Media & Penerbitan | Dr Nor Faizal"
+title: "Dalam Media | Dr Nor Faizal"
 description: "Kemunculan media, penerbitan akademik, penglibatan ucapan, dan sumber akhbar untuk Dr Nor Faizal Ahmad Bahuri."
 draft: false
 aliases:

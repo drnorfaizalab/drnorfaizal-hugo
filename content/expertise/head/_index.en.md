@@ -7,7 +7,7 @@ lastmod: 2026-11-25
 draft: false
 
 type: "Head"
-weight: 2
+weight: 1
 medicalCondition: "Chronic Migraine"
 ogImage: "/images/og-head.jpg"
 

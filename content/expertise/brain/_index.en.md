@@ -7,7 +7,7 @@ lastmod: 2026-11-25
 draft: false
 
 type: "Brain"
-weight: 1
+weight: 2
 medicalCondition: "Brain Tumour"
 ogImage: "/images/og-brain.jpg"
 
