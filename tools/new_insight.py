@@ -36,7 +36,7 @@ load_dotenv(HUGO_ROOT / ".env")
 GEMINI_MODEL = "gemini-3.1-pro-preview"
 
 # Brand rules live in tools/brand-context.md, a read-only snapshot of the master
-# FAB Brand Playbook (Google Doc). Never hardcode brand facts here.
+# FAB Brand Playbook (myAI-profile repo, brand/README.md). Never hardcode brand facts here.
 BRAND_CONTEXT = (HUGO_ROOT / "tools" / "brand-context.md").read_text(encoding="utf-8")
 
 DRAFT_TEMPLATE = """\

@@ -25,7 +25,7 @@ config({ path: path.resolve(__dirname, "../.env") });
 const MODEL = "gemini-3.1-pro-preview";
 
 // Brand rules live in tools/brand-context.md, a read-only snapshot of the master
-// FAB Brand Playbook (Google Doc). Never hardcode brand facts here.
+// FAB Brand Playbook (myAI-profile repo, brand/README.md). Never hardcode brand facts here.
 const BRAND = fs.readFileSync(path.resolve(__dirname, "brand-context.md"), "utf-8");
 
 const SYSTEM = `${BRAND}
