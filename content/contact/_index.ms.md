@@ -19,7 +19,9 @@ Pakar Bedah Otak dan Saraf serta Pakar Pengurusan Kesakitan Intervensi
 ## Di Mana Dr Nor Faizal Menerima Pesakit
 
 **Hospital Pakar Tawakkal** (klinik utama)
-Jalan Pahang Barat
+Doctor Suite 1, Aras 5
+1, Jalan Pahang Barat, Pekeliling
+53000
 Kuala Lumpur
 Wilayah Persekutuan, Malaysia
 
@@ -75,9 +77,9 @@ Hospital Pakar Tawakkal adalah destinasi yang diiktiraf untuk perkhidmatan Grab,
 
 Klinik Dr Nor Faizal di Hospital Pakar Tawakkal, Kuala Lumpur.
 
-{{< iframe "https://maps.google.com/maps?q=Dr%20Nor%20Faizal%20Ahmad%20Bahuri%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur&output=embed" >}}
+{{< iframe "https://maps.google.com/maps?q=Dr%20Nor%20Faizal%20Bahuri%20Neurosurgeon%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur&output=embed" >}}
 
-[Buka di Google Maps](https://www.google.com/maps/search/?api=1&query=Dr%20Nor%20Faizal%20Ahmad%20Bahuri%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur)
+[Buka di Google Maps](https://www.google.com/maps?cid=12557850329344733992)
 
 ---
 

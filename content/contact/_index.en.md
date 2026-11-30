@@ -21,7 +21,9 @@ Consultant Neurosurgeon & Interventional Pain Specialist
 ## Where Dr Nor Faizal Sees Patients
 
 **Tawakkal Specialist Hospital** (primary clinic)
-Jalan Pahang Barat
+Doctor Suite 1, Level 5
+1, Jalan Pahang Barat, Pekeliling
+53000
 Kuala Lumpur
 Wilayah Persekutuan, Malaysia
 
@@ -77,9 +79,9 @@ Tawakkal Specialist Hospital is a recognised destination for Grab, AirAsia Ride,
 
 Dr Nor Faizal's clinic at Tawakkal Specialist Hospital, Kuala Lumpur.
 
-{{< iframe "https://maps.google.com/maps?q=Dr%20Nor%20Faizal%20Ahmad%20Bahuri%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur&output=embed" >}}
+{{< iframe "https://maps.google.com/maps?q=Dr%20Nor%20Faizal%20Bahuri%20Neurosurgeon%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur&output=embed" >}}
 
-[Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Dr%20Nor%20Faizal%20Ahmad%20Bahuri%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur)
+[Open in Google Maps](https://www.google.com/maps?cid=12557850329344733992)
 
 ---
 
