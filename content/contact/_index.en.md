@@ -9,7 +9,7 @@ show_appointment_button: true
 lastmod: 2026-11-25
 ---
 
-# Contact the Clinic
+# Contact Dr Nor Faizal
 
 **Dr Nor Faizal Ahmad Bahuri**
 Consultant Neurosurgeon & Interventional Pain Specialist
@@ -18,14 +18,19 @@ Consultant Neurosurgeon & Interventional Pain Specialist
 
 ---
 
-## Clinic Address
+## Where Dr Nor Faizal Sees Patients
 
-**Tawakkal Specialist Hospital**
-Jalan Pahang
+**Tawakkal Specialist Hospital** (primary clinic)
+Doctor Suite 1, Level 5
+1, Jalan Pahang Barat, Pekeliling
+53000
 Kuala Lumpur
 Wilayah Persekutuan, Malaysia
 
-Tawakkal Specialist Hospital is a well-established specialist hospital in the heart of Kuala Lumpur, providing comprehensive neurosurgical, diagnostic imaging, and multidisciplinary oncology services. The hospital is equipped with advanced MRI and CT imaging, dedicated neurosurgical theatres, and intensive care facilities.
+**Ampang Puteri Specialist Hospital** (by appointment)
+Ampang, Selangor
+
+Dr Nor Faizal runs his main neurosurgery and pain clinic at Tawakkal Specialist Hospital in Kuala Lumpur, where he consults, operates and performs interventional pain procedures. He also sees patients by appointment at Ampang Puteri Specialist Hospital.
 
 ---
 
@@ -49,18 +54,18 @@ Tawakkal Specialist Hospital is a well-established specialist hospital in the he
 | Monday – Friday | 9:00 AM – 4:00 PM | Tawakkal Specialist Hospital |
 | Saturday | 9:00 AM – 12:00 PM | Tawakkal Specialist Hospital |
 | Sunday & Public Holidays | Closed | — |
-| By appointment | Please call to arrange | Ampang Puteri Hospital |
+| By appointment | Please call to arrange | Ampang Puteri Specialist Hospital |
 
 *Clinic hours may vary. Please call ahead to confirm availability, particularly for Saturday appointments.*
 
-Operating theatre and on-call commitments may occasionally affect clinic availability. The clinic team will advise if any changes apply on the day of your appointment.
+Operating theatre and on-call commitments may occasionally affect clinic availability. Dr Nor Faizal's clinic team will advise if any changes apply on the day of your appointment.
 
 ---
 
 ## How to Reach the Clinic
 
 ### By Car
-Tawakkal Specialist Hospital is located along Jalan Pahang, one of Kuala Lumpur's major arterials, accessible from the city centre and major expressways including the MRR2, DUKE Highway, and KL-Karak Highway. Paid parking is available within the hospital compound and in adjacent multi-storey facilities.
+Tawakkal Specialist Hospital is located along Jalan Pahang Barat, off Jalan Pahang, one of Kuala Lumpur's major arterials, accessible from the city centre and major expressways including the MRR2, DUKE Highway, and KL-Karak Highway. Paid parking is available within the hospital compound and in adjacent multi-storey facilities.
 
 ### By Public Transport
 The hospital is accessible from several Kuala Lumpur transit hubs. The nearest LRT and bus connections along the Jalan Pahang corridor provide access from the city centre, Chow Kit, and surrounding areas. Please consult the Rapid KL journey planner or Google Maps for the most current public transport routes from your location.
@@ -72,15 +77,17 @@ Tawakkal Specialist Hospital is a recognised destination for Grab, AirAsia Ride,
 
 ## Map
 
-*(Map embed — Tawakkal Specialist Hospital, Jalan Pahang, Kuala Lumpur)*
+Dr Nor Faizal's clinic at Tawakkal Specialist Hospital, Kuala Lumpur.
 
-[View on Google Maps](https://maps.google.com/?q=Tawakkal+Specialist+Hospital+Kuala+Lumpur)
+{{< iframe "https://maps.google.com/maps?q=Dr%20Nor%20Faizal%20Bahuri%20Neurosurgeon%2C%20Tawakkal%20Specialist%20Hospital%2C%20Jalan%20Pahang%20Barat%2C%20Kuala%20Lumpur&output=embed" >}}
+
+[Open in Google Maps](https://www.google.com/maps?cid=12557850329344733992)
 
 ---
 
 ## Social Media
 
-Dr Nor Faizal maintains a professional online presence for the purpose of health education and public awareness. Follow the clinic's channels for updates on neurosurgical topics, patient education content, and clinic news.
+Dr Nor Faizal maintains a professional online presence for the purpose of health education and public awareness. Follow his channels for patient education on headache, brain tumours and chronic pain.
 
 - **Facebook:** [@drnorfaizalbahuri](https://www.facebook.com/drnorfaizalbahuri)
 - **Instagram:** [@drnorfaizalbahuri](https://www.instagram.com/drnorfaizalbahuri)
@@ -93,7 +100,7 @@ Dr Nor Faizal maintains a professional online presence for the purpose of health
 
 ## For Media Enquiries
 
-Journalists, editors, and media producers seeking expert comment on neurosurgery, neurooncology, brain tumours, interventional pain management, or related topics are welcome to contact the clinic directly.
+Journalists, editors, and media producers seeking expert comment on neurosurgery, neurooncology, brain tumours, interventional pain management, or related topics are welcome to contact Dr Nor Faizal directly.
 
 Dr Nor Faizal is available for interviews, expert commentary, and media contributions on matters within his clinical expertise. Please submit media enquiries by email with your name, organisation, publication or broadcast outlet, and a brief description of the topic or question.
 

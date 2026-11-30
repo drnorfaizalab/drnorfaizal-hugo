@@ -1,5 +1,5 @@
 ---
-title: "Dr Nor Faizal Ahmad Bahuri | DPhil (Oxon), MS (UM), MBBS (Malaya)"
+title: "Dr Nor Faizal Ahmad Bahuri | DPhil (Oxon) · MS (Universiti Malaya) · MBBS (Malaya)"
 description: "Pakar Perunding Bedah Saraf dan Pakar Pengurusan Kesakitan Kronik, lulusan Universiti Oxford. Pakar dalam rawatan tumor otak, sakit kepala, dan pengurusan kesakitan kronik di Tawakkal Specialist Hospital, Kuala Lumpur."
 draft: false
 type: "page"
@@ -7,7 +7,7 @@ show_appointment_button: true
 lastmod: 2026-11-25
 ---
 
-## Otak. Kepala. Sakit.
+## Kepala. Otak. Kesakitan.
 
 Di dewan bedah, setiap milimeter adalah sempadan antara harapan dan kehilangan. Itulah dunia yang membentuk jiwa dan disiplin saya sepanjang empat tahun di Universiti Oxford.
 
@@ -15,11 +15,11 @@ Sering kali saya ditanya: ***Mengapa seorang pakar bedah saraf yang merawat tumo
 
 ### Tiga Teras Kepakaran:
 
-1. **Otak:** ***Ketepatan Tanpa Kompromi*** | Di puncak kepakaran saya adalah anatomi otak. Merawat tumor dan kes neuro-onkologi bukan sekadar prosedur teknikal; **ia adalah amanah** untuk memelihara memori, personaliti, dan fungsi yang menjadikan kita manusia. Di sini, kepintaran teknologi bertemu dengan Discipline yang mutlak.
+1. **Kepala:** ***Mengembalikan Kehidupan*** | Sakit kepala kronik dan migrain sering dipandang remeh, namun ia adalah ***"pencuri masa."*** Saya menggunakan lensa bedah saraf untuk melihat di sebalik tabir kesakitan anda — **mencari penyelesaian definitif bagi neuralgia dan migrain yang gagal dirawat oleh ubat-ubatan biasa.**
 
-2. **Kepala:** ***Mengembalikan Kehidupan*** | Sakit kepala kronik dan migrain sering dipandang remeh, namun ia adalah ***"pencuri masa."*** Saya menggunakan lensa bedah saraf untuk melihat di sebalik tabir kesakitan anda — **mencari penyelesaian definitif bagi neuralgia dan migrain yang gagal dirawat oleh ubat-ubatan biasa.**
+2. **Otak:** ***Ketepatan Tanpa Kompromi*** | Di puncak kepakaran saya adalah anatomi otak. Merawat tumor dan kes neuro-onkologi bukan sekadar prosedur teknikal; **ia adalah amanah** untuk memelihara memori, personaliti, dan fungsi yang menjadikan kita manusia. Di sini, kepintaran teknologi bertemu dengan Discipline yang mutlak.
 
-3. **Sakit:** ***Kebebasan Daripada Penderitaan*** | Kesakitan berpanjangan tidak seharusnya menjadi takdir anda. Melalui teknik intervensional invasif minimum, saya menerapkan ketepatan seorang pakar bedah otak untuk merawat sakit tulang belakang dan saraf. Matlamat saya: **menghentikan sakit pada punca asalnya agar anda kembali hidup dengan maruah.**
+3. **Kesakitan:** ***Kebebasan Daripada Penderitaan*** | Kesakitan berpanjangan tidak seharusnya menjadi takdir anda. Melalui teknik intervensional invasif minimum, saya menerapkan ketepatan seorang pakar bedah otak untuk merawat sakit tulang belakang dan saraf. Matlamat saya: **menghentikan sakit pada punca asalnya agar anda kembali hidup dengan maruah.**
 
 ---
 
@@ -49,9 +49,9 @@ Ijazah kedoktoran (DPhil) saya dari **Universiti Oxford** adalah bukti komitmen 
 
 ## Fokus Klinikal
 
-1. **Tumor Otak:** Integrasi teknologi terkini untuk Glioma, Meningioma, dan tumor Pituitari.
+1. **Migrain & Sakit Muka:** Kepakaran khusus dalam Trigeminal Neuralgia dan pembedahan dekompresi vaskular (MVD).
 
-2. **Migrain & Sakit Muka:** Kepakaran khusus dalam Trigeminal Neuralgia dan pembedahan dekompresi vaskular (MVD).
+2. **Tumor Otak:** Integrasi teknologi terkini untuk Glioma, Meningioma, dan tumor Pituitari.
 
 3. **Pengurusan Sakit Kronik:** Penyelesaian moden seperti ***Spinal Cord Stimulation*** dan ***Radiofrequency Ablation*** untuk saraf dan tulang belakang.
 
