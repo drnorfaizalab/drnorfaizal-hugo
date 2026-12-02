@@ -38,6 +38,7 @@
         <ul>
           <li><a href="{{ "/expertise/" | relLangURL }}">{{ if eq .Lang "ms" }}Kepakaran{{ else }}Specialties{{ end }}</a></li>
           <li><a href="{{ "/insights/" | relLangURL }}">{{ if eq .Lang "ms" }}Renungan{{ else }}Insights{{ end }}</a></li>
+          <li><a href="{{ cond (eq .Lang "ms") "/soalan-lazim/" "/faq/" | relLangURL }}">{{ if eq .Lang "ms" }}Sebelum Berjumpa{{ else }}Before You Visit{{ end }}</a></li>
           <li><a href="{{ "/patients/faq/" | relLangURL }}">{{ if eq .Lang "ms" }}Soalan Lazim{{ else }}FAQ{{ end }}</a></li>
           <li><a href="{{ "/patients/symptom-checklist/" | relLangURL }}">{{ if eq .Lang "ms" }}Senarai Gejala{{ else }}Symptom Checklist{{ end }}</a></li>
           <li><a href="https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri" target="_blank" rel="noopener">{{ if eq .Lang "ms" }}Temujanji{{ else }}Appointments{{ end }}</a></li>

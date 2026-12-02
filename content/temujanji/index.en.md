@@ -30,4 +30,6 @@ Two ways to see Dr Nor Faizal at Tawakkal Specialist Hospital, Kuala Lumpur.
 **1. Book online:** [KPJ booking portal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **2. WhatsApp the clinic:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20I%20would%20like%20to%20book%20a%20clinic%20appointment%20with%20Dr%20Nor%20Faizal.)
 
+Not sure what to bring? Read the [patient FAQ]({{< relref "faq" >}}).
+
 Clinic line: [+603-4026 7777](tel:+60340267777) (ext 5099). In an emergency, go to the nearest Emergency Department or call **999**.

@@ -19,6 +19,8 @@ Dua cara untuk berjumpa Dr Nor Faizal di Hospital Pakar Tawakkal, Kuala Lumpur.
 
 Talian klinik: [+603-4026 7777](tel:+60340267777) (sambungan 5099)
 
+Belum pasti apa yang perlu dibawa? Baca [soalan lazim sebelum berjumpa Dr Faizal]({{< relref "faq" >}}).
+
 Untuk kecemasan, pergi terus ke Jabatan Kecemasan terdekat atau hubungi **999**.
 
 ---
