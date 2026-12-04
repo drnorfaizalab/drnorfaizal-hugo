@@ -68,8 +68,9 @@
 {{/* ── 7. ROBOTS ───────────────────────────────────────────────── */}}
 {{ if .Params.noindex }}
 <meta name="robots" content="noindex, nofollow" />
-{{ else if or (in (slice "taxonomy" "term") .Kind) (eq .Kind "404") }}
-{{/* Tag/category listings and 404: thin, near-duplicate pages. Keep out of the index, still pass link equity. */}}
+{{ else if or (eq .Kind "taxonomy") (and (eq .Kind "term") (ne .Data.Plural "categories")) (eq .Kind "404") }}
+{{/* Tag pages, the /categories/ and /tags/ lists, and 404: thin or near-duplicate. Keep out of the index, still pass link equity.
+     Category pages (e.g. /category/brain-tumours/) are topic hubs for Head, Brain, Pain and stay indexable. */}}
 <meta name="robots" content="noindex, follow" />
 {{ else }}
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
