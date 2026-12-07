@@ -1,6 +1,6 @@
 ---
 title: "The hardest leap"
-date: 2026-12-04T12:00:00+08:00
+date: 2026-12-07T17:30:00+08:00
 draft: false
 type: "blog"
 author: "Dr Nor Faizal Ahmad Bahuri"
@@ -45,5 +45,3 @@ AI can help you understand symptoms and prepare questions, but a doctor needs to
 ## Next step
 
 If you have persistent facial pain, bring your questions and [book a consultation]({{< relref "/temujanji" >}}).
-
-*This story is shared with the written permission of both patients.*

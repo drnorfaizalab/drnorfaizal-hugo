@@ -1,6 +1,6 @@
 ---
 title: "Lompatan yang paling susah"
-date: 2026-12-04T12:00:00+08:00
+date: 2026-12-07T17:30:00+08:00
 draft: false
 type: "blog"
 author: "Dr Nor Faizal Ahmad Bahuri"
@@ -45,5 +45,3 @@ AI boleh membantu anda memahami simptom dan menyediakan soalan, tetapi diagnosis
 ## Langkah seterusnya
 
 Jika anda mengalami sakit muka yang berpanjangan, bawa soalan anda dan [buat temu janji konsultasi]({{< relref "/temujanji" >}}).
-
-*Kisah ini dikongsi dengan izin bertulis kedua-dua pesakit.*
