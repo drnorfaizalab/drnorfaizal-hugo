@@ -89,6 +89,8 @@ Sakit tajam, menembak, seperti kejutan elektrik bermula dari pangkal tengkorak d
 ### Sakit Kepala Servikogenik
 Sakit kepala yang dirujuk dari tulang belakang serviks — terutamanya sendi faset serviks atas (C2–C3) dan sendi oksipito-atlantal. Kesakitan biasanya bermula dari leher dan menjalar ke bahagian belakang kepala, verteks, atau bahkan dahi. Sering bertambah teruk dengan pergerakan leher atau postur yang lama.
 
+→ [Panduan penuh: Sakit kepala dari leher](/ms/expertise/neck-headache/)
+
 ### Hipertensi Intrakranial Idiopatik (HII)
 Juga dikenali sebagai pseudotumor serebri — tekanan intrakranial meningkat tanpa lesi jisim, paling biasa pada wanita muda yang berlebihan berat badan. Hadir dengan sakit kepala harian kronik, obscurasi visual, dan tinnitus berdenyut. Kehilangan penglihatan boleh kekal jika tidak dirawat. Memerlukan pengurusan pakar dan, dalam kes teruk, lencongan CSF pembedahan (shunting).
 

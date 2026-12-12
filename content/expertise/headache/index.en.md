@@ -89,6 +89,8 @@ Sharp, shooting, electric-shock pain starting at the base of the skull and radia
 ### Cervicogenic Headache
 Headache referred from the cervical spine — particularly the upper cervical facet joints (C2–C3) and the occipito-atlantal joint. Pain typically starts at the neck and radiates to the occiput, vertex, or even the forehead. Often worse with neck movement or sustained postures.
 
+→ [Full guide: Headache that starts in the neck](/expertise/neck-headache/)
+
 ### Idiopathic Intracranial Hypertension (IIH)
 Also known as pseudotumour cerebri — raised intracranial pressure without a mass lesion, most commonly in young overweight women. Presents with chronic daily headache, visual obscurations, and pulsatile tinnitus. Visual loss can be permanent if untreated. Requires specialist management and, in severe cases, surgical CSF diversion (shunting).
 
