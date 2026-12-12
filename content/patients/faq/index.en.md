@@ -133,7 +133,7 @@ A **craniotomy** involves the temporary removal of a section of the skull to acc
 
 Interventional pain management refers to a range of minimally invasive procedures designed to diagnose and treat pain conditions that have not responded adequately to medications, physiotherapy, or other conservative measures. These procedures target specific pain pathways — nerves, joints, or spinal structures — to interrupt pain signals at their source.
 
-Dr Nor Faizal’s pain practice leverages his neurosurgical expertise to offer procedures that go beyond the capabilities of general pain physicians. His interventional repertoire includes epidural steroid injections, nerve root blocks, facet joint injections, radiofrequency ablation, spinal cord stimulation, and intrathecal drug delivery systems.
+Dr Nor Faizal’s pain practice draws on his neurosurgical training. His interventional repertoire includes epidural steroid injections, nerve root blocks, facet joint injections, radiofrequency ablation, spinal cord stimulation, and intrathecal drug delivery systems.
 
 ---
 

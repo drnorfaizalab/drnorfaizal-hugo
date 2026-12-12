@@ -194,7 +194,7 @@
     { "@type": "CollegeOrUniversity", "name": "Universiti Malaya" }
   ],
   "knowsLanguage": ["en", "ms"],
-  "knowsAbout": ["Neurosurgery", "Neuro-oncology", "Brain tumour", "Glioma", "Glioblastoma", "Meningioma", "Paediatric brain tumour", "Cerebral arteriovenous malformation", "Cranioplasty", "Head injury", "Chronic migraine", "Trigeminal neuralgia", "Microvascular decompression", "Interventional pain management", "Spinal cord stimulation", "Nerve impingement", "Chronic back pain"],
+  "knowsAbout": ["Neurosurgery", "Neuro-oncology", "Brain tumour", "Glioma", "Glioblastoma", "Meningioma", "Paediatric brain tumour", "Cerebral arteriovenous malformation", "Cranioplasty", "Head injury", "Chronic migraine", "Trigeminal neuralgia", "Occipital neuralgia", "Cervicogenic headache", "Microvascular decompression", "Interventional pain management", "Spinal cord stimulation", "Nerve impingement", "Chronic back pain"],
   "sameAs": [
     "https://www.linkedin.com/in/drnorfaizalbahuri/",
     "https://www.instagram.com/drnorfaizalbahuri/",
@@ -258,10 +258,19 @@
   "lastReviewed": "{{ .Lastmod.Format "2006-01-02" }}",
   "author": { "@id": "https://drnorfaizal.com/#person" },
   "reviewedBy": { "@id": "https://drnorfaizal.com/#person" },
+  {{- $conds := .Params.medicalCondition | default .Title }}
+  {{- if reflect.IsSlice $conds }}
+  "about": [
+    {{- range $i, $c := $conds }}{{ if $i }},{{ end }}
+    { "@type": "MedicalCondition", "name": {{ $c | jsonify | safeJS }} }
+    {{- end }}
+  ],
+  {{- else }}
   "about": {
     "@type": "MedicalCondition",
-    "name": "{{ .Params.medicalCondition | default .Title }}"
+    "name": "{{ $conds }}"
   },
+  {{- end }}
   "specialty": "Neurological Surgery",
   "speakable": {
     "@type": "SpeakableSpecification",

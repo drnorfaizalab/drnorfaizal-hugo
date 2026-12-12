@@ -38,7 +38,7 @@ lastmod: 2026-11-25
 
 Headache is the most common neurological complaint in the world. It is also one of the most under-evaluated. Every day, patients are handed painkillers for headaches that deserve a proper diagnosis — and occasionally, those headaches have causes that matter.
 
-As a neurosurgeon with additional training in interventional pain management, I occupy an unusual position in headache care. I can investigate a headache the way a neurosurgeon must — ruling out structural causes that other specialists cannot treat — and I can manage refractory headache with interventional techniques that go beyond what a GP or neurologist typically offers.
+As a neurosurgeon with additional training in interventional pain management, I look at headache from two angles. I investigate it the way a neurosurgeon must, ruling out a structural cause that may need surgery, and I can add interventional techniques for refractory headache, working alongside the GP or neurologist who knows the patient.
 
 This page is for patients who want to understand their headache, not just suppress it.
 
@@ -88,6 +88,8 @@ Sharp, shooting, electric-shock pain starting at the base of the skull and radia
 
 ### Cervicogenic Headache
 Headache referred from the cervical spine — particularly the upper cervical facet joints (C2–C3) and the occipito-atlantal joint. Pain typically starts at the neck and radiates to the occiput, vertex, or even the forehead. Often worse with neck movement or sustained postures.
+
+→ [Full guide: Headache that starts in the neck](/expertise/neck-headache/)
 
 ### Idiopathic Intracranial Hypertension (IIH)
 Also known as pseudotumour cerebri — raised intracranial pressure without a mass lesion, most commonly in young overweight women. Presents with chronic daily headache, visual obscurations, and pulsatile tinnitus. Visual loss can be permanent if untreated. Requires specialist management and, in severe cases, surgical CSF diversion (shunting).

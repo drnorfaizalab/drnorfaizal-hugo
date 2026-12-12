@@ -46,7 +46,7 @@ Most patients with chronic headache have already seen a GP. Many have seen a neu
 
 That is the point at which a neurosurgeon's perspective changes everything.
 
-A neurosurgeon understands the anatomy of headache from the inside — the nerve roots, the vasculature, the posterior fossa, the craniocervical junction. And unlike a neurologist, a neurosurgeon can act on that understanding: with a nerve block, a radiofrequency procedure, a neuromodulation implant, or an operation.
+A neurosurgeon understands the anatomy of headache from the inside — the nerve roots, the vasculature, the posterior fossa, the craniocervical junction. And a neurosurgeon can act on that understanding, alongside the neurologist's care: with a nerve block, a radiofrequency procedure, a neuromodulation implant, or an operation.
 
 The full clinical spectrum — from a first consultation through to surgical intervention — is available within a single specialist relationship. No sequential referrals. No being passed between specialties. One clinician who holds the whole picture.
 
@@ -67,9 +67,7 @@ A correct diagnosis is not a minor step. It determines everything that follows.
 
 ### Tier 2 — Interventional
 
-This is where the practice separates from every neurology clinic in Kuala Lumpur.
-
-A neurologist prescribes. A neurosurgeon with interventional pain training **does**.
+When medication alone is not enough, a targeted procedure can help. This step works alongside the care your GP or neurologist already provides; it does not replace it.
 
 Available procedures — performed in clinic, no hospital admission required:
 
