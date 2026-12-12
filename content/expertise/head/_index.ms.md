@@ -35,7 +35,7 @@ Kebanyakan pesakit dengan sakit kepala kronik sudah pernah berjumpa doktor kelua
 
 Itulah titik di mana perspektif pakar bedah saraf mengubah segalanya.
 
-Seorang pakar bedah saraf memahami anatomi sakit kepala dari dalam — akar saraf, vaskulator, fossa posterior, simpang kraniserviks. Dan berbeza daripada pakar neurologi, pakar bedah saraf boleh bertindak berdasarkan pemahaman tersebut: dengan blok saraf, prosedur frekuensi radio, implan neuromodulasi, atau pembedahan.
+Seorang pakar bedah saraf memahami anatomi sakit kepala dari dalam — akar saraf, vaskulator, fossa posterior, simpang kraniserviks. Dan pakar bedah saraf boleh bertindak berdasarkan pemahaman tersebut, melengkapi rawatan pakar neurologi: dengan blok saraf, prosedur frekuensi radio, implan neuromodulasi, atau pembedahan.
 
 Spektrum klinikal penuh — dari perundingan pertama hingga intervensi pembedahan — tersedia dalam satu hubungan pakar tunggal. Tiada rujukan berurutan. Tiada perpindahan antara kepakaran. Satu pakar klinikal yang memegang gambaran penuh.
 
@@ -56,9 +56,7 @@ Diagnosis yang betul bukan langkah kecil. Ia menentukan segala-galanya yang meng
 
 ### Peringkat 2 — Intervensional
 
-Di sinilah amalan ini berbeza daripada setiap klinik neurologi di Kuala Lumpur.
-
-Seorang pakar neurologi menetapkan ubat. Pakar bedah saraf dengan latihan sakit intervensional **melakukan**.
+Apabila ubat sahaja tidak mencukupi, prosedur bersasar boleh membantu. Langkah ini melengkapi rawatan oleh doktor am atau pakar neurologi anda, bukan menggantikannya.
 
 Prosedur yang tersedia — dilakukan di klinik, tiada kemasukan hospital diperlukan:
 

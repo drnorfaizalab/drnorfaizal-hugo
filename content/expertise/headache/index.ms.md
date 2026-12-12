@@ -38,7 +38,7 @@ lastmod: 2026-11-25
 
 Sakit kepala adalah aduan neurologi yang paling biasa di dunia. Ia juga merupakan salah satu yang paling kurang dinilai dengan betul. Setiap hari, pesakit diberi ubat tahan sakit untuk sakit kepala yang sewajarnya mendapat diagnosis yang tepat — dan kadang-kala, sakit kepala tersebut mempunyai punca yang perlu diberi perhatian serius.
 
-Sebagai pakar bedah saraf dengan latihan tambahan dalam pengurusan kesakitan intervensional, saya menempati kedudukan yang unik dalam penjagaan sakit kepala. Saya boleh menyiasat sakit kepala seperti yang diperlukan oleh seorang pakar bedah saraf — mengeluarkan punca struktur yang tidak boleh dirawat oleh pakar lain — dan saya boleh menguruskan sakit kepala yang tidak bertindak balas dengan teknik intervensional yang melampaui apa yang biasanya ditawarkan oleh doktor am atau pakar neurologi.
+Sebagai pakar bedah saraf dengan latihan tambahan dalam pengurusan kesakitan intervensional, saya menilai sakit kepala dari dua sudut. Saya menyiasatnya seperti yang perlu dilakukan oleh pakar bedah saraf, untuk memastikan tiada punca struktur yang mungkin memerlukan pembedahan, dan saya boleh menambah teknik intervensi untuk sakit kepala yang sukar dirawat, bersama doktor am atau pakar neurologi yang mengenali pesakit.
 
 Halaman ini adalah untuk pesakit yang ingin memahami sakit kepala mereka, bukan sekadar menekannya.
 
