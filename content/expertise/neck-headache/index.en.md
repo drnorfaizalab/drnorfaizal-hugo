@@ -33,7 +33,8 @@ faq_schema:
     answer: "A diagnostic block is a small injection of local anaesthetic around a specific nerve or joint in the neck or at the back of the head. If the headache goes away for the duration of the anaesthetic, that structure is the source. Abolition of the headache after a diagnostic block is one of the international ICHD-3 criteria for cervicogenic headache, and temporary relief after an occipital nerve block is a criterion for occipital neuralgia. If the block does not help, the diagnosis is reconsidered."
   - question: "When are headache and neck pain an emergency?"
     answer: "Go to the emergency department for a sudden headache that is the worst you have ever had; headache and neck pain after an accident, fall or forceful neck manipulation; headache with fever and a stiff neck; or headache with weakness, numbness, severe dizziness, double vision, slurred speech or difficulty swallowing. These are not features of an ordinary neck headache and need urgent assessment."
-lastmod: 2026-12-12
+lastmod: 2026-12-13
+reviewed: 2026-12-12
 ---
 
 # Headache That Starts in the Neck
@@ -164,6 +165,14 @@ If your headache starts in the neck and has not settled with first-line treatmen
 **Call the clinic:** +603-4026 7777 ext 5099
 
 *Tawakkal Specialist Hospital, Jalan Pahang Barat, Kuala Lumpur · Ampang Puteri Specialist Hospital*
+
+
+## Sources
+
+The guidelines and trials behind the medical facts on this page.
+
+1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1–211. [doi:10.1177/0333102417738202](https://doi.org/10.1177/0333102417738202)
+2. Blumenfeld A, et al. Expert consensus recommendations for the performance of peripheral nerve blocks for headaches (American Headache Society). *Headache*. 2013;53(3):437–446. [doi:10.1111/head.12053](https://doi.org/10.1111/head.12053)
 
 ---
 

@@ -33,7 +33,8 @@ faq_schema:
     answer: "Blok saraf ialah suntikan bius setempat pada saraf atau sendi tertentu di leher atau belakang kepala. Jika sakit kepala hilang buat sementara selepas suntikan, ia menunjukkan struktur itulah sumber sakit. Ini salah satu kriteria antarabangsa (ICHD-3) untuk mengesahkan sakit kepala servikogenik dan neuralgia oksipital. Jika ia tidak membantu, diagnosis perlu difikirkan semula."
   - question: "Bilakah sakit kepala dan sakit leher perlu ke kecemasan?"
     answer: "Pergi ke kecemasan jika sakit kepala datang tiba-tiba dan paling teruk pernah dialami, sakit kepala dan leher selepas kemalangan, jatuh atau urutan leher yang kuat, sakit kepala dengan demam dan leher kaku, atau sakit kepala dengan kelemahan, kebas, pening teruk, penglihatan berganda, pertuturan pelat atau sukar menelan. Ini bukan sakit kepala dari leher biasa dan memerlukan penilaian segera."
-lastmod: 2026-12-12
+lastmod: 2026-12-13
+reviewed: 2026-12-12
 ---
 
 # Sakit Kepala Yang Bermula Dari Leher
@@ -164,6 +165,14 @@ Jika sakit kepala anda bermula di leher dan tidak reda dengan rawatan asas, bawa
 **Hubungi klinik:** +603-4026 7777 samb. 5099
 
 *Tawakkal Specialist Hospital, Jalan Pahang Barat, Kuala Lumpur · Ampang Puteri Specialist Hospital*
+
+
+## Rujukan
+
+Garis panduan dan kajian di sebalik fakta perubatan di halaman ini.
+
+1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1–211. [doi:10.1177/0333102417738202](https://doi.org/10.1177/0333102417738202)
+2. Blumenfeld A, et al. Expert consensus recommendations for the performance of peripheral nerve blocks for headaches (American Headache Society). *Headache*. 2013;53(3):437–446. [doi:10.1111/head.12053](https://doi.org/10.1111/head.12053)
 
 ---
 

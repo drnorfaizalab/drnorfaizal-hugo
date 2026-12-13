@@ -10,6 +10,7 @@
         {{ if eq .Lang "ms" }}Oleh{{ else }}By{{ end }} <a href="{{ "about/" | relLangURL }}" rel="author">Dr Nor Faizal Ahmad Bahuri</a>, {{ if eq .Lang "ms" }}Pakar Perunding Bedah Saraf{{ else }}Consultant Neurosurgeon{{ end }} ·
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
         {{ if .Lastmod }}· {{ if eq .Lang "ms" }}Dikemaskini{{ else }}Updated{{ end }} {{ .Lastmod.Format "2 January 2006" }}{{ end }}
+        {{ with .Params.reviewed }}{{ $r := time.AsTime . }}<br>{{ if eq $.Lang "ms" }}Disemak secara klinikal oleh Dr Nor Faizal Ahmad Bahuri pada{{ else }}Medically reviewed by Dr Nor Faizal Ahmad Bahuri on{{ end }} <time datetime="{{ $r.Format "2006-01-02" }}">{{ $r.Format "2 January 2006" }}</time>{{ end }}
       </p>
       {{ end }}
     </header>

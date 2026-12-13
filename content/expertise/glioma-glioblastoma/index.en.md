@@ -13,7 +13,7 @@ medicalCondition: "Glioma"
 ogImage: "/images/og-brain.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 ---
 
 # Glioma & Glioblastoma: Treatment in Malaysia
@@ -132,6 +132,15 @@ If you or a family member has been diagnosed with a glioma — or has symptoms t
 **WhatsApp the clinic:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20I%20would%20like%20a%20consultation%20regarding%20glioma.)
 **Book online:** [Tawakkal Appointment Portal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **Call the clinic:** +603-4026 7777 ext 5099
+
+
+## Sources
+
+The guidelines and trials behind the medical facts on this page.
+
+1. Louis DN, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. *Neuro-Oncology*. 2021;23(8):1231–1251. [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)
+2. Weller M, et al. EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood. *Nat Rev Clin Oncol*. 2021;18(3):170–186. [doi:10.1038/s41571-020-00447-z](https://doi.org/10.1038/s41571-020-00447-z)
+3. Stupp R, et al. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. *N Engl J Med*. 2005;352(10):987–996. [doi:10.1056/NEJMoa043330](https://doi.org/10.1056/NEJMoa043330)
 
 ---
 *Educational purposes only. Treatment decisions require direct consultation with a qualified neurosurgeon following review of your specific imaging and molecular data.*

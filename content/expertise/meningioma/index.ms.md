@@ -12,7 +12,7 @@ medicalCondition: "Meningioma"
 ogImage: "/images/og-brain.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 faq_schema:
   - question: "Saya ada meningioma 2 cm yang ditemui secara tidak sengaja. GP saya mahu bedah segera. Adakah itu betul?"
     answer: "Tidak semestinya. Meningioma kecil tanpa simptom pada orang dewasa yang sihat selalunya selamat untuk dipantau dengan MRI setiap 6 bulan untuk tahun pertama, kemudian setiap tahun jika stabil. Keputusan bergantung pada umur, kesihatan, lokasi tumor, dan kadar pertumbuhannya. Saya perlu menyemak imbasan anda sebelum mengesyorkan pembedahan."
@@ -146,6 +146,14 @@ Kedekatan dengan sinus kavernosus, sinus sagital superior, atau salur darah sere
 **WhatsApp klinik:** [+6011-3723 5061](https://wa.me/601137235061?text=Salam%2C%20saya%20ingin%20mendapatkan%20konsultasi%20mengenai%20meningioma.)
 **Tempah dalam talian:** [Portal Temujanji Tawakkal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **Hubungi klinik:** +603-4026 7777 samb. 5099
+
+
+## Rujukan
+
+Garis panduan dan kajian di sebalik fakta perubatan di halaman ini.
+
+1. Louis DN, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. *Neuro-Oncology*. 2021;23(8):1231–1251. [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)
+2. Goldbrunner R, et al. EANO guideline on the diagnosis and management of meningiomas. *Neuro-Oncology*. 2021;23(11):1821–1834. [doi:10.1093/neuonc/noab150](https://doi.org/10.1093/neuonc/noab150)
 
 ---
 *Untuk tujuan pendidikan sahaja. Keputusan rawatan memerlukan konsultasi secara langsung dengan pakar bedah neuro yang bertauliah.*

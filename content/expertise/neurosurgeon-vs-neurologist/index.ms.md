@@ -12,7 +12,7 @@ keywords:
 ogImage: "/images/og-expertise.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 ---
 
 # Pakar Bedah Saraf vs Pakar Neurologi: Doktor Mana Yang Anda Perlukan?
@@ -74,7 +74,7 @@ Banyak keadaan berada di sempadan kedua-dua bidang ini. Seorang pesakit dengan t
 
 Seorang pesakit dengan trigeminal neuralgia yang berkaitan dengan MS memerlukan pakar neurologi untuk pengurusan MS *dan* pakar bedah saraf untuk rawatan kesakitan.
 
-Praktis saya berada di persimpangan ini. Saya menguruskan gangguan sakit kepala dan migrain yang telah gagal dengan rawatan neurologi standard — dengan menawarkan pilihan intervensi (sekatan saraf, ablasi frekuensi radio, neuromodulasi pembedahan) yang tidak dapat disediakan oleh pakar neurologi.
+Praktis saya berada di persimpangan ini. Saya menguruskan gangguan sakit kepala dan migrain yang telah gagal dengan rawatan neurologi standard — dengan menawarkan pilihan intervensi seperti sekatan saraf, ablasi frekuensi radio dan neuromodulasi pembedahan, bersama pakar neurologi pesakit.
 
 ---
 

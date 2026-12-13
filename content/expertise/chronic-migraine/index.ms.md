@@ -14,7 +14,7 @@ medicalCondition: "Migrain Kronik"
 ogImage: "/images/og-head.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 faq_schema:
   - question: "Saya telah mencuba empat jenis ubat pencegahan. Adakah pilihan saya sudah habis?"
     answer: "Tidak. Antibodi CGRP, Botox, dan prosedur intervensi — sekatan saraf, RFA — adalah kategori rawatan berasingan yang berfungsi melalui mekanisme yang berbeza. Kebanyakan pesakit yang gagal dengan ubat pencegahan oral masih belum mencuba semua pilihan ini."
@@ -23,14 +23,14 @@ faq_schema:
   - question: "Berapa lama kesan ablasi radiofrekuensi untuk migrain bertahan?"
     answer: "Biasanya 6–18 bulan. Prosedur ini boleh diulang apabila simptom kembali. Selepas beberapa kitaran rawatan, ramai pesakit mendapati selang masa antara prosedur menjadi lebih panjang."
   - question: "Bolehkah pakar bedah neuro merawat migrain, atau patutkah saya berjumpa pakar neurologi?"
-    answer: "Pakar bedah neuro dan pakar neurologi kedua-duanya menguruskan gangguan sakit kepala. Kelebihan khusus saya ialah keupayaan untuk menawarkan rangkaian rawatan penuh — daripada preskripsi antibodi CGRP hingga melakukan sekatan saraf, RFA, dan neuromodulasi pembedahan — semuanya dalam satu hubungan klinikal yang sama."
+    answer: "Pakar bedah neuro dan pakar neurologi kedua-duanya menguruskan gangguan sakit kepala. Di klinik saya, rangkaian rawatan penuh boleh diberikan, daripada antibodi CGRP hingga sekatan saraf, RFA dan neuromodulasi pembedahan, dalam satu hubungan klinikal yang sama."
 ---
 
 # Rawatan Migrain Kronik di Kuala Lumpur
 
 **Ringkasnya:** Migrain kronik bermaksud sakit kepala 15 hari atau lebih sebulan selama lebih 3 bulan, dengan sekurang-kurangnya 8 hari mempunyai ciri migrain (kriteria International Headache Society). Rawatan lini pertama ialah ubat-ubatan: ubat pencegahan dan mengelakkan sakit kepala akibat penggunaan ubat berlebihan. Apabila ubat gagal, pilihan intervensi seperti blok saraf dan ablasi radiofrekuensi, serta pembedahan bagi kes terpilih, boleh mengurangkan serangan. Dr Nor Faizal Ahmad Bahuri, pakar bedah saraf dan pakar kesakitan intervensi di Kuala Lumpur, merawat migrain yang tidak bertindak balas terhadap ubat.
 
-Kebanyakan doktor merawat migrain dengan ubat-ubatan. Sebagai seorang pakar bedah neuro yang juga telah dilatih secara khusus dalam pengurusan sakit intervensi di Universiti Malaya, pendekatan saya terhadap migrain merangkumi kedua-dua aspek — perubatan dan pembedahan — yang bermakna saya boleh menawarkan pilihan rawatan yang tidak dapat diberikan oleh kebanyakan pakar neurologi.
+Ubat ialah asas rawatan migrain. Sebagai pakar bedah neuro yang juga dilatih secara khusus dalam pengurusan sakit intervensi di Universiti Malaya, saya mendekati migrain dari dua arah, perubatan dan intervensi. Jadi, langkah seterusnya sudah tersedia apabila ubat sahaja tidak mencukupi.
 
 Jika anda telah bertahun-tahun mengambil ubat-ubatan pencegahan tetapi masih kerap diserang migrain, halaman ini adalah untuk anda.
 
@@ -146,7 +146,7 @@ Perlindungan berbeza mengikut polisi dan syarikat insurans. Saya boleh menyediak
 Biasanya 6–18 bulan. Prosedur ini boleh diulang apabila simptom kembali. Selepas beberapa kitaran rawatan, ramai pesakit mendapati selang masa antara prosedur menjadi lebih panjang.
 
 **S: Bolehkah pakar bedah neuro merawat migrain, atau patutkah saya berjumpa pakar neurologi?**
-Pakar bedah neuro dan pakar neurologi kedua-duanya menguruskan gangguan sakit kepala. Kelebihan khusus saya ialah keupayaan untuk menawarkan rangkaian rawatan penuh — daripada preskripsi antibodi CGRP hingga melakukan sekatan saraf, RFA, dan neuromodulasi pembedahan — semuanya dalam satu hubungan klinikal yang sama.
+Pakar bedah neuro dan pakar neurologi kedua-duanya menguruskan gangguan sakit kepala. Di klinik saya, rangkaian rawatan penuh boleh diberikan, daripada antibodi CGRP hingga sekatan saraf, RFA dan neuromodulasi pembedahan, dalam satu hubungan klinikal yang sama.
 
 ---
 
@@ -157,6 +157,15 @@ Sila bawa diari sakit kepala anda (walaupun nota ringkas di telefon anda), senar
 **WhatsApp klinik:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20saya%20berminat%20untuk%20mendapatkan%20konsultasi%20berkenaan%20migrain%20kronik.)
 **Tempah dalam talian:** [Portal Temujanji Tawakkal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **Hubungi klinik:** +603-4026 7777 samb. 5099
+
+
+## Rujukan
+
+Garis panduan dan kajian di sebalik fakta perubatan di halaman ini.
+
+1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1–211. [doi:10.1177/0333102417738202](https://doi.org/10.1177/0333102417738202)
+2. Dodick DW, et al. OnabotulinumtoxinA for treatment of chronic migraine: pooled results from the PREEMPT clinical program. *Headache*. 2010;50(6):921–936. [doi:10.1111/j.1526-4610.2010.01678.x](https://doi.org/10.1111/j.1526-4610.2010.01678.x)
+3. Blumenfeld A, et al. Expert consensus recommendations for the performance of peripheral nerve blocks for headaches (American Headache Society). *Headache*. 2013;53(3):437–446. [doi:10.1111/head.12053](https://doi.org/10.1111/head.12053)
 
 ---
 *Untuk tujuan pendidikan sahaja. Semua keputusan rawatan memerlukan konsultasi klinikal secara langsung.*
