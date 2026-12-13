@@ -55,7 +55,7 @@ Kertas kajian saya yang disemak rakan sejawat disenaraikan di halaman [Penerbita
 
 2. **Tumor Otak:** Integrasi teknologi terkini untuk Glioma, Meningioma, dan tumor Pituitari.
 
-3. **Pengurusan Sakit Kronik:** Penyelesaian moden seperti ***Spinal Cord Stimulation*** dan ***Radiofrequency Ablation*** untuk saraf dan tulang belakang.
+3. **Pengurusan Sakit Kronik:** Penyelesaian moden seperti ***Radiofrequency Ablation*** dan blok saraf berpandukan imej untuk saraf dan tulang belakang.
 
 ---
 

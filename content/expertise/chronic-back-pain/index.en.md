@@ -78,6 +78,18 @@ I perform lumbar, thoracic, and cervical medial branch RFA, as well as lateral b
 ### Epidural Steroid Injection (ESI)
 Transforaminal or interlaminar delivery of corticosteroid to reduce perineural inflammation in radiculopathy. Excellent short-term relief in acute disc herniation; less effective for chronic degenerative stenosis.
 
+### Intrathecal Drug Delivery (Pain Pump)
+For patients with refractory cancer pain or severe neuropathic pain not controlled by systemic opioids, an intrathecal pump delivers medication directly to the cerebrospinal fluid at a fraction of the oral dose. Dramatically reduces systemic side effects.
+
+### Nerve Block and Diagnostic Injections
+Targeted local anaesthetic blocks to identify pain generators, provide short-term relief, and guide longer-term treatment decisions.
+
+---
+
+## Another Evidence-Based Option
+
+Spinal cord stimulation is not part of my current practice at Tawakkal. It is described here because it is part of the evidence for failed back surgery syndrome.
+
 ### Spinal Cord Stimulation (SCS)
 A small pulse generator (similar to a pacemaker) is implanted under the skin. Thin leads are placed in the epidural space, delivering electrical impulses that modulate pain signalling at the spinal cord level.
 
@@ -86,14 +98,6 @@ A small pulse generator (similar to a pacemaker) is implanted under the skin. Th
 **Trial period:** A 5–7 day trial with external generator precedes permanent implant. If ≥50% pain reduction is achieved, permanent implant follows.
 
 **Results:** In the main randomised trial (100 patients with FBSS), 48% of those given SCS achieved at least 50% leg-pain relief at 6 months, against 9% on medical management alone. SCS also improved function and quality of life. About a third had a device-related complication within a year, so careful selection and follow-up matter.<sup>[3](#sources)</sup> NICE recommends SCS for selected patients with neuropathic pain.<sup>[4](#sources)</sup>
-
-### Intrathecal Drug Delivery (Pain Pump)
-For patients with refractory cancer pain or severe neuropathic pain not controlled by systemic opioids, an intrathecal pump delivers medication directly to the cerebrospinal fluid at a fraction of the oral dose. Dramatically reduces systemic side effects.
-
-### Nerve Block and Diagnostic Injections
-Targeted local anaesthetic blocks to identify pain generators, provide short-term relief, and guide longer-term treatment decisions.
-
----
 
 ## The Difference Between a Neurosurgeon Pain Specialist and a Pain Anaesthetist
 

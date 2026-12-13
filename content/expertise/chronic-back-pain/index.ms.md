@@ -78,6 +78,18 @@ Saya melakukan RFA cabang medial untuk lumbar, torasik, dan servikal, serta RFA 
 ### Suntikan Steroid Epidural (Epidural Steroid Injection, ESI)
 Penyampaian kortikosteroid secara transforaminal atau interlaminar untuk mengurangkan keradangan perineural dalam radikulopati. Memberi kelegaan jangka pendek yang sangat baik untuk kes cakera tergelincir (disc herniation) akut; kurang berkesan untuk stenosis degeneratif kronik.
 
+### Terapi Ubat Intratekal (Pam Kesakitan)
+Bagi pesakit dengan sakit kanser yang sukar dirawat atau sakit neuropatik teruk yang tidak dapat dikawal oleh opioid sistemik, pam intratekal menghantar ubat terus ke cecair serebrospinal pada pecahan dos oral. Ini mengurangkan kesan sampingan sistemik secara dramatik.
+
+### Blok Saraf dan Suntikan Diagnostik
+Blok anestetik setempat yang disasarkan untuk mengenal pasti punca kesakitan, memberikan kelegaan jangka pendek, dan membimbing keputusan rawatan jangka panjang.
+
+---
+
+## Satu Lagi Pilihan Berasaskan Bukti
+
+Stimulasi saraf tunjang bukan sebahagian daripada amalan semasa saya di Tawakkal. Ia diterangkan di sini kerana ia termasuk dalam bukti rawatan sindrom kegagalan pembedahan belakang.
+
 ### Stimulasi Saraf Tunjang (Spinal Cord Stimulation, SCS)
 Penjana denyut kecil (serupa dengan perentak jantung) diimplan di bawah kulit. Wayar nipis diletakkan di ruang epidural, menghantar denyutan elektrik yang mengubah suai isyarat sakit di peringkat saraf tunjang.
 
@@ -86,14 +98,6 @@ Penjana denyut kecil (serupa dengan perentak jantung) diimplan di bawah kulit. W
 **Tempoh percubaan:** Percubaan selama 5–7 hari dengan penjana luaran mendahului implan kekal. Jika pengurangan sakit ≥50% dicapai, implan kekal akan dilakukan.
 
 **Hasil:** Dalam kajian rawak utama (100 pesakit FBSS), 48% pesakit yang menerima SCS mencapai sekurang-kurangnya 50% kelegaan sakit kaki pada bulan ke-6, berbanding 9% dengan rawatan ubat sahaja. SCS juga memperbaiki fungsi dan kualiti hidup. Kira-kira satu pertiga mengalami komplikasi berkaitan peranti dalam tempoh setahun, jadi pemilihan pesakit dan susulan yang teliti adalah penting.<sup>[3](#rujukan)</sup> NICE mengesyorkan SCS untuk pesakit terpilih dengan sakit neuropatik.<sup>[4](#rujukan)</sup>
-
-### Terapi Ubat Intratekal (Pam Kesakitan)
-Bagi pesakit dengan sakit kanser yang sukar dirawat atau sakit neuropatik teruk yang tidak dapat dikawal oleh opioid sistemik, pam intratekal menghantar ubat terus ke cecair serebrospinal pada pecahan dos oral. Ini mengurangkan kesan sampingan sistemik secara dramatik.
-
-### Blok Saraf dan Suntikan Diagnostik
-Blok anestetik setempat yang disasarkan untuk mengenal pasti punca kesakitan, memberikan kelegaan jangka pendek, dan membimbing keputusan rawatan jangka panjang.
-
----
 
 ## Perbezaan Antara Pakar Bedah Saraf (Pakar Sakit) dan Pakar Anestesia (Pakar Sakit)
 

@@ -133,7 +133,7 @@ Dr Nor Faizal akan membincangkan jangka waktu pemulihan yang dijangkakan secara 
 
 Pengurusan kesakitan interventional merujuk kepada pelbagai prosedur invasif minimum yang direka untuk mendiagnosis dan merawat keadaan kesakitan yang tidak bertindak balas secukupnya terhadap ubat-ubatan, fisioterapi, atau langkah konservatif lain. Prosedur-prosedur ini menyasarkan laluan kesakitan tertentu — saraf, sendi, atau struktur tulang belakang — untuk mengurangkan isyarat kesakitan dari punca mereka.
 
-Amalan kesakitan Dr Nor Faizal berasaskan latihan bedah sarafnya. Repertoir interventionalnya termasuk suntikan steroid epidural, blok akar saraf, suntikan sendi fasit, ablasi frekuensi radio, perangsangan saraf tunjang, dan sistem penyampaian ubat intrateka.
+Amalan kesakitan Dr Nor Faizal berasaskan latihan bedah sarafnya. Repertoir interventionalnya termasuk suntikan steroid epidural, blok akar saraf, suntikan sendi fasit, ablasi frekuensi radio, dan sistem penyampaian ubat intrateka.
 
 ---
 

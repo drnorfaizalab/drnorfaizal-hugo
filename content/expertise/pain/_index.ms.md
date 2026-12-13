@@ -37,7 +37,7 @@ Dengan mendekati kesakitan melalui kanta bedah saraf, Dr Nor Faizal berupaya:
 
 ## Keadaan Yang Dirawat
 
-→ [Panduan pakar Sakit Belakang Kronik — RFA, SCS & suntikan saraf](/expertise/chronic-back-pain/)
+→ [Panduan pakar Sakit Belakang Kronik — RFA & suntikan saraf](/expertise/chronic-back-pain/)
 
 ### Sakit Belakang dan Leher Kronik
 Sakit belakang bawah mekanikal dan sakit leher antara penyebab kecacatan yang paling kerap berlaku di seluruh dunia. Apabila kesakitan berterusan lebih tiga bulan dan dikaitkan dengan penglibatan saraf, penilaian khusus adalah diperlukan.
@@ -77,6 +77,8 @@ Agen anastetik atau neurolitik disasarkan ke saraf atau cabang saraf tertentu un
 Prosedur invasif minimum di mana haba yang dihasilkan oleh gelombang frekuensi radio digunakan untuk memusnahkan gentian saraf deria yang menghantar kesakitan dari sendi fasit. RFA memberikan kelegaan berterusan — biasanya enam bulan hingga dua tahun — dan boleh diulang.
 
 ### Perangsangan Saraf Tunjang (Spinal Cord Stimulation / SCS)
+SCS bukan sebahagian daripada amalan semasa saya di Tawakkal. Ia diterangkan di sini kerana ia pilihan yang mantap bagi sesetengah pesakit.
+
 Elektrod nipis diletakkan di ruang epidural dan disambungkan kepada penjana denyutan kecil yang ditanam. Peranti ini menghantar impuls elektrik yang mengubah suai isyarat kesakitan sebelum mencapai otak. SCS amat berkesan untuk:
 - Sindrom Kegagalan Pembedahan Belakang
 - Sindrom Kesakitan Serantau Kompleks

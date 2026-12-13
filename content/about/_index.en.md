@@ -58,7 +58,7 @@ My peer-reviewed papers are listed on the [Publications](/about/publications/) p
 
 2. **Brain Tumors:** Integration of the latest technology for Gliomas, Meningiomas, and Pituitary tumors.
 
-3. **Chronic Pain Management:** Modern solutions such as ***Spinal Cord Stimulation*** and ***Radiofrequency Ablation*** for nerves and the spine.
+3. **Chronic Pain Management:** Modern solutions such as ***Radiofrequency Ablation*** and image-guided nerve blocks for nerves and the spine.
 
 ---
 
