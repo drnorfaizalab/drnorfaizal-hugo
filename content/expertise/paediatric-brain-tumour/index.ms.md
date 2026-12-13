@@ -21,7 +21,7 @@ lastmod: 2026-12-13
 
 **Ringkasnya:** Tumor otak dan saraf tunjang ialah kanser kanak-kanak kedua paling lazim selepas leukemia, dan tumor pepejal paling lazim dalam kalangan kanak-kanak. Jenis yang biasa termasuk medulloblastoma, astrocytoma dan ependymoma. Banyak daripadanya boleh dirawat dengan baik: dalam satu kajian besar, 86% kanak-kanak dengan medulloblastoma berisiko purata masih hidup 5 tahun selepas pembedahan, radioterapi dan kemoterapi moden. Diagnosis awal dan pembedahan oleh pakar bedah saraf yang berpengalaman paling mempengaruhi hasil rawatan. Dr Nor Faizal Ahmad Bahuri merawat tumor otak kanak-kanak di Tawakkal Specialist Hospital, Kuala Lumpur.
 
-Tiada apa yang dapat menyediakan anda untuk saat mendengar anak anda menghidap tumor otak. Dalam lebih 18 tahun amalan pembedahan saraf, saya telah melihat kesan berita ini kepada keluarga. Ketakutan itu menyeluruh. Soalan-soalan datang lebih pantas daripada sesiapa pun yang boleh menjawabnya.
+Tiada apa yang dapat menyediakan anda untuk saat mendengar anak anda menghidap tumor otak. Sejak saya memulakan latihan pembedahan saraf pada tahun 2008, saya telah melihat kesan berita ini kepada keluarga. Ketakutan itu menyeluruh. Soalan-soalan datang lebih pantas daripada sesiapa pun yang boleh menjawabnya.
 
 Laman ini adalah cubaan saya untuk menjawab soalan-soalan yang paling penting — dengan jelas, jujur, dan tanpa bahasa klinikal yang kaku yang boleh membuatkan maklumat yang sedia sukar terasa lebih berat.
 
@@ -125,7 +125,7 @@ Anak anda akan menjalani ujian darah pra-operasi, penilaian bius, dan pemeriksaa
 ### Semasa Pembedahan
 Pembedahan tumor otak pediatrik dilakukan di bawah bius umum dengan pemantauan saraf berterusan (*neuromonitoring*). Pembedahan boleh berlangsung antara 3–8 jam bergantung pada saiz, lokasi, dan kerumitan tumor. Anda akan menerima maklumat terkini daripada pasukan jururawat semasa prosedur.
 
-Saya menggunakan navigasi stereotaktik tanpa bingkai (*frameless stereotactic navigation*) untuk semua kraniotomi — ini membolehkan kedudukan alatan dijejak secara *real-time* berbanding MRI pra-pembedahan, sekaligus memaksimumkan ketepatan dan keselamatan.
+Apabila indikasinya jelas, saya menggunakan navigasi stereotaktik tanpa bingkai (*frameless stereotactic navigation*) untuk kraniotomi — ini membolehkan kedudukan alatan dijejak secara *real-time* berbanding MRI pra-pembedahan, sekaligus memaksimumkan ketepatan dan keselamatan.
 
 ### Selepas Pembedahan
 Anak anda akan dipantau di ICU neurologi atau unit rawatan rapi (*high-dependency unit*) untuk 24–48 jam pertama. Pergerakan awal digalakkan sebaik sahaja mereka stabil. Kebanyakan kanak-kanak bertoleransi dengan pembedahan otak dengan daya tahan yang luar biasa.

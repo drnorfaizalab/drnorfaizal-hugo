@@ -21,7 +21,7 @@ lastmod: 2026-12-13
 
 **In short:** Brain and spinal cord tumours are the second most common childhood cancer after leukaemia and the most common solid tumour in children. Common types include medulloblastoma, astrocytoma and ependymoma. Many are highly treatable: in a large trial, 86% of children with average-risk medulloblastoma were alive 5 years after modern surgery, radiotherapy and chemotherapy. Early diagnosis and surgery by an experienced neurosurgeon most influence outcome. Dr Nor Faizal Ahmad Bahuri treats childhood brain tumours at Tawakkal Specialist Hospital, Kuala Lumpur.
 
-There is nothing that prepares you for hearing that your child has a brain tumour. In over 18 years of neurosurgical practice, I have seen what this moment does to families. The fear is absolute. The questions come faster than anyone can answer them.
+There is nothing that prepares you for hearing that your child has a brain tumour. In the years since I began neurosurgical training in 2008, I have seen what this moment does to families. The fear is absolute. The questions come faster than anyone can answer them.
 
 This page is my attempt to answer the most important ones — clearly, honestly, and without the kind of clinical distance that makes already difficult information feel even more overwhelming.
 
@@ -125,7 +125,7 @@ Your child will have pre-operative blood tests, anaesthetic assessment, and a ba
 ### During Surgery
 Paediatric brain tumour surgery is performed under general anaesthesia with continuous neuromonitoring. Surgery may last between 3–8 hours depending on tumour size, location, and complexity. You will receive updates from the nursing team during the procedure.
 
-I use frameless stereotactic navigation for all craniotomies — this allows real-time tracking of instrument position against the pre-operative MRI, maximising both precision and safety.
+When the indication is clear, I use frameless stereotactic navigation for craniotomy — this allows real-time tracking of instrument position against the pre-operative MRI, maximising both precision and safety.
 
 ### After Surgery
 Your child will be monitored in the neurological ICU or high-dependency unit for the first 24–48 hours. Early mobilisation is encouraged as soon as they are stable. Most children tolerate brain surgery with remarkable resilience.

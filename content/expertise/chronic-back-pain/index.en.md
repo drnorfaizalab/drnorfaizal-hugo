@@ -1,13 +1,12 @@
 ---
 title: "Chronic Back Pain Specialist Kuala Lumpur"
 seoTitle: "Chronic Back Pain Specialist KL | Interventional Pain Malaysia"
-description: "Chronic back pain and neuropathic pain treatment in Kuala Lumpur by Dr Nor Faizal — radiofrequency ablation, spinal cord stimulation, and nerve block at Tawakkal. Stop pain at its source without repeated surgery."
+description: "Chronic back pain and neuropathic pain treatment in Kuala Lumpur by Dr Nor Faizal — radiofrequency ablation and nerve block at Tawakkal. Stop pain at its source without repeated surgery."
 keywords:
   - chronic back pain specialist KL
   - chronic back pain treatment Malaysia
   - interventional pain management Malaysia
   - radiofrequency ablation back pain Malaysia
-  - spinal cord stimulation Malaysia
   - nerve pain treatment KL
   - failed back surgery syndrome Malaysia
   - pain specialist Kuala Lumpur
@@ -18,18 +17,16 @@ layout: condition
 lastmod: 2026-12-13
 faq_schema:
   - question: "I had a discectomy two years ago and I'm still in pain. Is there anything left to try?"
-    answer: "Yes. Failed back surgery syndrome is one of the main reasons spinal cord stimulation is used. The PROCESS trial showed SCS gave better leg-pain relief than medication alone in this situation. A consultation with MRI review will clarify whether you're a candidate."
+    answer: "Yes. Persistent pain after spine surgery often has a source that can still be found and treated, such as a facet joint or an irritated nerve root, with diagnostic nerve blocks and radiofrequency ablation. Spinal cord stimulation is another option for some patients: the PROCESS trial showed it gave better leg-pain relief than medication alone. A consultation with MRI review will clarify which option suits you."
   - question: "How is radiofrequency ablation different from a steroid injection?"
     answer: "A steroid injection reduces inflammation — the effect is temporary (weeks to months) and doesn't address the nerve itself. Radiofrequency ablation thermally disables the pain-carrying nerve fibres — effect lasts 9–18 months and the procedure is repeatable. For facet joint pain, RFA is the more durable intervention."
   - question: "Will I need general anaesthesia?"
-    answer: "Most procedures are performed under local anaesthesia with light sedation. You're awake but comfortable. SCS implant typically uses light general anaesthesia or sedation. You go home the same day or the following morning."
-  - question: "Am I too old for spinal cord stimulation?"
-    answer: "Age alone is not a contraindication. The evaluation focuses on your pain phenotype, psychological readiness, and cardiorespiratory fitness for a minor surgical procedure. I have implanted SCS devices in patients in their late 70s with excellent results."
+    answer: "Most procedures are performed under local anaesthesia with light sedation. You're awake but comfortable. You go home the same day or the following morning."
 ---
 
 # Chronic Back Pain: When Medication Isn't Enough
 
-**In short:** Chronic back pain is back pain lasting more than 3 months. Common sources are the facet joints, the intervertebral discs and compressed nerve roots. When physiotherapy and medication have failed, interventional procedures such as diagnostic nerve blocks, radiofrequency ablation and spinal cord stimulation target the pain source directly, often without open surgery. Dr Nor Faizal Ahmad Bahuri, a neurosurgeon and interventional pain specialist at Tawakkal Specialist Hospital, Kuala Lumpur, offers these treatments.
+**In short:** Chronic back pain is back pain lasting more than 3 months. Common sources are the facet joints, the intervertebral discs and compressed nerve roots. When physiotherapy and medication have failed, interventional procedures such as diagnostic nerve blocks and radiofrequency ablation target the pain source directly, often without open surgery. Dr Nor Faizal Ahmad Bahuri, a neurosurgeon and interventional pain specialist at Tawakkal Specialist Hospital, Kuala Lumpur, offers these treatments.
 
 Low back pain is the leading cause of years lived with disability worldwide: in 2020 it affected 619 million people.<sup>[1](#sources)</sup> For most, an episode settles. For a minority, pain persists beyond 3 months, becomes the defining feature of daily life, and resists everything thrown at it: physiotherapy, NSAIDs, nerve blocks from the GP, even back surgery.
 
@@ -90,8 +87,6 @@ A small pulse generator (similar to a pacemaker) is implanted under the skin. Th
 
 **Results:** In the main randomised trial (100 patients with FBSS), 48% of those given SCS achieved at least 50% leg-pain relief at 6 months, against 9% on medical management alone. SCS also improved function and quality of life. About a third had a device-related complication within a year, so careful selection and follow-up matter.<sup>[3](#sources)</sup> NICE recommends SCS for selected patients with neuropathic pain.<sup>[4](#sources)</sup>
 
-I perform both trial lead placement and permanent SCS implant at Tawakkal Specialist Hospital.
-
 ### Intrathecal Drug Delivery (Pain Pump)
 For patients with refractory cancer pain or severe neuropathic pain not controlled by systemic opioids, an intrathecal pump delivers medication directly to the cerebrospinal fluid at a fraction of the oral dose. Dramatically reduces systemic side effects.
 
@@ -107,7 +102,7 @@ Both can perform nerve blocks and some interventional procedures. The difference
 A neurosurgeon pain specialist can:
 - Review your MRI and identify structural causes that an anaesthetist may not be trained to recognise
 - Determine whether your pain requires spine surgery, pain intervention, or both
-- Perform spinal cord stimulator implantation and intrathecal pump placement — neurosurgical procedures that anaesthetists typically cannot
+- Perform intrathecal pump placement — a neurosurgical procedure that anaesthetists typically cannot
 - Manage complications that may involve spinal anatomy
 
 If you have been told by a pain clinic that "nothing more can be done," a neurosurgical pain opinion may reveal options that have not yet been offered.
@@ -117,16 +112,13 @@ If you have been told by a pain clinic that "nothing more can be done," a neuros
 ## Frequently Asked Questions
 
 **Q: I had a discectomy two years ago and I'm still in pain. Is there anything left to try?**
-Yes. Failed back surgery syndrome is one of the main reasons spinal cord stimulation is used. The PROCESS trial showed SCS gave better leg-pain relief than medication alone in this situation.<sup>[3](#sources)</sup> A consultation with MRI review will clarify whether you're a candidate.
+Yes. Persistent pain after spine surgery often has a source that can still be found and treated, such as a facet joint or an irritated nerve root, with diagnostic nerve blocks and radiofrequency ablation. Spinal cord stimulation is another option for some patients: the PROCESS trial showed it gave better leg-pain relief than medication alone.<sup>[3](#sources)</sup> A consultation with MRI review will clarify which option suits you.
 
 **Q: How is radiofrequency ablation different from a steroid injection?**
 A steroid injection reduces inflammation — the effect is temporary (weeks to months) and doesn't address the nerve itself. Radiofrequency ablation thermally disables the pain-carrying nerve fibres — effect lasts 9–18 months and the procedure is repeatable. For facet joint pain, RFA is the more durable intervention.
 
 **Q: Will I need general anaesthesia?**
-Most procedures are performed under local anaesthesia with light sedation. You're awake but comfortable. SCS implant typically uses light general anaesthesia or sedation. You go home the same day or the following morning.
-
-**Q: Am I too old for spinal cord stimulation?**
-Age alone is not a contraindication. The evaluation focuses on your pain phenotype, psychological readiness, and cardiorespiratory fitness for a minor surgical procedure. I have implanted SCS devices in patients in their late 70s with excellent results.
+Most procedures are performed under local anaesthesia with light sedation. You're awake but comfortable. You go home the same day or the following morning.
 
 ---
 

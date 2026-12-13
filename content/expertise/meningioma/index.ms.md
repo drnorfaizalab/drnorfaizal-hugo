@@ -109,7 +109,7 @@ Reseksi pembedahan yang lengkap — membuang tumor beserta titik perlekatannya p
 Untuk meningioma pangkal tengkorak, matlamatnya berbeza: **pemeliharaan saraf dan salur darah menjadi sama pentingnya dengan tahap pembuangan tumor.** Mencuba untuk membuang setiap sel tumor hingga habis dengan mengorbankan penglihatan, pendengaran, atau pergerakan muka bukanlah pertukaran yang wajar. Saya akan membincangkan perkara ini secara khusus dengan anda sebelum sebarang pembedahan pangkal tengkorak.
 
 ### Teknik yang saya gunakan:
-- Navigasi stereotaktik tanpa bingkai untuk semua kraniotomi
+- Navigasi stereotaktik tanpa bingkai apabila indikasinya jelas
 - Pemantauan neurofisiologi intraoperatif (MEP, SSEP, EMG saraf kranial)
 - Kraniotomi sedar untuk tumor berhampiran kawasan pertuturan atau motor
 - Mikroskop pembedahan dengan pendarfluor (5-ALA) untuk kes atipikal atau berulang

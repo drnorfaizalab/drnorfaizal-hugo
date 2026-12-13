@@ -131,7 +131,7 @@ Keputusan rawatan yang dibuat tanpa data molekul pada tahun 2026 adalah tidak le
 ## Teknik Pembedahan dalam Neuro-Onkologi
 
 ### Kraniotomi dengan Neuronavigasi
-Semua kraniotomi saya menggunakan navigasi stereotaktik 3D frameless masa nyata — setara dengan GPS dalam pembedahan saraf. MRI pra-operasi anda didaftarkan ke dalam sistem navigasi, membolehkan pengesanan tepat sempadan tumor dan laluan selamat sepanjang pembedahan.
+Apabila indikasinya jelas, saya menggunakan navigasi stereotaktik 3D frameless masa nyata — setara dengan GPS dalam pembedahan saraf. MRI pra-operasi anda didaftarkan ke dalam sistem navigasi, membolehkan pengesanan tepat sempadan tumor dan laluan selamat sepanjang pembedahan.
 
 ### Kraniotomi Jaga (Awake Craniotomy)
 Untuk tumor bersebelahan korteks elouen — kawasan pertuturan, bahasa, dan fungsi motor — saya melakukan kraniotomi jaga. Anda kekal sedar dan responsif semasa fasa reseksi kritikal. Stimulasi korteks langsung memetakan sempadan fungsi anda secara masa nyata. Ini membolehkan pembuangan tumor yang jauh lebih banyak sambil memelihara fungsi yang paling penting dalam kehidupan harian anda.

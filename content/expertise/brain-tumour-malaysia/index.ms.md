@@ -143,7 +143,7 @@ Akses minimum invasif melalui laluan semula jadi — hidung untuk tumor pituitar
 Akses melalui bahagian belakang tengkorak untuk tumor cerebellar, lesi batang otak, dan medulloblastoma. Ia memerlukan pengetahuan terperinci tentang anatomi fossa posterior dan pemeliharaan saraf kranial.
 
 ### Navigasi Stereotaktik Tanpa Bingkai (Frameless Stereotactic Navigation)
-Semua kraniotomi yang saya lakukan menggunakan sistem navigasi intraoperatif. Imbasan MRI pra-pembedahan pesakit dimuat naik ke dalam sistem navigasi, membolehkan saya menjejaki kedudukan instrumen secara masa nyata berbanding kedudukan tumor dan struktur di sekelilingnya.
+Apabila indikasinya jelas, saya menggunakan sistem navigasi intraoperatif untuk kraniotomi. Imbasan MRI pra-pembedahan pesakit dimuat naik ke dalam sistem navigasi, membolehkan saya menjejaki kedudukan instrumen secara masa nyata berbanding kedudukan tumor dan struktur di sekelilingnya.
 
 ### Pemantauan Neuro Fisiologi Intraoperatif (IONM)
 Pemantauan berterusan ke atas 'motor evoked potentials' (MEP), 'somatosensory evoked potentials' (SSEP), dan elektromiografi semasa pembedahan — ia bertindak sebagai sistem amaran awal untuk sebarang tarikan atau kecederaan haba pada laluan saraf penting.
@@ -187,7 +187,7 @@ DPhil (PhD) saya di Universiti Oxford bukan dalam bidang kepakaran klinikal. Ia 
 
 Apa maknanya ini untuk anda: Saya membawa pemahaman biologi tumor pada peringkat makmal ke dalam dewan bedah. Apabila saya membuat keputusan tentang sejauh mana agresifnya saya perlu membuang tumor, atau sama ada untuk meneruskan ujian molekular sebelum merancang pembedahan, keputusan itu didasari oleh pengalaman klinikal dan pengetahuan saintifik yang mendalam.
 
-**18+ tahun pengalaman dalam amalan pembedahan neuro.** Merangkumi kes-kes dari Pusat Perubatan Universiti Malaya (salah satu unit neuro-onkologi paling sibuk di Asia Tenggara) sehinggalah ke amalan swasta di Hospital Pakar Tawakkal.
+**Dalam bidang pembedahan saraf sejak 2008.** Bermula dengan latihan di Pusat Perubatan Universiti Malaya (salah satu unit neuro-onkologi paling sibuk di Asia Tenggara) sehinggalah ke amalan swasta di Hospital Pakar Tawakkal.
 
 ---
 

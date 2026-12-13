@@ -1,13 +1,12 @@
 ---
 title: "Pakar Sakit Belakang Kronik Kuala Lumpur"
 seoTitle: "Pakar Sakit Belakang Kronik KL | Rawatan Intervensi Kesakitan Malaysia"
-description: "Rawatan sakit belakang kronik dan sakit neuropatik di Kuala Lumpur oleh Dr Nor Faizal — ablasi radiofrekuensi, stimulasi saraf tunjang, dan blok saraf di Tawakkal. Hentikan kesakitan dari puncanya tanpa pembedahan berulang."
+description: "Rawatan sakit belakang kronik dan sakit neuropatik di Kuala Lumpur oleh Dr Nor Faizal — ablasi radiofrekuensi dan blok saraf di Tawakkal. Hentikan kesakitan dari puncanya tanpa pembedahan berulang."
 keywords:
   - pakar sakit belakang kronik KL
   - rawatan sakit belakang kronik Malaysia
   - pengurusan kesakitan intervensi Malaysia
   - ablasi radiofrekuensi sakit belakang Malaysia
-  - stimulasi saraf tunjang Malaysia
   - rawatan sakit saraf KL
   - sindrom kegagalan pembedahan belakang Malaysia
   - pakar sakit Kuala Lumpur
@@ -18,18 +17,16 @@ layout: condition
 lastmod: 2026-12-13
 faq_schema:
   - question: "Saya telah menjalani pembedahan disektomi dua tahun lalu dan saya masih sakit. Adakah rawatan lain yang boleh dicuba?"
-    answer: "Ya. Sindrom kegagalan pembedahan belakang adalah antara sebab utama stimulasi saraf tunjang digunakan. Kajian PROCESS menunjukkan SCS memberi kelegaan sakit kaki yang lebih baik berbanding ubat sahaja dalam situasi ini. Konsultasi dengan semakan MRI akan menjelaskan sama ada anda calon yang sesuai."
+    answer: "Ya. Sakit yang berterusan selepas pembedahan tulang belakang selalunya mempunyai punca yang masih boleh dikenal pasti dan dirawat, seperti sendi facet atau akar saraf yang teriritasi, melalui blok saraf diagnostik dan ablasi radiofrekuensi. Stimulasi saraf tunjang ialah pilihan lain bagi sesetengah pesakit: kajian PROCESS menunjukkan ia memberi kelegaan sakit kaki yang lebih baik berbanding ubat sahaja. Konsultasi dengan semakan MRI akan menjelaskan pilihan yang sesuai untuk anda."
   - question: "Apakah perbezaan antara ablasi radiofrekuensi dan suntikan steroid?"
     answer: "Suntikan steroid mengurangkan keradangan — kesannya bersifat sementara (minggu hingga bulan) dan tidak menangani saraf itu sendiri. Ablasi radiofrekuensi melumpuhkan gentian saraf pembawa sakit secara terma — kesannya bertahan 9–18 bulan dan prosedur ini boleh diulang. Untuk sakit sendi faset, RFA adalah intervensi yang lebih tahan lama."
   - question: "Adakah saya memerlukan bius umum?"
-    answer: "Kebanyakan prosedur dilakukan di bawah bius setempat dengan sedasi ringan. Anda sedar tetapi selesa. Implan SCS biasanya menggunakan bius umum ringan atau sedasi. Anda boleh pulang pada hari yang sama atau keesokan paginya."
-  - question: "Adakah saya terlalu tua untuk stimulasi saraf tunjang?"
-    answer: "Umur sahaja bukan kontraindikasi. Penilaian memberi tumpuan kepada fenotip kesakitan anda, kesediaan psikologi, dan kecergasan kardiorespiratori untuk prosedur pembedahan kecil. Saya telah melakukan implan peranti SCS pada pesakit berusia lewat 70-an dengan hasil yang cemerlang."
+    answer: "Kebanyakan prosedur dilakukan di bawah bius setempat dengan sedasi ringan. Anda sedar tetapi selesa. Anda boleh pulang pada hari yang sama atau keesokan paginya."
 ---
 
 # Sakit Belakang Kronik: Apabila Ubat-Ubatan Tidak Lagi Memadai
 
-**Ringkasnya:** Sakit belakang kronik ialah sakit belakang yang berlarutan lebih daripada 3 bulan. Punca biasa termasuk sendi facet, cakera tulang belakang dan akar saraf yang tertekan. Apabila fisioterapi dan ubat-ubatan gagal, prosedur intervensi seperti blok saraf diagnostik, ablasi radiofrekuensi dan stimulasi saraf tunjang merawat punca kesakitan secara terus, selalunya tanpa pembedahan terbuka. Dr Nor Faizal Ahmad Bahuri, pakar bedah saraf dan pakar kesakitan intervensi di Tawakkal Specialist Hospital, Kuala Lumpur, menawarkan rawatan ini.
+**Ringkasnya:** Sakit belakang kronik ialah sakit belakang yang berlarutan lebih daripada 3 bulan. Punca biasa termasuk sendi facet, cakera tulang belakang dan akar saraf yang tertekan. Apabila fisioterapi dan ubat-ubatan gagal, prosedur intervensi seperti blok saraf diagnostik dan ablasi radiofrekuensi merawat punca kesakitan secara terus, selalunya tanpa pembedahan terbuka. Dr Nor Faizal Ahmad Bahuri, pakar bedah saraf dan pakar kesakitan intervensi di Tawakkal Specialist Hospital, Kuala Lumpur, menawarkan rawatan ini.
 
 Sakit pinggang adalah punca utama tahun hidup dengan hilang upaya di seluruh dunia: pada tahun 2020 ia menjejaskan 619 juta orang.<sup>[1](#rujukan)</sup> Bagi kebanyakan orang, serangan sakit akan pulih. Namun, bagi sebahagian kecil, kesakitan berterusan melebihi 3 bulan, menjadi penentu kehidupan seharian, dan tidak beransur pulih walau apa jua rawatan yang dicuba: fisioterapi, ubat NSAID, suntikan blok saraf daripada doktor biasa (GP), malah pembedahan tulang belakang.
 
@@ -90,8 +87,6 @@ Penjana denyut kecil (serupa dengan perentak jantung) diimplan di bawah kulit. W
 
 **Hasil:** Dalam kajian rawak utama (100 pesakit FBSS), 48% pesakit yang menerima SCS mencapai sekurang-kurangnya 50% kelegaan sakit kaki pada bulan ke-6, berbanding 9% dengan rawatan ubat sahaja. SCS juga memperbaiki fungsi dan kualiti hidup. Kira-kira satu pertiga mengalami komplikasi berkaitan peranti dalam tempoh setahun, jadi pemilihan pesakit dan susulan yang teliti adalah penting.<sup>[3](#rujukan)</sup> NICE mengesyorkan SCS untuk pesakit terpilih dengan sakit neuropatik.<sup>[4](#rujukan)</sup>
 
-Saya melakukan kedua-dua penempatan wayar percubaan dan implan SCS kekal di Hospital Pakar Tawakkal.
-
 ### Terapi Ubat Intratekal (Pam Kesakitan)
 Bagi pesakit dengan sakit kanser yang sukar dirawat atau sakit neuropatik teruk yang tidak dapat dikawal oleh opioid sistemik, pam intratekal menghantar ubat terus ke cecair serebrospinal pada pecahan dos oral. Ini mengurangkan kesan sampingan sistemik secara dramatik.
 
@@ -107,7 +102,7 @@ Kedua-duanya boleh melakukan blok saraf dan beberapa prosedur intervensi. Perbez
 Seorang pakar bedah saraf (pakar sakit) boleh:
 - Menyemak imbasan MRI anda dan mengenal pasti punca struktur yang mungkin tidak dilatih untuk dikenali oleh pakar anestesia.
 - Menentukan sama ada kesakitan anda memerlukan pembedahan tulang belakang, intervensi kesakitan, atau kedua-duanya.
-- Melakukan implantasi perangsang saraf tunjang dan penempatan pam intratekal — prosedur pembedahan saraf yang biasanya tidak boleh dilakukan oleh pakar anestesia.
+- Melakukan penempatan pam intratekal — prosedur pembedahan saraf yang biasanya tidak boleh dilakukan oleh pakar anestesia.
 - Menguruskan komplikasi yang mungkin melibatkan anatomi tulang belakang.
 
 Jika anda pernah diberitahu oleh klinik kesakitan bahawa "tiada apa lagi yang boleh dilakukan," pandangan pakar bedah saraf mungkin mendedahkan pilihan yang belum ditawarkan.
@@ -117,16 +112,13 @@ Jika anda pernah diberitahu oleh klinik kesakitan bahawa "tiada apa lagi yang bo
 ## Soalan Lazim
 
 **S: Saya telah menjalani pembedahan disektomi dua tahun lalu dan saya masih sakit. Adakah rawatan lain yang boleh dicuba?**
-Ya. Sindrom kegagalan pembedahan belakang adalah antara sebab utama stimulasi saraf tunjang digunakan. Kajian PROCESS menunjukkan SCS memberi kelegaan sakit kaki yang lebih baik berbanding ubat sahaja dalam situasi ini.<sup>[3](#rujukan)</sup> Konsultasi dengan semakan MRI akan menjelaskan sama ada anda calon yang sesuai.
+Ya. Sakit yang berterusan selepas pembedahan tulang belakang selalunya mempunyai punca yang masih boleh dikenal pasti dan dirawat, seperti sendi facet atau akar saraf yang teriritasi, melalui blok saraf diagnostik dan ablasi radiofrekuensi. Stimulasi saraf tunjang ialah pilihan lain bagi sesetengah pesakit: kajian PROCESS menunjukkan ia memberi kelegaan sakit kaki yang lebih baik berbanding ubat sahaja.<sup>[3](#rujukan)</sup> Konsultasi dengan semakan MRI akan menjelaskan pilihan yang sesuai untuk anda.
 
 **S: Apakah perbezaan antara ablasi radiofrekuensi dan suntikan steroid?**
 Suntikan steroid mengurangkan keradangan — kesannya bersifat sementara (minggu hingga bulan) dan tidak menangani saraf itu sendiri. Ablasi radiofrekuensi melumpuhkan gentian saraf pembawa sakit secara terma — kesannya bertahan 9–18 bulan dan prosedur ini boleh diulang. Untuk sakit sendi faset, RFA adalah intervensi yang lebih tahan lama.
 
 **S: Adakah saya memerlukan bius umum?**
-Kebanyakan prosedur dilakukan di bawah bius setempat dengan sedasi ringan. Anda sedar tetapi selesa. Implan SCS biasanya menggunakan bius umum ringan atau sedasi. Anda boleh pulang pada hari yang sama atau keesokan paginya.
-
-**S: Adakah saya terlalu tua untuk stimulasi saraf tunjang?**
-Umur sahaja bukan kontraindikasi. Penilaian memberi tumpuan kepada fenotip kesakitan anda, kesediaan psikologi, dan kecergasan kardiorespiratori untuk prosedur pembedahan kecil. Saya telah melakukan implan peranti SCS pada pesakit berusia lewat 70-an dengan hasil yang cemerlang.
+Kebanyakan prosedur dilakukan di bawah bius setempat dengan sedasi ringan. Anda sedar tetapi selesa. Anda boleh pulang pada hari yang sama atau keesokan paginya.
 
 ---
 

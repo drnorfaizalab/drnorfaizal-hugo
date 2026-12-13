@@ -143,7 +143,7 @@ Minimally invasive access through natural corridors — the nose for pituitary a
 Access through the back of the skull for cerebellar tumours, brainstem lesions, and medulloblastoma. Requires detailed knowledge of posterior fossa anatomy and cranial nerve preservation.
 
 ### Frameless Stereotactic Navigation
-All my craniotomies use intraoperative navigation. The patient's pre-operative MRI is uploaded into the navigation system, allowing me to track instrument position in real time relative to the tumour and surrounding structures.
+When the indication is clear, I use intraoperative navigation for craniotomy. The patient's pre-operative MRI is uploaded into the navigation system, allowing me to track instrument position in real time relative to the tumour and surrounding structures.
 
 ### Intraoperative Neuromonitoring (IONM)
 Continuous monitoring of motor evoked potentials (MEP), somatosensory evoked potentials (SSEP), and electromyography during surgery — an early warning system for any traction or thermal injury to eloquent pathways.
@@ -187,7 +187,7 @@ My DPhil at the University of Oxford was not in a clinical specialty. It was in 
 
 What this means for you: I bring laboratory-level understanding of tumour biology to the operating theatre. When I decide how aggressively to resect a tumour, or whether to pursue molecular testing before committing to a surgical plan, that decision is informed by both clinical experience and deep scientific knowledge.
 
-**18+ years of neurosurgical practice.** Cases from University of Malaya Medical Centre (one of Southeast Asia's highest-volume neuro-oncology units) to private practice at Tawakkal Specialist Hospital.
+**In neurosurgery since 2008.** From training at University of Malaya Medical Centre (one of Southeast Asia's highest-volume neuro-oncology units) to private practice at Tawakkal Specialist Hospital.
 
 ---
 

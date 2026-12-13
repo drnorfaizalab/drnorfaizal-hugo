@@ -109,7 +109,7 @@ Complete surgical resection — removing the tumour and its dural attachment poi
 For skull base meningiomas, the goal shifts: **nerve and vascular preservation becomes as important as extent of resection.** Attempting to remove every last tumour cell at the expense of vision, hearing, or facial movement is not the right trade-off. I will discuss this explicitly with you before any skull base surgery.
 
 ### Techniques I use:
-- Frameless stereotactic navigation for all craniotomies
+- Frameless stereotactic navigation when the indication is clear
 - Intraoperative neuromonitoring (MEP, SSEP, cranial nerve EMG)
 - Awake craniotomy for tumours near speech or motor areas
 - Surgical microscope with fluorescence (5-ALA) for atypical or recurrent cases

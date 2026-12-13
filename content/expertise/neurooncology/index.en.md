@@ -131,7 +131,7 @@ Treatment decisions made without molecular data in 2026 are incomplete. I will n
 ## Surgical Techniques in Neuro-Oncology
 
 ### Craniotomy with Neuronavigation
-All my craniotomies use real-time 3D frameless stereotactic navigation — the neurosurgical equivalent of GPS. Your pre-operative MRI is registered into the navigation system, allowing precise tracking of tumour boundaries and safe corridors throughout surgery.
+When the indication is clear, I use real-time 3D frameless stereotactic navigation — the neurosurgical equivalent of GPS. Your pre-operative MRI is registered into the navigation system, allowing precise tracking of tumour boundaries and safe corridors throughout surgery.
 
 ### Awake Craniotomy
 For tumours adjacent to eloquent cortex — the speech, language, and motor areas — I perform awake craniotomy. You remain awake and responsive during the critical resection phase. Direct cortical stimulation maps your functional boundaries in real time. This allows significantly greater tumour removal while preserving the functions that matter most to your daily life.
