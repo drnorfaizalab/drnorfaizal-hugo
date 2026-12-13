@@ -36,7 +36,7 @@ Trigeminal neuralgia (TN) adalah keadaan sakit kronik yang menjejaskan saraf tri
 - **Menusuk** — seperti tikaman, rasa terbakar, atau renjatan elektrik
 - **Dalam taburan V2 atau V3** — pipi, rahang, gigi, gusi, bibir (jarang di kawasan V1 — dahi, mata)
 
-Tempoh bebas sakit di antara serangan boleh berlangsung selama beberapa minggu hingga bulan, ini sering menyebabkan salah diagnosis sebagai sakit gigi, penyakit sinus, atau gangguan sendi temporomandibular (TMJ). Malangnya, kelewatan diagnosis selama 3–7 tahun adalah perkara biasa.
+Tempoh bebas sakit di antara serangan boleh berlangsung selama beberapa minggu hingga bulan, ini sering menyebabkan salah diagnosis sebagai sakit gigi, penyakit sinus, atau gangguan sendi temporomandibular (TMJ). Akibatnya, diagnosis sering lewat bertahun-tahun.
 
 ---
 
@@ -63,19 +63,19 @@ Diagnosis anatomi yang betul akan memandu pemilihan rawatan: pesakit dengan sent
 ## Pilihan Rawatan
 
 ### 1. Ubat-ubatan (Pilihan Utama)
-**Carbamazepine** (Tegretol) — satu-satunya ubat yang diluluskan oleh FDA untuk TN, dan kekal sebagai pilihan utama. Berkesan pada 70–80% pesakit pada mulanya. Kesan sampingan yang bergantung pada dos (mengantuk, tidak stabil) mengehadkan toleransi pada dos yang lebih tinggi.
+**Carbamazepine** (Tegretol) — ubat pilihan pertama dalam garis panduan European Academy of Neurology.<sup>[2](#rujukan)</sup> Kebanyakan pesakit memberi tindak balas yang baik pada mulanya. Kesan sampingan yang bergantung pada dos (mengantuk, tidak stabil) mengehadkan toleransi pada dos yang lebih tinggi.
 
 **Oxcarbazepine** — lebih mudah diterima oleh badan berbanding carbamazepine, dengan keberkesanan yang serupa.
 
 **Baclofen, lamotrigine, gabapentin** — agen barisan kedua, sering digunakan secara kombinasi.
 
-Cabarannya: lama-kelamaan, 50% pesakit menjadi rintang terhadap ubat atau mengalami kesan sampingan yang tidak dapat ditahan. Apabila ini berlaku, pilihan prosedur perlu dibincangkan tanpa berlengah.
+Cabarannya: lama-kelamaan, ramai pesakit kehilangan kesan ubat atau tidak dapat menahan kesan sampingan pada dos yang diperlukan.<sup>[2](#rujukan)</sup> Apabila ini berlaku, pilihan prosedur perlu dibincangkan tanpa berlengah.
 
 ### 2. Prosedur Perkutaneus
 Dilakukan di bawah sedasi ringan, melalui jarum yang dimasukkan melalui pipi ke dalam ganglion trigeminal di dasar tengkorak (*foramen ovale*).
 
 **Termokoagulasi Radiofrekuensi (RFT)**
-Lesi haba terkawal pada ganglion trigeminal. Melegakan kesakitan serta-merta pada >90% pesakit. Risiko kebas muka (biasanya separa, dan boleh diterima). Kadar berulang sekitar 20–30% dalam 3–5 tahun — prosedur boleh diulang.
+Lesi haba terkawal pada ganglion trigeminal. Kebanyakan pesakit lega serta-merta. Kebas muka memang dijangka (biasanya separa, dan boleh diterima oleh kebanyakan pesakit). Sakit boleh kembali selepas beberapa tahun, dan prosedur boleh diulang.
 
 **Rizolisis Gliserol**
 Neurolysis kimia pada ganglion trigeminal menggunakan gliserol. Keberkesanan serupa dengan RFT, tetapi risiko lebih rendah untuk mengalami *anaesthesia dolorosa* (sejenis komplikasi kebas yang menyakitkan dan amat jarang berlaku).
@@ -88,7 +88,7 @@ Saya menawarkan prosedur perkutaneus sebagai pembedahan harian atau untuk pesaki
 ### 3. Dekompresi Mikrovaskular (MVD)
 Satu-satunya rawatan yang menangani punca sebenar — mengalihkan salur darah yang menekan dari akar saraf dan meletakkan span Teflon kecil di antara keduanya.
 
-**MVD adalah rawatan yang paling tahan lama untuk TN:** 80–90% kebebasan dari sakit jangka panjang pada 10 tahun bagi pesakit yang dipilih dengan teliti. Ia juga mengekalkan deria rasa pada muka — tidak seperti prosedur perkutaneus yang berfungsi dengan merosakkan saraf.
+**MVD memberi kelegaan paling tahan lama berbanding rawatan TN lain:** dalam siri jangka panjang terbesar (1,185 pesakit), 70% bebas sakit tanpa ubat 10 tahun selepas pembedahan, dan 4% lagi hanya sakit sekali-sekala.<sup>[3](#rujukan)</sup> Ia juga mengekalkan deria rasa pada muka — tidak seperti prosedur perkutaneus yang berfungsi dengan merosakkan saraf.
 
 **Siapakah calon terbaik untuk MVD?**
 - Pesakit lebih muda (<70 tahun) tanpa komorbiditi utama
@@ -96,7 +96,7 @@ Satu-satunya rawatan yang menangani punca sebenar — mengalihkan salur darah ya
 - Mengalami TN tipikal (taburan V2/V3, dicetuskan oleh sentuhan)
 - Gagal atau tidak tahan dengan ubat-ubatan
 
-MVD memerlukan kraniotomi fosa posterior — satu pembedahan sebenar dengan risiko yang nyata (kadar komplikasi serius 1–2%). Namun, ganjarannya adalah hasil jangka panjang terbaik berbanding rawatan lain yang ada.
+MVD memerlukan kraniotomi fosa posterior — satu pembedahan sebenar dengan risiko yang nyata. Dalam siri terbesar, 0.2% pesakit meninggal dunia selepas pembedahan, 0.1% mengalami strok batang otak dan 1% hilang pendengaran pada sebelah yang dibedah.<sup>[3](#rujukan)</sup> Namun, ganjarannya adalah kelegaan paling tahan lama berbanding rawatan lain yang ada.
 
 Saya kerap melakukan MVD di Hospital Pakar Tawakkal. Tempoh tinggal di hospital biasanya 3–4 hari.
 

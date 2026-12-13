@@ -36,7 +36,7 @@ Trigeminal neuralgia (TN) is a chronic pain condition affecting the trigeminal n
 - **Lancinating** — stabbing, burning, electric in quality
 - **In the V2 or V3 distribution** — cheek, jaw, teeth, gums, lips (less commonly V1 — forehead, eye)
 
-The pain-free intervals between attacks can last weeks to months, leading to misdiagnosis as dental pain, sinus disease, or TMJ disorder. Delayed diagnosis of 3–7 years is unfortunately common.
+The pain-free intervals between attacks can last weeks to months, leading to misdiagnosis as dental pain, sinus disease, or TMJ disorder. Diagnosis is often delayed for years as a result.
 
 ---
 
@@ -63,19 +63,19 @@ A correct anatomical diagnosis guides treatment selection: patients with clear n
 ## Treatment Options
 
 ### 1. Medication (First-Line)
-**Carbamazepine** (Tegretol) — the only FDA-approved medication for TN, and remains first-line. Effective in 70–80% of patients initially. Dose-dependent side effects (drowsiness, unsteadiness) limit tolerability at higher doses.
+**Carbamazepine** (Tegretol) — the first-line drug in the European Academy of Neurology guideline.<sup>[2](#sources)</sup> Most patients respond well at first. Dose-dependent side effects (drowsiness, unsteadiness) limit tolerability at higher doses.
 
 **Oxcarbazepine** — better tolerated than carbamazepine, similar efficacy.
 
 **Baclofen, lamotrigine, gabapentin** — second-line agents, often used in combination.
 
-The challenge: over time, 50% of patients develop drug resistance or intolerable side effects. When this happens, procedural options should be discussed without delay.
+The challenge: over time, many patients lose the response or cannot tolerate the side effects of the doses they need.<sup>[2](#sources)</sup> When this happens, procedural options should be discussed without delay.
 
 ### 2. Percutaneous Procedures
 Performed under light sedation, through a needle passed through the cheek into the trigeminal ganglion at the skull base (foramen ovale).
 
 **Radiofrequency Thermocoagulation (RFT)**
-Controlled heat lesioning of the trigeminal ganglion. Immediate pain relief in >90% of patients. Risk of facial numbness (usually partial, acceptable trade-off). Recurrence rate 20–30% at 3–5 years — procedure can be repeated.
+Controlled heat lesioning of the trigeminal ganglion. Most patients get immediate pain relief. Facial numbness is expected (usually partial, an acceptable trade-off for most). Pain can return over the years, and the procedure can be repeated.
 
 **Glycerol Rhizolysis**
 Chemical neurolysis of the trigeminal ganglion using glycerol. Similar efficacy to RFT, lower risk of anaesthesia dolorosa (a rare but distressing burning numbness complication).
@@ -88,7 +88,7 @@ I offer percutaneous procedures as outpatient or day surgery. Recovery is typica
 ### 3. Microvascular Decompression (MVD)
 The only treatment that addresses the underlying cause — moving the offending blood vessel away from the nerve root and placing a small Teflon sponge between them.
 
-**MVD is the most durable treatment for TN:** 80–90% long-term pain freedom at 10 years in appropriately selected patients. It preserves facial sensation — unlike percutaneous procedures which work by damaging the nerve.
+**MVD gives the most durable relief of any TN treatment:** in the largest long-term series (1,185 patients), 70% were pain-free without medication 10 years after surgery, and a further 4% had only occasional pain.<sup>[3](#sources)</sup> It preserves facial sensation — unlike percutaneous procedures which work by damaging the nerve.
 
 **Who is the best MVD candidate?**
 - Younger patients (<70 years) without major comorbidities
@@ -96,7 +96,7 @@ The only treatment that addresses the underlying cause — moving the offending 
 - Typical TN (V2/V3 distribution, triggered by touch)
 - Failed or intolerant of medications
 
-MVD requires a posterior fossa craniotomy — a real operation with real risks (1–2% serious complication rate). The trade-off is the best long-term outcome of any available treatment.
+MVD requires a posterior fossa craniotomy — a real operation with real risks. In the largest series, 0.2% of patients died after surgery, 0.1% had a brainstem stroke and 1% lost hearing on the operated side.<sup>[3](#sources)</sup> The trade-off is the longest-lasting relief of any available treatment.
 
 I perform MVD regularly at Tawakkal Specialist Hospital. Hospital stay is typically 3–4 days.
 

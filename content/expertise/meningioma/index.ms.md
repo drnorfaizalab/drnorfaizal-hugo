@@ -17,16 +17,16 @@ faq_schema:
   - question: "Saya ada meningioma 2 cm yang ditemui secara tidak sengaja. GP saya mahu bedah segera. Adakah itu betul?"
     answer: "Tidak semestinya. Meningioma kecil tanpa simptom pada orang dewasa yang sihat selalunya selamat untuk dipantau dengan MRI setiap 6 bulan untuk tahun pertama, kemudian setiap tahun jika stabil. Keputusan bergantung pada umur, kesihatan, lokasi tumor, dan kadar pertumbuhannya. Saya perlu menyemak imbasan anda sebelum mengesyorkan pembedahan."
   - question: "Adakah pembedahan akan menyembuhkan saya?"
-    answer: "Untuk meningioma Gred I dengan pembuangan lengkap (Gred Simpson I/II), kadar kesembuhan jangka panjang melebihi 90%. Meningioma Gred II mempunyai kadar berulang yang lebih tinggi — radioterapi tambahan dapat mengurangkannya. Pemeriksaan MRI susulan secara berkala adalah perlu."
+    answer: "Pembuangan lengkap tumor bersama tapak lekatan duranya memberi peluang paling rendah untuk tumor kembali: dalam siri asal Simpson, 9% daripada pembuangan lengkap ini berulang. Meningioma Gred II lebih kerap berulang, dan radioterapi selepas pembedahan dapat mengurangkannya. Pemeriksaan MRI susulan secara berkala adalah perlu."
   - question: "Saya diberitahu meningioma saya berdekatan dengan salur darah utama. Adakah ia berbahaya?"
     answer: "Kedekatan dengan sinus kavernosus, sinus sagital superior, atau salur darah serebrum utama meningkatkan kerumitan pembedahan dengan ketara. Di sinilah pengalaman pakar bedah, bukan sekadar teknik, menjadi penting. Saya akan tunjukkan anatomi salur darah pada imbasan MRI anda dan terangkan dengan tepat apakah risikonya."
 ---
 
 # Meningioma: Rawatan, Pembedahan & Pemulihan di Malaysia
 
-**Ringkasnya:** Meningioma ialah tumor yang berasal daripada meninges, iaitu selaput yang menyelubungi otak dan saraf tunjang. Ia merupakan tumor otak primer paling lazim dalam kalangan orang dewasa, dan 80–85% adalah tumor gred 1 yang benigna dan tumbuh perlahan. Tumor kecil tanpa gejala selalunya boleh dipantau dengan MRI berkala; tumor yang menyebabkan gejala atau semakin membesar biasanya dirawat dengan pembedahan, kadangkala diikuti radioterapi. Dr Nor Faizal Ahmad Bahuri, pakar perunding bedah saraf lulusan Oxford di Tawakkal Specialist Hospital, Kuala Lumpur, merawat meningioma benigna dan atipikal, termasuk tumor pangkal tengkorak.
+**Ringkasnya:** Meningioma ialah tumor yang berasal daripada meninges, iaitu selaput yang menyelubungi otak dan saraf tunjang. Ia merupakan tumor otak primer paling lazim dalam kalangan orang dewasa, dan kira-kira 80% adalah tumor gred 1 yang benigna dan tumbuh perlahan. Tumor kecil tanpa gejala selalunya boleh dipantau dengan MRI berkala; tumor yang menyebabkan gejala atau semakin membesar biasanya dirawat dengan pembedahan, kadangkala diikuti radioterapi. Dr Nor Faizal Ahmad Bahuri, pakar perunding bedah saraf lulusan Oxford di Tawakkal Specialist Hospital, Kuala Lumpur, merawat meningioma benigna dan atipikal, termasuk tumor pangkal tengkorak.
 
-Meningioma adalah tumor otak primer yang paling lazim di kalangan orang dewasa — merangkumi lebih 36% daripada semua tumor otak primer. Kebanyakannya bersifat benigna (bukan kanser). Pertumbuhannya selalunya perlahan. Dan apabila dikesan awal dan diuruskan dengan baik, kebanyakannya boleh sembuh.
+Meningioma adalah tumor otak primer yang paling lazim di kalangan orang dewasa — kira-kira 4 daripada setiap 10 tumor otak dan saraf tunjang primer dalam daftar kebangsaan terbesar.<sup>[3](#rujukan)</sup> Kebanyakannya bersifat benigna (bukan kanser). Pertumbuhannya selalunya perlahan. Dan apabila dikesan awal dan diuruskan dengan baik, kebanyakannya boleh dirawat dengan jayanya.
 
 Ini adalah keadaan di mana proses membuat keputusan oleh pakar bedah adalah sama pentingnya dengan pembedahan itu sendiri — kerana bukan semua meningioma perlu dibedah dengan segera, dan pembedahan yang salah pada masa yang salah boleh membawa lebih banyak mudarat daripada kebaikan.
 
@@ -34,9 +34,9 @@ Ini adalah keadaan di mana proses membuat keputusan oleh pakar bedah adalah sama
 
 ## Apakah Itu Meningioma?
 
-Meningioma adalah tumor yang tumbuh daripada meninges — selaput pelindung tiga lapisan yang mengelilingi otak dan saraf tunjang. Majoritinya (80–85%) adalah Gred I: benigna, tumbuh dengan perlahan, dan jarang merebak.
+Meningioma adalah tumor yang tumbuh daripada meninges — selaput pelindung tiga lapisan yang mengelilingi otak dan saraf tunjang. Majoritinya (kira-kira 80%) adalah Gred 1: benigna, tumbuh dengan perlahan, dan jarang merebak.<sup>[1](#rujukan),[2](#rujukan)</sup>
 
-Ia lebih lazim di kalangan wanita (nisbah 2:1), dan biasanya didiagnosis pada orang dewasa berumur 40–70 tahun. Ia boleh terjadi di mana-mana sahaja di sepanjang permukaan otak atau pangkal tengkorak — dan lokasinya menentukan kedua-dua simptom dan tahap kerumitan pembedahan, jauh lebih penting daripada gred tumor itu sendiri.
+Ia lebih lazim di kalangan wanita,<sup>[3](#rujukan)</sup> dan biasanya didiagnosis pada orang dewasa berumur 40–70 tahun. Ia boleh terjadi di mana-mana sahaja di sepanjang permukaan otak atau pangkal tengkorak — dan lokasinya menentukan kedua-dua simptom dan tahap kerumitan pembedahan, jauh lebih penting daripada gred tumor itu sendiri.
 
 ---
 
@@ -104,7 +104,7 @@ Jika anda diberitahu anda mempunyai meningioma yang ditemui secara tidak sengaja
 
 Reseksi pembedahan yang lengkap — membuang tumor beserta titik perlekatannya pada dura — memberikan hasil jangka panjang yang terbaik dan kadar berulang yang paling rendah.
 
-**Sistem Gred Simpson** mengklasifikasikan tahap kelengkapan pembuangan meningioma: Gred I (pembuangan lengkap termasuk sinus dura) membawa kadar berulang <10% dalam tempoh 10 tahun. Gred IV–V membawa risiko berulang yang lebih tinggi dan biasanya memerlukan radioterapi tambahan.
+**Sistem Gred Simpson** mengklasifikasikan tahap kelengkapan pembuangan meningioma: Dalam siri asal Simpson, 9% pembuangan Gred I (lengkap, termasuk tapak lekatan dura dan tulang yang terlibat) berulang, berbanding 19% bagi Gred II dan 44% bagi Gred IV.<sup>[4](#rujukan)</sup> Pembuangan yang kurang lengkap sering memerlukan radioterapi selepas itu.<sup>[2](#rujukan)</sup>
 
 Untuk meningioma pangkal tengkorak, matlamatnya berbeza: **pemeliharaan saraf dan salur darah menjadi sama pentingnya dengan tahap pembuangan tumor.** Mencuba untuk membuang setiap sel tumor hingga habis dengan mengorbankan penglihatan, pendengaran, atau pergerakan muka bukanlah pertukaran yang wajar. Saya akan membincangkan perkara ini secara khusus dengan anda sebelum sebarang pembedahan pangkal tengkorak.
 
@@ -134,7 +134,7 @@ Untuk meningioma pangkal tengkorak, matlamatnya berbeza: **pemeliharaan saraf da
 Tidak semestinya. Meningioma kecil tanpa simptom pada orang dewasa yang sihat selalunya selamat untuk dipantau dengan MRI setiap 6 bulan untuk tahun pertama, kemudian setiap tahun jika stabil. Keputusan bergantung pada umur, kesihatan, lokasi tumor, dan kadar pertumbuhannya. Saya perlu menyemak imbasan anda sebelum mengesyorkan pembedahan.
 
 **S: Adakah pembedahan akan menyembuhkan saya?**
-Untuk meningioma Gred I dengan pembuangan lengkap (Gred Simpson I/II), kadar kesembuhan jangka panjang melebihi 90%. Meningioma Gred II mempunyai kadar berulang yang lebih tinggi — radioterapi tambahan dapat mengurangkannya. Pemeriksaan MRI susulan secara berkala adalah perlu.
+Pembuangan lengkap tumor bersama tapak lekatan duranya memberi peluang paling rendah untuk tumor kembali: dalam siri asal Simpson, 9% daripada pembuangan lengkap ini berulang. Meningioma Gred II lebih kerap berulang, dan radioterapi selepas pembedahan dapat mengurangkannya. Pemeriksaan MRI susulan secara berkala adalah perlu.<sup>[4](#rujukan)</sup>
 
 **S: Saya diberitahu meningioma saya berdekatan dengan salur darah utama. Adakah ia berbahaya?**
 Kedekatan dengan sinus kavernosus, sinus sagital superior, atau salur darah serebrum utama meningkatkan kerumitan pembedahan dengan ketara. Di sinilah pengalaman pakar bedah, bukan sekadar teknik, menjadi penting. Saya akan tunjukkan anatomi salur darah pada imbasan MRI anda dan terangkan dengan tepat apakah risikonya.
@@ -154,6 +154,8 @@ Garis panduan dan kajian di sebalik fakta perubatan di halaman ini.
 
 1. Louis DN, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. *Neuro-Oncology*. 2021;23(8):1231–1251. [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)
 2. Goldbrunner R, et al. EANO guideline on the diagnosis and management of meningiomas. *Neuro-Oncology*. 2021;23(11):1821–1834. [doi:10.1093/neuonc/noab150](https://doi.org/10.1093/neuonc/noab150)
+3. Price M, et al. CBTRUS Statistical Report: primary brain and other central nervous system tumors diagnosed in the United States in 2017–2021. *Neuro-Oncology*. 2024;26(Suppl 6):vi1–vi85. [doi:10.1093/neuonc/noae145](https://doi.org/10.1093/neuonc/noae145)
+4. Simpson D. The recurrence of intracranial meningiomas after surgical treatment. *J Neurol Neurosurg Psychiatry*. 1957;20(1):22–39. [doi:10.1136/jnnp.20.1.22](https://doi.org/10.1136/jnnp.20.1.22)
 
 ---
 *Untuk tujuan pendidikan sahaja. Keputusan rawatan memerlukan konsultasi secara langsung dengan pakar bedah neuro yang bertauliah.*

@@ -35,7 +35,7 @@ Gliomas arise from glial cells — the support cells of the central nervous syst
 | Grade 1 | Pilocytic Astrocytoma | Primarily paediatric; often curable with surgery |
 | Grade 2 | Diffuse Astrocytoma / Oligodendroglioma | Slow-growing; IDH-mutant status is favourable |
 | Grade 3 | Anaplastic Astrocytoma / Anaplastic Oligodendroglioma | More aggressive; surgery + radiotherapy + chemotherapy |
-| Grade 4 | Glioblastoma (GBM) | Most aggressive; median survival 15–18 months with maximal treatment |
+| Grade 4 | Glioblastoma (GBM) | Most aggressive; median survival about 15 months with standard treatment<sup>[3](#sources)</sup> |
 
 ---
 
@@ -59,10 +59,10 @@ I request full molecular profiling on every glioma case at the time of surgery. 
 
 ## Glioblastoma (GBM): What You Need to Know
 
-GBM is the most common and aggressive primary brain tumour in adults. It is Grade 4, IDH-wildtype, and infiltrative by nature — which means complete surgical removal is not achievable. The goal of surgery is **maximal safe resection**: remove as much tumour as possible while preserving function.
+GBM is the most common malignant primary brain tumour in adults, and the most aggressive.<sup>[6](#sources)</sup> It is Grade 4, IDH-wildtype,<sup>[1](#sources)</sup> and infiltrative by nature — which means complete surgical removal is not achievable. The goal of surgery is **maximal safe resection**: remove as much tumour as possible while preserving function.
 
 **Why does extent of resection matter if you can't remove it all?**
-Multiple studies confirm that patients with >98% resection survive significantly longer than those with subtotal resection, even though microscopic disease always remains. Reducing tumour bulk:
+In a study of 416 patients, removing 98% or more of the tumour was linked to longer survival (median 13 months against 8.8 months), even though microscopic disease always remains.<sup>[4](#sources)</sup> Reducing tumour bulk:
 - Relieves mass effect and oedema
 - Reduces corticosteroid dependence
 - Improves response to subsequent radiation and chemotherapy
@@ -73,7 +73,7 @@ Multiple studies confirm that patients with >98% resection survive significantly
 2. Adjuvant temozolomide for 6 cycles
 3. Consider tumour treating fields (TTF) device for eligible patients
 
-With maximal treatment, median overall survival for GBM is 15–18 months. With MGMT methylation, this improves to 20–24 months. Long-term survivors (>5 years) exist and are more common with IDH-mutant disease.
+In the trial that set today's standard, median survival with radiotherapy plus temozolomide was 14.6 months, and 26.5% of patients were alive at 2 years.<sup>[3](#sources)</sup> When the tumour's MGMT gene is methylated, median survival in the same trial rose to 21.7 months.<sup>[5](#sources)</sup> Long-term survivors (beyond 5 years) do exist. Under the 2021 WHO classification, IDH-mutant grade 4 tumours are no longer called glioblastoma: they are IDH-mutant astrocytomas, and they carry a better outlook.<sup>[1](#sources)</sup>
 
 I do not tell patients these numbers to discourage them. I tell them because making decisions about treatment intensity, quality of life, and time with family requires honest information.
 
@@ -141,6 +141,9 @@ The guidelines and trials behind the medical facts on this page.
 1. Louis DN, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. *Neuro-Oncology*. 2021;23(8):1231–1251. [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)
 2. Weller M, et al. EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood. *Nat Rev Clin Oncol*. 2021;18(3):170–186. [doi:10.1038/s41571-020-00447-z](https://doi.org/10.1038/s41571-020-00447-z)
 3. Stupp R, et al. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. *N Engl J Med*. 2005;352(10):987–996. [doi:10.1056/NEJMoa043330](https://doi.org/10.1056/NEJMoa043330)
+4. Lacroix M, et al. A multivariate analysis of 416 patients with glioblastoma multiforme: prognosis, extent of resection, and survival. *J Neurosurg*. 2001;95(2):190–198. [doi:10.3171/jns.2001.95.2.0190](https://doi.org/10.3171/jns.2001.95.2.0190)
+5. Hegi ME, et al. MGMT gene silencing and benefit from temozolomide in glioblastoma. *N Engl J Med*. 2005;352(10):997–1003. [doi:10.1056/NEJMoa043331](https://doi.org/10.1056/NEJMoa043331)
+6. Price M, et al. CBTRUS Statistical Report: primary brain and other central nervous system tumors diagnosed in the United States in 2017–2021. *Neuro-Oncology*. 2024;26(Suppl 6):vi1–vi85. [doi:10.1093/neuonc/noae145](https://doi.org/10.1093/neuonc/noae145)
 
 ---
 *Educational purposes only. Treatment decisions require direct consultation with a qualified neurosurgeon following review of your specific imaging and molecular data.*

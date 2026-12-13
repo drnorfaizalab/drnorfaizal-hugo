@@ -15,10 +15,10 @@ medicalCondition: "Chronic Back Pain"
 ogImage: "/images/og-pain.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 faq_schema:
   - question: "I had a discectomy two years ago and I'm still in pain. Is there anything left to try?"
-    answer: "Yes. Failed back surgery syndrome is exactly what spinal cord stimulation was developed for. The PROCESS trial showed SCS was more effective than reoperation in this situation. A consultation with MRI review will clarify whether you're a candidate."
+    answer: "Yes. Failed back surgery syndrome is one of the main reasons spinal cord stimulation is used. The PROCESS trial showed SCS gave better leg-pain relief than medication alone in this situation. A consultation with MRI review will clarify whether you're a candidate."
   - question: "How is radiofrequency ablation different from a steroid injection?"
     answer: "A steroid injection reduces inflammation — the effect is temporary (weeks to months) and doesn't address the nerve itself. Radiofrequency ablation thermally disables the pain-carrying nerve fibres — effect lasts 9–18 months and the procedure is repeatable. For facet joint pain, RFA is the more durable intervention."
   - question: "Will I need general anaesthesia?"
@@ -31,7 +31,7 @@ faq_schema:
 
 **In short:** Chronic back pain is back pain lasting more than 3 months. Common sources are the facet joints, the intervertebral discs and compressed nerve roots. When physiotherapy and medication have failed, interventional procedures such as diagnostic nerve blocks, radiofrequency ablation and spinal cord stimulation target the pain source directly, often without open surgery. Dr Nor Faizal Ahmad Bahuri, a neurosurgeon and interventional pain specialist at Tawakkal Specialist Hospital, Kuala Lumpur, offers these treatments.
 
-Chronic back pain is Malaysia's most common disabling condition. Over 80% of adults will experience significant back pain at some point. For most, it resolves. For a significant minority — perhaps 10–15% — pain persists beyond 3 months, becomes the defining feature of daily life, and resists everything thrown at it: physiotherapy, NSAIDs, nerve blocks from the GP, even back surgery.
+Low back pain is the leading cause of years lived with disability worldwide: in 2020 it affected 619 million people.<sup>[1](#sources)</sup> For most, an episode settles. For a minority, pain persists beyond 3 months, becomes the defining feature of daily life, and resists everything thrown at it: physiotherapy, NSAIDs, nerve blocks from the GP, even back surgery.
 
 I am a neurosurgeon who has specialised in interventional pain management. My training at the University of Malaya and my DPhil research at Oxford inform a fundamental belief: **chronic pain is a medical condition, not a character flaw.** It has neurobiological mechanisms. It has treatable targets. The right procedure, for the right patient, applied at the right anatomical level, changes lives.
 
@@ -50,17 +50,17 @@ Pain originating from a degenerate intervertebral disc, without significant hern
 **Treatment:** Intradiscal procedures or spinal cord stimulation for refractory cases.
 
 ### Radiculopathy (Nerve Root Pain)
-Shooting pain, numbness, or weakness in the leg following the distribution of a compressed nerve root. The L4/L5 and L5/S1 levels account for over 95% of lumbar radiculopathy cases.
+Shooting pain, numbness, or weakness in the leg following the distribution of a compressed nerve root. Most lumbar radiculopathy arises at the L4/L5 and L5/S1 levels.
 
 **Treatment:** Transforaminal epidural steroid injection → surgical decompression for significant motor deficit or failure of conservative management.
 
 ### Failed Back Surgery Syndrome (FBSS)
-Persistent or recurrent pain after technically successful spine surgery. Affects 10–40% of patients following lumbar surgery. This is not a surgical failure in the traditional sense — it reflects the complex neuroplastic changes that accompany chronic spinal pain.
+Persistent or recurrent pain after technically successful spine surgery. It affects a meaningful minority of patients after lumbar surgery. This is not a surgical failure in the traditional sense — it reflects the complex neuroplastic changes that accompany chronic spinal pain.
 
-**Spinal cord stimulation is the evidence-based treatment for FBSS** and is significantly more effective than repeat surgery or escalating opioid therapy. Multiple randomised controlled trials support this.
+**Spinal cord stimulation is an evidence-based treatment for FBSS.** In a randomised trial, it gave better pain relief, function and quality of life than medical management alone,<sup>[3](#sources)</sup> and NICE recommends it for selected patients.<sup>[4](#sources)</sup>
 
 ### Sacroiliac Joint (SIJ) Pain
-The sacroiliac joint — connecting the sacrum to the pelvis — is responsible for 15–30% of chronic low back pain, but is frequently overlooked. Diagnosis requires specific provocation tests and fluoroscopically guided SIJ injection.
+The sacroiliac joint — connecting the sacrum to the pelvis — is the pain source in about 15–25% of patients with axial low back pain, but is frequently overlooked.<sup>[2](#sources)</sup> Diagnosis requires specific provocation tests and fluoroscopically guided SIJ injection.
 
 **Treatment:** SIJ injection → radiofrequency ablation of lateral branch nerves.
 
@@ -88,7 +88,7 @@ A small pulse generator (similar to a pacemaker) is implanted under the skin. Th
 
 **Trial period:** A 5–7 day trial with external generator precedes permanent implant. If ≥50% pain reduction is achieved, permanent implant follows.
 
-**Results:** 50–70% of carefully selected patients achieve >50% pain reduction, with improved function and reduced opioid use. Evidence for SCS in FBSS is robust — it is endorsed by NICE (UK) and multiple international pain guidelines.
+**Results:** In the main randomised trial (100 patients with FBSS), 48% of those given SCS achieved at least 50% leg-pain relief at 6 months, against 9% on medical management alone. SCS also improved function and quality of life. About a third had a device-related complication within a year, so careful selection and follow-up matter.<sup>[3](#sources)</sup> NICE recommends SCS for selected patients with neuropathic pain.<sup>[4](#sources)</sup>
 
 I perform both trial lead placement and permanent SCS implant at Tawakkal Specialist Hospital.
 
@@ -117,7 +117,7 @@ If you have been told by a pain clinic that "nothing more can be done," a neuros
 ## Frequently Asked Questions
 
 **Q: I had a discectomy two years ago and I'm still in pain. Is there anything left to try?**
-Yes. Failed back surgery syndrome is exactly what spinal cord stimulation was developed for. The PROCESS trial showed SCS was more effective than reoperation in this situation. A consultation with MRI review will clarify whether you're a candidate.
+Yes. Failed back surgery syndrome is one of the main reasons spinal cord stimulation is used. The PROCESS trial showed SCS gave better leg-pain relief than medication alone in this situation.<sup>[3](#sources)</sup> A consultation with MRI review will clarify whether you're a candidate.
 
 **Q: How is radiofrequency ablation different from a steroid injection?**
 A steroid injection reduces inflammation — the effect is temporary (weeks to months) and doesn't address the nerve itself. Radiofrequency ablation thermally disables the pain-carrying nerve fibres — effect lasts 9–18 months and the procedure is repeatable. For facet joint pain, RFA is the more durable intervention.
@@ -137,6 +137,15 @@ Bring your MRI scans, a list of all treatments you've tried, and a pain diary if
 **WhatsApp the clinic:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20I%20would%20like%20a%20consultation%20for%20chronic%20back%20pain.)
 **Book online:** [Tawakkal Appointment Portal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **Call the clinic:** +603-4026 7777 ext 5099
+
+## Sources
+
+The guidelines and trials behind the medical facts on this page.
+
+1. GBD 2021 Low Back Pain Collaborators. Global, regional, and national burden of low back pain, 1990–2020, its attributable risk factors, and projections to 2050. *Lancet Rheumatol*. 2023;5(6):e316–e329. [doi:10.1016/S2665-9913(23)00098-X](https://doi.org/10.1016/S2665-9913(23)00098-X)
+2. Cohen SP. Sacroiliac joint pain: a comprehensive review of anatomy, diagnosis, and treatment. *Anesth Analg*. 2005;101(5):1440–1453. [doi:10.1213/01.ANE.0000180831.60169.EA](https://doi.org/10.1213/01.ANE.0000180831.60169.EA)
+3. Kumar K, et al. Spinal cord stimulation versus conventional medical management for neuropathic pain: a multicentre randomised controlled trial in patients with failed back surgery syndrome. *Pain*. 2007;132(1–2):179–188. [doi:10.1016/j.pain.2007.07.028](https://doi.org/10.1016/j.pain.2007.07.028)
+4. National Institute for Health and Care Excellence. Spinal cord stimulation for chronic pain of neuropathic or ischaemic origin. Technology appraisal guidance TA159. 2008. [nice.org.uk/guidance/ta159](https://www.nice.org.uk/guidance/ta159)
 
 ---
 *Educational purposes only. All treatment decisions require direct clinical consultation.*

@@ -35,7 +35,7 @@ Glioma berpunca daripada sel glia — iaitu sel-sel sokongan dalam sistem saraf 
 | Gred 1 | Pilocytic Astrocytoma | Lazimnya pada kanak-kanak; selalunya boleh sembuh dengan pembedahan |
 | Gred 2 | Diffuse Astrocytoma / Oligodendroglioma | Tumbuh perlahan; status IDH-mutan adalah petanda baik |
 | Gred 3 | Anaplastic Astrocytoma / Anaplastic Oligodendroglioma | Lebih agresif; memerlukan pembedahan + radioterapi + kemoterapi |
-| Gred 4 | Glioblastoma (GBM) | Paling agresif; jangka hayat median 15–18 bulan dengan rawatan maksimum |
+| Gred 4 | Glioblastoma (GBM) | Paling agresif; jangka hayat median kira-kira 15 bulan dengan rawatan standard<sup>[3](#rujukan)</sup> |
 
 ---
 
@@ -59,10 +59,10 @@ Saya akan meminta profil molekul yang lengkap bagi setiap kes glioma semasa pemb
 
 ## Glioblastoma (GBM): Apa yang Anda Perlu Tahu
 
-GBM adalah tumor otak primer yang paling lazim dan paling agresif dalam kalangan orang dewasa. Ia adalah Gred 4, jenis IDH-wildtype, dan bersifat menyusup — ini bermakna pembuangan sepenuhnya melalui pembedahan adalah mustahil. Matlamat pembedahan adalah **reseksi selamat yang maksimum (maximal safe resection)**: membuang sebanyak mungkin tumor sambil memelihara fungsi otak.
+GBM adalah tumor otak primer malignan yang paling lazim dalam kalangan orang dewasa, dan yang paling agresif.<sup>[6](#rujukan)</sup> Ia adalah Gred 4, jenis IDH-wildtype,<sup>[1](#rujukan)</sup> dan bersifat menyusup — ini bermakna pembuangan sepenuhnya melalui pembedahan adalah mustahil. Matlamat pembedahan adalah **reseksi selamat yang maksimum (maximal safe resection)**: membuang sebanyak mungkin tumor sambil memelihara fungsi otak.
 
 **Mengapa tahap pembuangan penting jika tidak semua boleh dibuang?**
-Pelbagai kajian mengesahkan bahawa pesakit yang menjalani reseksi >98% mempunyai jangka hayat yang lebih panjang berbanding mereka yang menjalani reseksi separa, walaupun sel-sel mikroskopik masih tertinggal. Mengurangkan saiz tumor dapat:
+Dalam kajian ke atas 416 pesakit, pembuangan 98% atau lebih tumor dikaitkan dengan jangka hayat yang lebih panjang (median 13 bulan berbanding 8.8 bulan), walaupun sel-sel mikroskopik masih tertinggal.<sup>[4](#rujukan)</sup> Mengurangkan saiz tumor dapat:
 - Melegakan tekanan dan bengkak (edema)
 - Mengurangkan kebergantungan pada kortikosteroid
 - Meningkatkan tindak balas terhadap radiasi dan kemoterapi
@@ -73,7 +73,7 @@ Pelbagai kajian mengesahkan bahawa pesakit yang menjalani reseksi >98% mempunyai
 2. Kemoterapi temozolomide tambahan untuk 6 kitaran
 3. Pertimbangkan penggunaan peranti *tumour treating fields* (TTF) untuk pesakit yang layak
 
-Dengan rawatan maksimum, jangka hayat median untuk GBM adalah 15–18 bulan. Dengan metilasi MGMT, ia boleh meningkat kepada 20–24 bulan. Terdapat pesakit yang hidup untuk jangka masa panjang (>5 tahun) dan ia lebih lazim bagi mereka yang mempunyai penyakit jenis IDH-mutan.
+Dalam kajian yang menetapkan standard rawatan hari ini, jangka hayat median dengan radioterapi dan temozolomide ialah 14.6 bulan, dan 26.5% pesakit masih hidup selepas 2 tahun.<sup>[3](#rujukan)</sup> Apabila gen MGMT tumor mengalami metilasi, jangka hayat median dalam kajian yang sama meningkat kepada 21.7 bulan.<sup>[5](#rujukan)</sup> Terdapat pesakit yang hidup melebihi 5 tahun. Di bawah klasifikasi WHO 2021, tumor gred 4 jenis IDH-mutan tidak lagi dipanggil glioblastoma: ia dinamakan astrocytoma IDH-mutan, dan prognosisnya lebih baik.<sup>[1](#rujukan)</sup>
 
 Saya tidak memberitahu pesakit angka-angka ini untuk melemahkan semangat mereka. Saya beritahu kerana untuk membuat keputusan tentang rawatan, kualiti hidup, dan masa bersama keluarga, maklumat yang jujur amat diperlukan.
 
@@ -141,6 +141,9 @@ Garis panduan dan kajian di sebalik fakta perubatan di halaman ini.
 1. Louis DN, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. *Neuro-Oncology*. 2021;23(8):1231–1251. [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)
 2. Weller M, et al. EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood. *Nat Rev Clin Oncol*. 2021;18(3):170–186. [doi:10.1038/s41571-020-00447-z](https://doi.org/10.1038/s41571-020-00447-z)
 3. Stupp R, et al. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. *N Engl J Med*. 2005;352(10):987–996. [doi:10.1056/NEJMoa043330](https://doi.org/10.1056/NEJMoa043330)
+4. Lacroix M, et al. A multivariate analysis of 416 patients with glioblastoma multiforme: prognosis, extent of resection, and survival. *J Neurosurg*. 2001;95(2):190–198. [doi:10.3171/jns.2001.95.2.0190](https://doi.org/10.3171/jns.2001.95.2.0190)
+5. Hegi ME, et al. MGMT gene silencing and benefit from temozolomide in glioblastoma. *N Engl J Med*. 2005;352(10):997–1003. [doi:10.1056/NEJMoa043331](https://doi.org/10.1056/NEJMoa043331)
+6. Price M, et al. CBTRUS Statistical Report: primary brain and other central nervous system tumors diagnosed in the United States in 2017–2021. *Neuro-Oncology*. 2024;26(Suppl 6):vi1–vi85. [doi:10.1093/neuonc/noae145](https://doi.org/10.1093/neuonc/noae145)
 
 ---
 *Untuk tujuan pendidikan sahaja. Keputusan rawatan memerlukan konsultasi langsung dengan pakar bedah saraf bertauliah selepas penilaian data pengimejan dan molekul spesifik anda.*

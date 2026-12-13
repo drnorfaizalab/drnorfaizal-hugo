@@ -14,12 +14,12 @@ medicalCondition: "Paediatric Brain Tumour"
 ogImage: "/images/og-brain.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 ---
 
 # Brain Tumour in Children: A Malaysian Parent's Guide
 
-**In short:** Brain and spinal cord tumours are the second most common childhood cancer after leukaemia and the most common solid tumour in children. Common types include medulloblastoma, astrocytoma and ependymoma. Many are highly treatable: medulloblastoma survival exceeds 70–80% with modern surgery, radiotherapy and chemotherapy. Early diagnosis and surgery by an experienced neurosurgeon most influence outcome. Dr Nor Faizal Ahmad Bahuri treats childhood brain tumours at Tawakkal Specialist Hospital, Kuala Lumpur.
+**In short:** Brain and spinal cord tumours are the second most common childhood cancer after leukaemia and the most common solid tumour in children. Common types include medulloblastoma, astrocytoma and ependymoma. Many are highly treatable: in a large trial, 86% of children with average-risk medulloblastoma were alive 5 years after modern surgery, radiotherapy and chemotherapy. Early diagnosis and surgery by an experienced neurosurgeon most influence outcome. Dr Nor Faizal Ahmad Bahuri treats childhood brain tumours at Tawakkal Specialist Hospital, Kuala Lumpur.
 
 There is nothing that prepares you for hearing that your child has a brain tumour. In over 18 years of neurosurgical practice, I have seen what this moment does to families. The fear is absolute. The questions come faster than anyone can answer them.
 
@@ -29,9 +29,9 @@ This page is my attempt to answer the most important ones — clearly, honestly,
 
 ## How Common Are Brain Tumours in Children?
 
-Brain and spinal cord tumours are the **second most common childhood cancer** after leukaemia, and the **most common solid tumour** in children. In Malaysia, as globally, they account for approximately 20–25% of all paediatric cancers.
+Brain and spinal cord tumours are the **second most common childhood cancer** after leukaemia, and the **most common solid tumour** in children. In international registry data, they make up about 1 in 5 cancers in children under 15.<sup>[1](#sources)</sup>
 
-The important difference from adult brain tumours: **many childhood brain tumours are highly treatable.** Medulloblastoma, the most common malignant paediatric brain tumour, has an overall survival rate exceeding 70–80% with modern multimodal treatment. This is not the death sentence it once was.
+The important difference from adult brain tumours: **many childhood brain tumours are highly treatable.** Medulloblastoma, the most common malignant paediatric brain tumour, now has 5-year survival of about 86% in average-risk children treated with modern multimodal therapy.<sup>[2](#sources)</sup> This is not the death sentence it once was.
 
 Early diagnosis and surgery at a centre with neurosurgical expertise are the two factors that most influence outcome. That's why finding the right surgeon matters — and why you're right to be doing your research.
 
@@ -44,23 +44,23 @@ The most common malignant brain tumour in children. Arises in the cerebellum —
 
 **Symptoms:** Headaches (especially on waking), vomiting, unsteady gait, clumsiness, vision changes.
 **Treatment:** Surgical resection → radiation therapy → chemotherapy. The goal of surgery is maximum safe resection — the more tumour removed, the better the outcome.
-**Prognosis:** 70–80% five-year survival for standard-risk patients with modern protocols.
+**Prognosis:** In a trial of 379 children with average-risk medulloblastoma that had not spread, 5-year survival was 86%. Where the tumour had spread, the outlook was much lower.<sup>[2](#sources)</sup>
 
 ### Ependymoma
 Arises from the ependymal cells lining the ventricles (fluid-filled spaces) of the brain. Can occur in the posterior fossa (infratentorial) or the cerebral hemispheres (supratentorial).
 
 **Symptoms:** Hydrocephalus (fluid build-up causing raised pressure), headache, nausea, vomiting.
-**Treatment:** Surgery is the cornerstone — extent of resection is the most important prognostic factor. Radiation follows.
+**Treatment:** Surgery is the cornerstone — extent of resection is a major prognostic factor. Radiation follows.<sup>[3](#sources)</sup>
 **Prognosis:** Varies significantly with grade and extent of resection.
 
 ### Astrocytoma (Pilocytic & Diffuse)
-The most common brain tumour type across all ages, including children. Ranges from pilocytic astrocytoma (Grade I — frequently curable with surgery alone) to diffuse intrinsic pontine glioma (DIPG — a brainstem tumour with very limited surgical options).
+A common brain tumour type in children. Ranges from pilocytic astrocytoma (Grade I — frequently curable with surgery alone) to diffuse intrinsic pontine glioma (DIPG — a brainstem tumour with very limited surgical options).
 
-**Pilocytic astrocytoma:** Often cystic, well-circumscribed, frequently in the cerebellum. Excellent prognosis after complete resection.
+**Pilocytic astrocytoma:** Often cystic, well-circumscribed, frequently in the cerebellum. Excellent prognosis, especially after complete resection.<sup>[4](#sources)</sup>
 **Diffuse astrocytoma:** More infiltrative. Management depends on location, grade, and molecular profile.
 
 ### Craniopharyngioma
-A benign but locally aggressive tumour arising near the pituitary gland. Despite being Grade I, it causes significant problems — visual impairment, hormonal deficiency, and obesity from hypothalamic involvement.
+A benign but locally aggressive tumour arising near the pituitary gland. Despite being Grade I, it causes significant problems — visual impairment, hormonal deficiency, and obesity from hypothalamic involvement.<sup>[5](#sources)</sup>
 
 **Treatment:** Surgery ± radiotherapy. Requires endocrinology co-management for long-term hormone replacement.
 
@@ -153,13 +153,13 @@ I coordinate with paediatric specialists at Tawakkal and through our referral ne
 
 I believe parents deserve honest information — not false reassurance, and not unnecessary despair.
 
-| Tumour Type | 5-Year Survival (Modern Protocols) |
+| Tumour Type | What the evidence shows |
 |---|---|
-| Pilocytic Astrocytoma (Grade I) | >90% |
-| Medulloblastoma (Standard Risk) | 75–85% |
-| Ependymoma (complete resection) | 60–75% |
-| DIPG | <10% (clinical trial participation recommended) |
-| Craniopharyngioma | 85–90% (but significant long-term morbidity) |
+| Pilocytic Astrocytoma (Grade 1) | Excellent long-term outlook in children, best after complete removal<sup>[4](#sources)</sup> |
+| Medulloblastoma (average risk, no spread) | 86% alive at 5 years<sup>[2](#sources)</sup> |
+| Ependymoma (children under 3) | 61% alive at 10 years after complete removal, 38% after partial removal<sup>[3](#sources)</sup> |
+| DIPG | Median survival 11 months; 10% alive at 2 years, 2% at 5 years (clinical trial participation recommended)<sup>[6](#sources)</sup> |
+| Craniopharyngioma | Most children survive long term, but hormone, vision and weight problems are common, and the death rate remains well above that of other children<sup>[5](#sources)</sup> |
 
 These are population statistics. Your child is not a statistic. Outcomes vary significantly based on tumour location, extent of resection, molecular subtype, and the treatment team. What I can tell you is that the single modifiable factor most within our control is **the quality of the initial surgery.** Maximum safe resection — done right the first time — gives the best foundation for everything that follows.
 
@@ -190,6 +190,17 @@ Ask every question you have. Bring a notebook. Bring your partner, your parents,
 *Tawakkal Specialist Hospital, Jalan Pahang Barat, Kuala Lumpur*
 
 For referring paediatricians and physicians: [GP & Specialist Referral Information →](/about/for-doctors/)
+
+## Sources
+
+The registries and studies behind the medical facts on this page.
+
+1. Steliarova-Foucher E, et al. International incidence of childhood cancer, 2001–10: a population-based registry study. *Lancet Oncol*. 2017;18(6):719–731. [doi:10.1016/S1470-2045(17)30186-9](https://doi.org/10.1016/S1470-2045(17)30186-9)
+2. Packer RJ, et al. Phase III study of craniospinal radiation therapy followed by adjuvant chemotherapy for newly diagnosed average-risk medulloblastoma. *J Clin Oncol*. 2006;24(25):4202–4208. [doi:10.1200/JCO.2006.06.4980](https://doi.org/10.1200/JCO.2006.06.4980)
+3. Snider CA, et al. Impact of radiation therapy and extent of resection for ependymoma in young children: a population-based study. *Pediatr Blood Cancer*. 2018;65(3):e26880. [doi:10.1002/pbc.26880](https://doi.org/10.1002/pbc.26880)
+4. Yang W, et al. Comparison of adult and pediatric pilocytic astrocytomas using competing risk analysis: a population-based study. *Clin Neurol Neurosurg*. 2022;212:107084. [doi:10.1016/j.clineuro.2021.107084](https://doi.org/10.1016/j.clineuro.2021.107084)
+5. Olsson DS, et al. Excess mortality and morbidity in patients with craniopharyngioma, especially in patients with childhood onset: a population-based study in Sweden. *J Clin Endocrinol Metab*. 2015;100(2):467–474. [doi:10.1210/jc.2014-3525](https://doi.org/10.1210/jc.2014-3525)
+6. Hoffman LM, et al. Clinical, radiologic, pathologic, and molecular characteristics of long-term survivors of diffuse intrinsic pontine glioma (DIPG): a collaborative report from the International and European Society for Pediatric Oncology DIPG Registries. *J Clin Oncol*. 2018;36(19):1963–1972. [doi:10.1200/JCO.2017.75.9308](https://doi.org/10.1200/JCO.2017.75.9308)
 
 ---
 
