@@ -38,9 +38,9 @@ Jika anda telah bertahun-tahun mengambil ubat-ubatan pencegahan tetapi masih ker
 
 ## Apa yang Menjadikan Migrain "Kronik"?
 
-Persatuan Sakit Kepala Antarabangsa (*International Headache Society*) mentakrifkan **migrain kronik** sebagai sakit kepala selama 15 hari atau lebih dalam sebulan, untuk tempoh lebih daripada 3 bulan, dengan sekurang-kurangnya 8 hari memenuhi kriteria penuh migrain.
+Persatuan Sakit Kepala Antarabangsa (*International Headache Society*) mentakrifkan **migrain kronik** sebagai sakit kepala selama 15 hari atau lebih dalam sebulan, untuk tempoh lebih daripada 3 bulan, dengan sekurang-kurangnya 8 hari memenuhi kriteria penuh migrain.<sup>[1](#rujukan)</sup>
 
-Migrain kronik menjejaskan kira-kira 2% populasi global. Di Malaysia, ia sering kurang didiagnosis dan kurang dirawat. Ramai pesakit dinasihatkan untuk "menguruskan stres" atau diberi dos triptan yang semakin tinggi, yang secara paradoksnya boleh *memburukkan* kekerapan sakit kepala melalui sakit kepala akibat penggunaan ubat berlebihan (*medication overuse headache*, MOH).
+Migrain kronik menjejaskan kira-kira 1 hingga 2 daripada setiap 100 orang di seluruh dunia.<sup>[4](#rujukan)</sup> Ia sering tidak dirawat dengan secukupnya.<sup>[2](#rujukan)</sup> Ramai pesakit dinasihatkan untuk "menguruskan stres" atau diberi dos triptan yang semakin tinggi, yang secara paradoksnya boleh *memburukkan* kekerapan sakit kepala melalui sakit kepala akibat penggunaan ubat berlebihan (*medication overuse headache*, MOH).
 
 ---
 
@@ -104,7 +104,7 @@ Sekatan bersasar pada ganglion SPG — nod utama dalam laluan trigeminovaskular 
 Apabila sekatan saraf memberikan kelegaan sementara tetapi simptom berulang, RFA menghantar tenaga haba terkawal untuk melumpuhkan isyarat sakit saraf selama 6–12 bulan. Dilakukan di bawah panduan fluoroskopi dengan anestesia tempatan, biasanya sebagai prosedur harian.
 
 **Botulinum Toxin Jenis A (BOTOX) untuk Migrain Kronik**
-Protokol PREEMPT: 31 suntikan di seluruh kepala dan leher setiap 12 minggu. Diluluskan untuk migrain kronik (≥15 hari sakit kepala/bulan). Mengurangkan kekerapan sakit kepala sebanyak 50% dalam kira-kira 50% pesakit. Selamat untuk kegunaan jangka panjang.
+Protokol PREEMPT: 31 suntikan di seluruh kepala dan leher setiap 12 minggu. Diluluskan untuk migrain kronik (≥15 hari sakit kepala/bulan). Dalam dua kajian utama (1,384 orang dewasa), hari sakit kepala berkurang sebanyak 8.4 hari sebulan dengan Botox berbanding 6.6 hari dengan suntikan plasebo pada minggu ke-24. Rawatan berulang adalah selamat dan diterima baik.<sup>[2](#rujukan)</sup>
 
 ### Langkah 3: Intervensi Pembedahan
 Bagi pesakit yang dipilih dengan teliti dengan sakit kepala kluster yang sukar dirawat atau neuralgia oksipital yang tidak terkawal, pilihan pembedahan termasuk:
@@ -113,7 +113,7 @@ Bagi pesakit yang dipilih dengan teliti dengan sakit kepala kluster yang sukar d
 Elektrod perangsang saraf tunjang diletakkan secara perkutaneus pada paras saraf oksipital *greater*, memberikan neuromodulasi berterusan. Bukti menyokong penggunaannya dalam migrain kronik dan sakit kepala kluster yang sukar dirawat.
 
 **Dekrompresi Mikrovaskular (MVD)**
-Jika neuralgia trigeminal wujud bersama gangguan sakit kepala, MVD — mengalihkan atau membuang salur darah yang menekan saraf trigeminal di batang otak — memberikan kelegaan jangka panjang dalam >80% kes.
+Jika neuralgia trigeminal wujud bersama gangguan sakit kepala, MVD — mengalihkan atau membuang salur darah yang menekan saraf trigeminal di batang otak — memberi kelegaan berpanjangan kepada kebanyakan pesakit: dalam siri jangka panjang terbesar, 70% bebas sakit tanpa ubat 10 tahun selepas pembedahan.<sup>[5](#rujukan)</sup>
 
 ---
 
@@ -166,6 +166,8 @@ Garis panduan dan kajian di sebalik fakta perubatan di halaman ini.
 1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1–211. [doi:10.1177/0333102417738202](https://doi.org/10.1177/0333102417738202)
 2. Dodick DW, et al. OnabotulinumtoxinA for treatment of chronic migraine: pooled results from the PREEMPT clinical program. *Headache*. 2010;50(6):921–936. [doi:10.1111/j.1526-4610.2010.01678.x](https://doi.org/10.1111/j.1526-4610.2010.01678.x)
 3. Blumenfeld A, et al. Expert consensus recommendations for the performance of peripheral nerve blocks for headaches (American Headache Society). *Headache*. 2013;53(3):437–446. [doi:10.1111/head.12053](https://doi.org/10.1111/head.12053)
+4. Natoli JL, et al. Global prevalence of chronic migraine: a systematic review. *Cephalalgia*. 2010;30(5):599–609. [doi:10.1111/j.1468-2982.2009.01941.x](https://doi.org/10.1111/j.1468-2982.2009.01941.x)
+5. Barker FG, et al. The long-term outcome of microvascular decompression for trigeminal neuralgia. *N Engl J Med*. 1996;334(17):1077–1083. [doi:10.1056/NEJM199604253341701](https://doi.org/10.1056/NEJM199604253341701)
 
 ---
 *Untuk tujuan pendidikan sahaja. Semua keputusan rawatan memerlukan konsultasi klinikal secara langsung.*

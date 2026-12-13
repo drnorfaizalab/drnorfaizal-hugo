@@ -17,16 +17,16 @@ faq_schema:
   - question: "I have a 2 cm incidental meningioma. My GP wants to operate immediately. Is that right?"
     answer: "Not necessarily. A small, asymptomatic meningioma in an otherwise healthy adult can often be safely observed with 6-monthly MRI for the first year, then annually if stable. The decision depends on your age, health, tumour location, and growth rate. I would want to review your scans before recommending surgery."
   - question: "Will removing the meningioma cure me?"
-    answer: "For Grade I meningiomas with complete resection (Simpson Grade I/II), long-term cure rates exceed 90%. Grade II meningiomas have higher recurrence — adjuvant radiotherapy reduces this. Regular MRI follow-up is always necessary."
+    answer: "Complete removal of the tumour and its dural attachment gives the lowest chance of it coming back: in the original Simpson series, 9% of these complete removals recurred. Grade II meningiomas recur more often, and radiotherapy after surgery reduces this. Regular MRI follow-up is always necessary."
   - question: "I've been told my meningioma is near a major blood vessel. Is that dangerous?"
     answer: "Proximity to the cavernous sinus, superior sagittal sinus, or major cerebral vessels significantly increases surgical complexity. This is where surgical experience, not just technique, matters. I will show you the vascular anatomy on your MRI and explain exactly what the risks are."
 ---
 
 # Meningioma: Treatment, Surgery & Recovery in Malaysia
 
-**In short:** A meningioma is a tumour arising from the meninges, the membranes covering the brain and spinal cord. It is the most common primary brain tumour in adults, and 80–85% are benign, slow-growing grade 1 tumours. Small tumours without symptoms can often be monitored with regular MRI; symptomatic or growing tumours are usually treated with surgery, sometimes followed by radiotherapy. Dr Nor Faizal Ahmad Bahuri, an Oxford-trained consultant neurosurgeon at Tawakkal Specialist Hospital, Kuala Lumpur, manages benign and atypical meningiomas, including skull base tumours.
+**In short:** A meningioma is a tumour arising from the meninges, the membranes covering the brain and spinal cord. It is the most common primary brain tumour in adults, and about 80% are benign, slow-growing grade 1 tumours. Small tumours without symptoms can often be monitored with regular MRI; symptomatic or growing tumours are usually treated with surgery, sometimes followed by radiotherapy. Dr Nor Faizal Ahmad Bahuri, an Oxford-trained consultant neurosurgeon at Tawakkal Specialist Hospital, Kuala Lumpur, manages benign and atypical meningiomas, including skull base tumours.
 
-Meningioma is the most common primary brain tumour in adults — accounting for over 36% of all primary brain tumours. Most are benign. Most grow slowly. And when found early and managed well, most are curable.
+Meningioma is the most common primary brain tumour in adults — about 4 in every 10 primary brain and spinal tumours in the largest national registry.<sup>[3](#sources)</sup> Most are benign. Most grow slowly. And when found early and managed well, most can be treated successfully.
 
 This is a condition where the surgeon's decision-making matters as much as the surgery itself — because not every meningioma needs to be operated on immediately, and operating on the wrong one at the wrong time can cause more harm than good.
 
@@ -34,9 +34,9 @@ This is a condition where the surgeon's decision-making matters as much as the s
 
 ## What Is a Meningioma?
 
-A meningioma is a tumour that arises from the meninges — the three-layered protective membrane surrounding the brain and spinal cord. The majority (80–85%) are Grade I: benign, slow-growing, and unlikely to spread.
+A meningioma is a tumour that arises from the meninges — the three-layered protective membrane surrounding the brain and spinal cord. The majority (about 80%) are Grade 1: benign, slow-growing, and unlikely to spread.<sup>[1](#sources),[2](#sources)</sup>
 
-They are more common in women (2:1 ratio), and most commonly diagnosed in adults aged 40–70. They can occur anywhere along the brain surface or skull base — and location determines both symptoms and surgical complexity far more than grade alone.
+They are more common in women,<sup>[3](#sources)</sup> and most commonly diagnosed in adults aged 40–70. They can occur anywhere along the brain surface or skull base — and location determines both symptoms and surgical complexity far more than grade alone.
 
 ---
 
@@ -104,7 +104,7 @@ If you've been told you have an incidental meningioma and are not sure whether t
 
 Complete surgical resection — removing the tumour and its dural attachment point — gives the best long-term outcome and lowest recurrence rate.
 
-**The Simpson Grade system** classifies completeness of meningioma resection: Grade I (complete resection including dural sinus) carries a <10% recurrence rate at 10 years. Grade IV–V carry higher recurrence and typically require adjuvant radiotherapy.
+**The Simpson Grade system** classifies completeness of meningioma resection: In Simpson's original series, 9% of Grade I removals (complete, including the dural attachment and any involved bone) recurred, against 19% for Grade II and 44% for Grade IV.<sup>[4](#sources)</sup> Less complete removals often need radiotherapy afterwards.<sup>[2](#sources)</sup>
 
 For skull base meningiomas, the goal shifts: **nerve and vascular preservation becomes as important as extent of resection.** Attempting to remove every last tumour cell at the expense of vision, hearing, or facial movement is not the right trade-off. I will discuss this explicitly with you before any skull base surgery.
 
@@ -134,7 +134,7 @@ For skull base meningiomas, the goal shifts: **nerve and vascular preservation b
 Not necessarily. A small, asymptomatic meningioma in an otherwise healthy adult can often be safely observed with 6-monthly MRI for the first year, then annually if stable. The decision depends on your age, health, tumour location, and growth rate. I would want to review your scans before recommending surgery.
 
 **Q: Will removing the meningioma cure me?**
-For Grade I meningiomas with complete resection (Simpson Grade I/II), long-term cure rates exceed 90%. Grade II meningiomas have higher recurrence — adjuvant radiotherapy reduces this. Regular MRI follow-up is always necessary.
+Complete removal of the tumour and its dural attachment gives the lowest chance of it coming back: in the original Simpson series, 9% of these complete removals recurred. Grade II meningiomas recur more often, and radiotherapy after surgery reduces this. Regular MRI follow-up is always necessary.<sup>[4](#sources)</sup>
 
 **Q: I've been told my meningioma is near a major blood vessel. Is that dangerous?**
 Proximity to the cavernous sinus, superior sagittal sinus, or major cerebral vessels significantly increases surgical complexity. This is where surgical experience, not just technique, matters. I will show you the vascular anatomy on your MRI and explain exactly what the risks are.
@@ -154,6 +154,8 @@ The guidelines and trials behind the medical facts on this page.
 
 1. Louis DN, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. *Neuro-Oncology*. 2021;23(8):1231–1251. [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)
 2. Goldbrunner R, et al. EANO guideline on the diagnosis and management of meningiomas. *Neuro-Oncology*. 2021;23(11):1821–1834. [doi:10.1093/neuonc/noab150](https://doi.org/10.1093/neuonc/noab150)
+3. Price M, et al. CBTRUS Statistical Report: primary brain and other central nervous system tumors diagnosed in the United States in 2017–2021. *Neuro-Oncology*. 2024;26(Suppl 6):vi1–vi85. [doi:10.1093/neuonc/noae145](https://doi.org/10.1093/neuonc/noae145)
+4. Simpson D. The recurrence of intracranial meningiomas after surgical treatment. *J Neurol Neurosurg Psychiatry*. 1957;20(1):22–39. [doi:10.1136/jnnp.20.1.22](https://doi.org/10.1136/jnnp.20.1.22)
 
 ---
 *Educational purposes only. Treatment decisions require direct consultation with a qualified neurosurgeon.*

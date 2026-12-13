@@ -38,9 +38,9 @@ If you have been on preventive medications for years and still suffer frequent a
 
 ## What Makes a Migraine "Chronic"?
 
-The International Headache Society defines **chronic migraine** as 15 or more headache days per month for more than 3 months, with at least 8 days meeting full migraine criteria.
+The International Headache Society defines **chronic migraine** as 15 or more headache days per month for more than 3 months, with at least 8 days meeting full migraine criteria.<sup>[1](#sources)</sup>
 
-Chronic migraine affects approximately 2% of the global population. In Malaysia, it is significantly underdiagnosed and undertreated. Many patients are told to "manage stress" or are given ever-higher doses of triptans, which can paradoxically *worsen* headache frequency through medication overuse headache (MOH).
+Chronic migraine affects about 1 to 2 in every 100 people worldwide.<sup>[4](#sources)</sup> It is widely undertreated.<sup>[2](#sources)</sup> Many patients are told to "manage stress" or are given ever-higher doses of triptans, which can paradoxically *worsen* headache frequency through medication overuse headache (MOH).
 
 ---
 
@@ -104,7 +104,7 @@ Targeted block of the SPG — a key node in the trigeminovascular pathway respon
 Where nerve block provides temporary relief but symptoms recur, RFA delivers controlled thermal energy to disable the nerve's pain signalling for 6–12 months. Performed under fluoroscopic guidance with local anaesthesia, typically as a day procedure.
 
 **Botulinum Toxin Type A (BOTOX) for Chronic Migraine**
-The PREEMPT protocol: 31 injections across the head and neck every 12 weeks. Approved for chronic migraine (≥15 headache days/month). Reduces headache frequency by 50% in approximately 50% of patients. Safe for long-term use.
+The PREEMPT protocol: 31 injections across the head and neck every 12 weeks. Approved for chronic migraine (≥15 headache days/month). In the two pivotal trials (1,384 adults), headache days fell by 8.4 a month with Botox against 6.6 with placebo injections at 24 weeks. Repeat treatments were safe and well tolerated.<sup>[2](#sources)</sup>
 
 ### Step 3: Surgical Intervention
 For carefully selected patients with refractory cluster headache or intractable occipital neuralgia, surgical options include:
@@ -113,7 +113,7 @@ For carefully selected patients with refractory cluster headache or intractable 
 A spinal cord stimulator electrode placed percutaneously at the level of the greater occipital nerve, providing continuous neuromodulation. Evidence supports its use in refractory chronic migraine and cluster headache.
 
 **Microvascular Decompression (MVD)**
-If trigeminal neuralgia is present alongside the headache disorder, MVD — moving or removing a blood vessel compressing the trigeminal nerve at the brainstem — provides long-term relief in >80% of cases.
+If trigeminal neuralgia is present alongside the headache disorder, MVD — moving or removing a blood vessel compressing the trigeminal nerve at the brainstem — gives lasting relief in most patients: in the largest long-term series, 70% were pain-free without medication 10 years after surgery.<sup>[5](#sources)</sup>
 
 ---
 
@@ -166,6 +166,8 @@ The guidelines and trials behind the medical facts on this page.
 1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1–211. [doi:10.1177/0333102417738202](https://doi.org/10.1177/0333102417738202)
 2. Dodick DW, et al. OnabotulinumtoxinA for treatment of chronic migraine: pooled results from the PREEMPT clinical program. *Headache*. 2010;50(6):921–936. [doi:10.1111/j.1526-4610.2010.01678.x](https://doi.org/10.1111/j.1526-4610.2010.01678.x)
 3. Blumenfeld A, et al. Expert consensus recommendations for the performance of peripheral nerve blocks for headaches (American Headache Society). *Headache*. 2013;53(3):437–446. [doi:10.1111/head.12053](https://doi.org/10.1111/head.12053)
+4. Natoli JL, et al. Global prevalence of chronic migraine: a systematic review. *Cephalalgia*. 2010;30(5):599–609. [doi:10.1111/j.1468-2982.2009.01941.x](https://doi.org/10.1111/j.1468-2982.2009.01941.x)
+5. Barker FG, et al. The long-term outcome of microvascular decompression for trigeminal neuralgia. *N Engl J Med*. 1996;334(17):1077–1083. [doi:10.1056/NEJM199604253341701](https://doi.org/10.1056/NEJM199604253341701)
 
 ---
 *Educational purposes only. All treatment decisions require direct clinical consultation.*

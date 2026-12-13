@@ -15,10 +15,10 @@ medicalCondition: "Sakit Belakang Kronik"
 ogImage: "/images/og-pain.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 faq_schema:
   - question: "Saya telah menjalani pembedahan disektomi dua tahun lalu dan saya masih sakit. Adakah rawatan lain yang boleh dicuba?"
-    answer: "Ya. Sindrom kegagalan pembedahan belakang adalah sebab utama mengapa stimulasi saraf tunjang dibangunkan. Kajian PROCESS menunjukkan SCS lebih berkesan daripada pembedahan ulangan dalam situasi ini. Konsultasi dengan semakan MRI akan menjelaskan sama ada anda calon yang sesuai."
+    answer: "Ya. Sindrom kegagalan pembedahan belakang adalah antara sebab utama stimulasi saraf tunjang digunakan. Kajian PROCESS menunjukkan SCS memberi kelegaan sakit kaki yang lebih baik berbanding ubat sahaja dalam situasi ini. Konsultasi dengan semakan MRI akan menjelaskan sama ada anda calon yang sesuai."
   - question: "Apakah perbezaan antara ablasi radiofrekuensi dan suntikan steroid?"
     answer: "Suntikan steroid mengurangkan keradangan — kesannya bersifat sementara (minggu hingga bulan) dan tidak menangani saraf itu sendiri. Ablasi radiofrekuensi melumpuhkan gentian saraf pembawa sakit secara terma — kesannya bertahan 9–18 bulan dan prosedur ini boleh diulang. Untuk sakit sendi faset, RFA adalah intervensi yang lebih tahan lama."
   - question: "Adakah saya memerlukan bius umum?"
@@ -31,7 +31,7 @@ faq_schema:
 
 **Ringkasnya:** Sakit belakang kronik ialah sakit belakang yang berlarutan lebih daripada 3 bulan. Punca biasa termasuk sendi facet, cakera tulang belakang dan akar saraf yang tertekan. Apabila fisioterapi dan ubat-ubatan gagal, prosedur intervensi seperti blok saraf diagnostik, ablasi radiofrekuensi dan stimulasi saraf tunjang merawat punca kesakitan secara terus, selalunya tanpa pembedahan terbuka. Dr Nor Faizal Ahmad Bahuri, pakar bedah saraf dan pakar kesakitan intervensi di Tawakkal Specialist Hospital, Kuala Lumpur, menawarkan rawatan ini.
 
-Sakit belakang kronik adalah kondisi hilang upaya yang paling lazim di Malaysia. Lebih 80% orang dewasa akan mengalami sakit belakang yang signifikan pada satu ketika dalam hidup mereka. Bagi kebanyakan orang, ia akan pulih. Namun, bagi sebahagian kecil — mungkin 10–15% — kesakitan berterusan melebihi 3 bulan, menjadi penentu kehidupan seharian, dan tidak beransur pulih walau apa jua rawatan yang dicuba: fisioterapi, ubat NSAID, suntikan blok saraf daripada doktor biasa (GP), malah pembedahan tulang belakang.
+Sakit pinggang adalah punca utama tahun hidup dengan hilang upaya di seluruh dunia: pada tahun 2020 ia menjejaskan 619 juta orang.<sup>[1](#rujukan)</sup> Bagi kebanyakan orang, serangan sakit akan pulih. Namun, bagi sebahagian kecil, kesakitan berterusan melebihi 3 bulan, menjadi penentu kehidupan seharian, dan tidak beransur pulih walau apa jua rawatan yang dicuba: fisioterapi, ubat NSAID, suntikan blok saraf daripada doktor biasa (GP), malah pembedahan tulang belakang.
 
 Saya seorang pakar bedah saraf yang telah mengkhusus dalam pengurusan kesakitan intervensi. Latihan saya di Universiti Malaya dan penyelidikan DPhil saya di Oxford membentuk satu kepercayaan asas: **kesakitan kronik adalah satu kondisi perubatan, bukan kelemahan perwatakan.** Ia mempunyai mekanisme neurobiologi. Ia mempunyai sasaran yang boleh dirawat. Prosedur yang tepat, untuk pesakit yang tepat, pada tahap anatomi yang tepat, mampu mengubah kehidupan.
 
@@ -50,17 +50,17 @@ Kesakitan yang berpunca daripada cakera intervertebral yang merosot, tanpa gelin
 **Rawatan:** Prosedur intradiskal atau stimulasi saraf tunjang untuk kes-kes yang sukar dirawat.
 
 ### Radikulopati (Sakit Akar Saraf)
-Sakit yang mencucuk, kebas, atau lemah pada kaki mengikut taburan akar saraf yang terhimpit. Aras L4/L5 dan L5/S1 menyumbang kepada lebih 95% kes radikulopati lumbar.
+Sakit yang mencucuk, kebas, atau lemah pada kaki mengikut taburan akar saraf yang terhimpit. Kebanyakan radikulopati lumbar berpunca di aras L4/L5 dan L5/S1.
 
 **Rawatan:** Suntikan steroid epidural transforaminal → penyahmampatan melalui pembedahan jika terdapat defisit motor yang signifikan atau jika pengurusan konservatif gagal.
 
 ### Sindrom Kegagalan Pembedahan Belakang (Failed Back Surgery Syndrome, FBSS)
-Kesakitan yang berterusan atau berulang selepas pembedahan tulang belakang yang berjaya dari segi teknikal. Ia menjejaskan 10–40% pesakit selepas pembedahan lumbar. Ini bukanlah kegagalan pembedahan dalam erti kata tradisional — ia mencerminkan perubahan neuroplastik yang kompleks yang mengiringi kesakitan tulang belakang yang kronik.
+Kesakitan yang berterusan atau berulang selepas pembedahan tulang belakang yang berjaya dari segi teknikal. Ia menjejaskan sebahagian pesakit yang tidak kecil selepas pembedahan lumbar. Ini bukanlah kegagalan pembedahan dalam erti kata tradisional — ia mencerminkan perubahan neuroplastik yang kompleks yang mengiringi kesakitan tulang belakang yang kronik.
 
-**Stimulasi saraf tunjang adalah rawatan berasaskan bukti untuk FBSS** dan ia jauh lebih berkesan berbanding pembedahan ulangan atau pengambilan ubat opioid yang semakin meningkat. Pelbagai kajian terkawal rawak (randomised controlled trials) menyokong pendekatan ini.
+**Stimulasi saraf tunjang adalah rawatan berasaskan bukti untuk FBSS.** Dalam satu kajian rawak, ia memberi kelegaan sakit, fungsi dan kualiti hidup yang lebih baik berbanding rawatan ubat sahaja,<sup>[3](#rujukan)</sup> dan NICE mengesyorkannya untuk pesakit terpilih.<sup>[4](#rujukan)</sup>
 
 ### Sakit Sendi Sakroiliak (SIJ)
-Sendi sakroiliak — yang menyambungkan sakrum ke pelvis — bertanggungjawab untuk 15–30% kes sakit pinggang kronik, tetapi sering diabaikan. Diagnosis memerlukan ujian provokasi khusus dan suntikan SIJ berpandukan fluoroskopi.
+Sendi sakroiliak — yang menyambungkan sakrum ke pelvis — menjadi punca kesakitan bagi kira-kira 15–25% pesakit sakit pinggang paksi, tetapi sering diabaikan.<sup>[2](#rujukan)</sup> Diagnosis memerlukan ujian provokasi khusus dan suntikan SIJ berpandukan fluoroskopi.
 
 **Rawatan:** Suntikan SIJ → ablasi radiofrekuensi saraf cabang lateral.
 
@@ -88,7 +88,7 @@ Penjana denyut kecil (serupa dengan perentak jantung) diimplan di bawah kulit. W
 
 **Tempoh percubaan:** Percubaan selama 5–7 hari dengan penjana luaran mendahului implan kekal. Jika pengurangan sakit ≥50% dicapai, implan kekal akan dilakukan.
 
-**Hasil:** 50–70% pesakit yang dipilih dengan teliti mencapai >50% pengurangan kesakitan, dengan fungsi yang lebih baik dan penggunaan opioid yang berkurangan. Bukti untuk SCS dalam FBSS adalah kukuh — ia disokong oleh NICE (UK) dan pelbagai garis panduan kesakitan antarabangsa.
+**Hasil:** Dalam kajian rawak utama (100 pesakit FBSS), 48% pesakit yang menerima SCS mencapai sekurang-kurangnya 50% kelegaan sakit kaki pada bulan ke-6, berbanding 9% dengan rawatan ubat sahaja. SCS juga memperbaiki fungsi dan kualiti hidup. Kira-kira satu pertiga mengalami komplikasi berkaitan peranti dalam tempoh setahun, jadi pemilihan pesakit dan susulan yang teliti adalah penting.<sup>[3](#rujukan)</sup> NICE mengesyorkan SCS untuk pesakit terpilih dengan sakit neuropatik.<sup>[4](#rujukan)</sup>
 
 Saya melakukan kedua-dua penempatan wayar percubaan dan implan SCS kekal di Hospital Pakar Tawakkal.
 
@@ -117,7 +117,7 @@ Jika anda pernah diberitahu oleh klinik kesakitan bahawa "tiada apa lagi yang bo
 ## Soalan Lazim
 
 **S: Saya telah menjalani pembedahan disektomi dua tahun lalu dan saya masih sakit. Adakah rawatan lain yang boleh dicuba?**
-Ya. Sindrom kegagalan pembedahan belakang adalah sebab utama mengapa stimulasi saraf tunjang dibangunkan. Kajian PROCESS menunjukkan SCS lebih berkesan daripada pembedahan ulangan dalam situasi ini. Konsultasi dengan semakan MRI akan menjelaskan sama ada anda calon yang sesuai.
+Ya. Sindrom kegagalan pembedahan belakang adalah antara sebab utama stimulasi saraf tunjang digunakan. Kajian PROCESS menunjukkan SCS memberi kelegaan sakit kaki yang lebih baik berbanding ubat sahaja dalam situasi ini.<sup>[3](#rujukan)</sup> Konsultasi dengan semakan MRI akan menjelaskan sama ada anda calon yang sesuai.
 
 **S: Apakah perbezaan antara ablasi radiofrekuensi dan suntikan steroid?**
 Suntikan steroid mengurangkan keradangan — kesannya bersifat sementara (minggu hingga bulan) dan tidak menangani saraf itu sendiri. Ablasi radiofrekuensi melumpuhkan gentian saraf pembawa sakit secara terma — kesannya bertahan 9–18 bulan dan prosedur ini boleh diulang. Untuk sakit sendi faset, RFA adalah intervensi yang lebih tahan lama.
@@ -137,6 +137,15 @@ Bawa bersama imbasan MRI anda, senarai semua rawatan yang telah anda cuba, dan d
 **WhatsApp klinik:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20saya%20ingin%20membuat%20janji%20temu%20konsultasi%20untuk%20sakit%20belakang%20kronik.)
 **Tempah dalam talian:** [Portal Janji Temu Tawakkal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **Hubungi klinik:** +603-4026 7777 samb. 5099
+
+## Rujukan
+
+Garis panduan dan kajian di sebalik fakta perubatan di halaman ini.
+
+1. GBD 2021 Low Back Pain Collaborators. Global, regional, and national burden of low back pain, 1990–2020, its attributable risk factors, and projections to 2050. *Lancet Rheumatol*. 2023;5(6):e316–e329. [doi:10.1016/S2665-9913(23)00098-X](https://doi.org/10.1016/S2665-9913(23)00098-X)
+2. Cohen SP. Sacroiliac joint pain: a comprehensive review of anatomy, diagnosis, and treatment. *Anesth Analg*. 2005;101(5):1440–1453. [doi:10.1213/01.ANE.0000180831.60169.EA](https://doi.org/10.1213/01.ANE.0000180831.60169.EA)
+3. Kumar K, et al. Spinal cord stimulation versus conventional medical management for neuropathic pain: a multicentre randomised controlled trial in patients with failed back surgery syndrome. *Pain*. 2007;132(1–2):179–188. [doi:10.1016/j.pain.2007.07.028](https://doi.org/10.1016/j.pain.2007.07.028)
+4. National Institute for Health and Care Excellence. Spinal cord stimulation for chronic pain of neuropathic or ischaemic origin. Technology appraisal guidance TA159. 2008. [nice.org.uk/guidance/ta159](https://www.nice.org.uk/guidance/ta159)
 
 ---
 *Untuk tujuan pendidikan sahaja. Semua keputusan rawatan memerlukan konsultasi klinikal secara terus.*

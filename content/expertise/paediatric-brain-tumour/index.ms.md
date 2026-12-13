@@ -14,12 +14,12 @@ medicalCondition: "Paediatric Brain Tumour"
 ogImage: "/images/og-brain.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 ---
 
 # Tumor Otak Kanak-Kanak: Panduan untuk Ibu Bapa di Malaysia
 
-**Ringkasnya:** Tumor otak dan saraf tunjang ialah kanser kanak-kanak kedua paling lazim selepas leukemia, dan tumor pepejal paling lazim dalam kalangan kanak-kanak. Jenis yang biasa termasuk medulloblastoma, astrocytoma dan ependymoma. Banyak daripadanya boleh dirawat dengan baik: kadar kelangsungan hidup medulloblastoma melebihi 70–80% dengan pembedahan, radioterapi dan kemoterapi moden. Diagnosis awal dan pembedahan oleh pakar bedah saraf yang berpengalaman paling mempengaruhi hasil rawatan. Dr Nor Faizal Ahmad Bahuri merawat tumor otak kanak-kanak di Tawakkal Specialist Hospital, Kuala Lumpur.
+**Ringkasnya:** Tumor otak dan saraf tunjang ialah kanser kanak-kanak kedua paling lazim selepas leukemia, dan tumor pepejal paling lazim dalam kalangan kanak-kanak. Jenis yang biasa termasuk medulloblastoma, astrocytoma dan ependymoma. Banyak daripadanya boleh dirawat dengan baik: dalam satu kajian besar, 86% kanak-kanak dengan medulloblastoma berisiko purata masih hidup 5 tahun selepas pembedahan, radioterapi dan kemoterapi moden. Diagnosis awal dan pembedahan oleh pakar bedah saraf yang berpengalaman paling mempengaruhi hasil rawatan. Dr Nor Faizal Ahmad Bahuri merawat tumor otak kanak-kanak di Tawakkal Specialist Hospital, Kuala Lumpur.
 
 Tiada apa yang dapat menyediakan anda untuk saat mendengar anak anda menghidap tumor otak. Dalam lebih 18 tahun amalan pembedahan saraf, saya telah melihat kesan berita ini kepada keluarga. Ketakutan itu menyeluruh. Soalan-soalan datang lebih pantas daripada sesiapa pun yang boleh menjawabnya.
 
@@ -29,9 +29,9 @@ Laman ini adalah cubaan saya untuk menjawab soalan-soalan yang paling penting �
 
 ## Sejauh Manakah Kekerapan Tumor Otak dalam Kalangan Kanak-Kanak?
 
-Tumor otak dan saraf tunjang adalah **kanser kanak-kanak kedua paling kerap** selepas leukemia, dan **tumor pepejal (solid tumour) yang paling biasa** pada kanak-kanak. Di Malaysia, seperti di seluruh dunia, ia merangkumi kira-kira 20–25% daripada semua kanser pediatrik.
+Tumor otak dan saraf tunjang adalah **kanser kanak-kanak kedua paling kerap** selepas leukemia, dan **tumor pepejal (solid tumour) yang paling biasa** pada kanak-kanak. Menurut data daftar antarabangsa, ia merangkumi kira-kira 1 daripada 5 kanser dalam kalangan kanak-kanak bawah 15 tahun.<sup>[1](#rujukan)</sup>
 
-Perbezaan penting berbanding tumor otak dewasa: **banyak tumor otak kanak-kanak sangat boleh dirawat.** Medulloblastoma, tumor otak pediatrik malignan yang paling biasa, mempunyai kadar kelangsungan hidup keseluruhan melebihi 70–80% dengan rawatan pelbagai modaliti moden. Ini bukan lagi hukuman mati seperti dahulu.
+Perbezaan penting berbanding tumor otak dewasa: **banyak tumor otak kanak-kanak sangat boleh dirawat.** Medulloblastoma, tumor otak pediatrik malignan yang paling biasa, kini mempunyai kadar kelangsungan hidup 5 tahun kira-kira 86% bagi kanak-kanak berisiko purata yang menerima rawatan pelbagai modaliti moden.<sup>[2](#rujukan)</sup> Ini bukan lagi hukuman mati seperti dahulu.
 
 Diagnosis awal dan pembedahan di pusat yang mempunyai kepakaran bedah saraf adalah dua faktor yang paling mempengaruhi hasil rawatan. Itulah sebabnya mencari pakar bedah yang tepat sangat penting — dan mengapa anda berhak untuk melakukan penyelidikan anda.
 
@@ -44,23 +44,23 @@ Tumor otak malignan yang paling kerap berlaku pada kanak-kanak. Ia berasal dari 
 
 **Simptom:** Sakit kepala (terutamanya semasa bangun tidur), muntah, cara berjalan yang tidak stabil, kekok, perubahan penglihatan.
 **Rawatan:** Pembedahan pembuangan tumor → terapi radiasi → kemoterapi. Matlamat pembedahan adalah pembuangan maksimum yang selamat — lebih banyak tumor yang dibuang, lebih baik hasilnya.
-**Prognosis:** Kadar kelangsungan hidup lima tahun 70–80% untuk pesakit berisiko standard dengan protokol moden.
+**Prognosis:** Dalam kajian ke atas 379 kanak-kanak dengan medulloblastoma berisiko purata yang belum merebak, 86% masih hidup selepas 5 tahun. Jika tumor telah merebak, prognosisnya jauh lebih rendah.<sup>[2](#rujukan)</sup>
 
 ### Ependymoma
 Berasal dari sel ependymal yang melapisi ventrikel (ruang berisi cecair) di otak. Boleh berlaku di fosa posterior (infratentorial) atau hemisfera serebrum (supratentorial).
 
 **Simptom:** Hidrosefalus (pengumpulan cecair yang menyebabkan tekanan meningkat), sakit kepala, loya, muntah.
-**Rawatan:** Pembedahan adalah tunjang utama — tahap pembuangan tumor adalah faktor prognostik yang paling penting. Terapi radiasi akan menyusul.
+**Rawatan:** Pembedahan adalah tunjang utama — tahap pembuangan tumor adalah faktor prognostik yang utama. Terapi radiasi akan menyusul.<sup>[3](#rujukan)</sup>
 **Prognosis:** Berbeza dengan ketara bergantung pada gred dan tahap pembuangan tumor.
 
 ### Astrocytoma (Pilositik & Resap)
-Jenis tumor otak yang paling biasa di semua peringkat umur, termasuk kanak-kanak. Ia merangkumi dari astrocytoma pilositik (Gred I — kerap kali boleh diubati dengan pembedahan sahaja) hingga glioma pontin intrinsik resap (DIPG — tumor batang otak dengan pilihan pembedahan yang sangat terhad).
+Jenis tumor otak yang biasa dalam kalangan kanak-kanak. Ia merangkumi dari astrocytoma pilositik (Gred I — kerap kali boleh diubati dengan pembedahan sahaja) hingga glioma pontin intrinsik resap (DIPG — tumor batang otak dengan pilihan pembedahan yang sangat terhad).
 
-**Astrocytoma Pilositik:** Selalunya berbentuk sista, bersempadan jelas, kerap dijumpai di serebelum. Prognosis sangat baik selepas pembuangan sepenuhnya.
+**Astrocytoma Pilositik:** Selalunya berbentuk sista, bersempadan jelas, kerap dijumpai di serebelum. Prognosis sangat baik, terutamanya selepas pembuangan sepenuhnya.<sup>[4](#rujukan)</sup>
 **Astrocytoma Resap (Diffuse):** Lebih menyusup. Pengurusan bergantung pada lokasi, gred, dan profil molekul.
 
 ### Craniopharyngioma
-Tumor benigna tetapi agresif secara setempat yang timbul berhampiran kelenjar pituitari. Walaupun Gred I, ia menyebabkan masalah besar — gangguan penglihatan, kekurangan hormon, dan obesiti akibat penglibatan hipotalamus.
+Tumor benigna tetapi agresif secara setempat yang timbul berhampiran kelenjar pituitari. Walaupun Gred I, ia menyebabkan masalah besar — gangguan penglihatan, kekurangan hormon, dan obesiti akibat penglibatan hipotalamus.<sup>[5](#rujukan)</sup>
 
 **Rawatan:** Pembedahan ± radioterapi. Memerlukan pengurusan bersama pakar endokrinologi untuk penggantian hormon jangka panjang.
 
@@ -153,13 +153,13 @@ Saya berkoordinasi dengan pakar-pakar pediatrik di Tawakkal dan melalui rangkaia
 
 Saya percaya ibu bapa berhak mendapat maklumat yang jujur — bukan jaminan palsu, dan bukan juga keputusasaan yang tidak perlu.
 
-| Jenis Tumor | Kelangsungan Hidup 5 Tahun (Protokol Moden) |
+| Jenis Tumor | Apa yang ditunjukkan oleh bukti |
 |---|---|
-| Astrocytoma Pilositik (Gred I) | >90% |
-| Medulloblastoma (Risiko Standard) | 75–85% |
-| Ependymoma (pembuangan lengkap) | 60–75% |
-| DIPG | <10% (penyertaan ujian klinikal disyorkan) |
-| Craniopharyngioma | 85–90% (tetapi morbiditi jangka panjang yang ketara) |
+| Astrocytoma Pilositik (Gred 1) | Prognosis jangka panjang sangat baik pada kanak-kanak, terbaik selepas pembuangan lengkap<sup>[4](#rujukan)</sup> |
+| Medulloblastoma (risiko purata, belum merebak) | 86% hidup selepas 5 tahun<sup>[2](#rujukan)</sup> |
+| Ependymoma (kanak-kanak bawah 3 tahun) | 61% hidup selepas 10 tahun dengan pembuangan lengkap, 38% dengan pembuangan separa<sup>[3](#rujukan)</sup> |
+| DIPG | Jangka hayat median 11 bulan; 10% hidup selepas 2 tahun, 2% selepas 5 tahun (penyertaan ujian klinikal disyorkan)<sup>[6](#rujukan)</sup> |
+| Craniopharyngioma | Kebanyakan kanak-kanak hidup jangka panjang, tetapi masalah hormon, penglihatan dan berat badan adalah lazim, dan kadar kematian kekal jauh lebih tinggi berbanding kanak-kanak lain<sup>[5](#rujukan)</sup> |
 
 Ini adalah statistik populasi. Anak anda bukanlah satu statistik. Hasil rawatan sangat berbeza berdasarkan lokasi tumor, tahap pembuangan, subjenis molekul, dan pasukan rawatan. Apa yang boleh saya beritahu anda ialah satu-satunya faktor yang boleh diubah dan berada dalam kawalan kita ialah **kualiti pembedahan awal.** Pembuangan maksimum yang selamat — dilakukan dengan betul pada kali pertama — memberikan asas terbaik untuk semua rawatan yang seterusnya.
 
@@ -190,6 +190,17 @@ Tanya setiap soalan yang anda ada. Bawa buku nota. Bawa pasangan anda, ibu bapa 
 *Hospital Pakar Tawakkal, Jalan Pahang Barat, Kuala Lumpur*
 
 Untuk pakar pediatrik dan doktor yang merujuk: [Maklumat Rujukan GP & Pakar →](/about/for-doctors/)
+
+## Rujukan
+
+Daftar dan kajian di sebalik fakta perubatan di halaman ini.
+
+1. Steliarova-Foucher E, et al. International incidence of childhood cancer, 2001–10: a population-based registry study. *Lancet Oncol*. 2017;18(6):719–731. [doi:10.1016/S1470-2045(17)30186-9](https://doi.org/10.1016/S1470-2045(17)30186-9)
+2. Packer RJ, et al. Phase III study of craniospinal radiation therapy followed by adjuvant chemotherapy for newly diagnosed average-risk medulloblastoma. *J Clin Oncol*. 2006;24(25):4202–4208. [doi:10.1200/JCO.2006.06.4980](https://doi.org/10.1200/JCO.2006.06.4980)
+3. Snider CA, et al. Impact of radiation therapy and extent of resection for ependymoma in young children: a population-based study. *Pediatr Blood Cancer*. 2018;65(3):e26880. [doi:10.1002/pbc.26880](https://doi.org/10.1002/pbc.26880)
+4. Yang W, et al. Comparison of adult and pediatric pilocytic astrocytomas using competing risk analysis: a population-based study. *Clin Neurol Neurosurg*. 2022;212:107084. [doi:10.1016/j.clineuro.2021.107084](https://doi.org/10.1016/j.clineuro.2021.107084)
+5. Olsson DS, et al. Excess mortality and morbidity in patients with craniopharyngioma, especially in patients with childhood onset: a population-based study in Sweden. *J Clin Endocrinol Metab*. 2015;100(2):467–474. [doi:10.1210/jc.2014-3525](https://doi.org/10.1210/jc.2014-3525)
+6. Hoffman LM, et al. Clinical, radiologic, pathologic, and molecular characteristics of long-term survivors of diffuse intrinsic pontine glioma (DIPG): a collaborative report from the International and European Society for Pediatric Oncology DIPG Registries. *J Clin Oncol*. 2018;36(19):1963–1972. [doi:10.1200/JCO.2017.75.9308](https://doi.org/10.1200/JCO.2017.75.9308)
 
 ---
 
