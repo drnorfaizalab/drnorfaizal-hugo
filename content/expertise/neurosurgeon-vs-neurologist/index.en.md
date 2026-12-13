@@ -12,7 +12,7 @@ keywords:
 ogImage: "/images/og-expertise.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 ---
 
 # Neurosurgeon vs Neurologist: Which Doctor Do You Need?
@@ -74,7 +74,7 @@ Many conditions sit at the boundary. A patient with brain tumour needs both: the
 
 A patient with MS-related trigeminal neuralgia needs the neurologist for MS management *and* the neurosurgeon for pain treatment.
 
-My practice sits at this junction. I manage headache and migraine disorders that have failed standard neurological treatment — offering the interventional options (nerve blocks, radiofrequency ablation, surgical neuromodulation) that a neurologist cannot provide.
+My practice sits at this junction. I manage headache and migraine disorders that have failed standard neurological treatment — offering interventional options such as nerve blocks, radiofrequency ablation and surgical neuromodulation, working alongside the patient's neurologist.
 
 ---
 

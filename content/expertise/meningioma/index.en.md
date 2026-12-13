@@ -12,7 +12,7 @@ medicalCondition: "Meningioma"
 ogImage: "/images/og-brain.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 faq_schema:
   - question: "I have a 2 cm incidental meningioma. My GP wants to operate immediately. Is that right?"
     answer: "Not necessarily. A small, asymptomatic meningioma in an otherwise healthy adult can often be safely observed with 6-monthly MRI for the first year, then annually if stable. The decision depends on your age, health, tumour location, and growth rate. I would want to review your scans before recommending surgery."
@@ -146,6 +146,14 @@ Proximity to the cavernous sinus, superior sagittal sinus, or major cerebral ves
 **WhatsApp the clinic:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20I%20would%20like%20a%20consultation%20regarding%20meningioma.)
 **Book online:** [Tawakkal Appointment Portal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **Call the clinic:** +603-4026 7777 ext 5099
+
+
+## Sources
+
+The guidelines and trials behind the medical facts on this page.
+
+1. Louis DN, et al. The 2021 WHO Classification of Tumors of the Central Nervous System: a summary. *Neuro-Oncology*. 2021;23(8):1231–1251. [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)
+2. Goldbrunner R, et al. EANO guideline on the diagnosis and management of meningiomas. *Neuro-Oncology*. 2021;23(11):1821–1834. [doi:10.1093/neuonc/noab150](https://doi.org/10.1093/neuonc/noab150)
 
 ---
 *Educational purposes only. Treatment decisions require direct consultation with a qualified neurosurgeon.*

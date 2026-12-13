@@ -14,7 +14,7 @@ medicalCondition: "Chronic Migraine"
 ogImage: "/images/og-head.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 faq_schema:
   - question: "I've tried four preventive medications. Am I running out of options?"
     answer: "No. CGRP antibodies, Botox, and interventional procedures — nerve blocks, RFA — are separate treatment categories that work through different mechanisms. Most patients who have failed oral preventives have not yet tried all these options."
@@ -23,14 +23,14 @@ faq_schema:
   - question: "How long does radiofrequency ablation last for migraine?"
     answer: "Typically 6–18 months. The procedure can be repeated when symptoms return. Over multiple treatment cycles, many patients find the intervals between procedures extend."
   - question: "Can a neurosurgeon treat migraine, or should I see a neurologist?"
-    answer: "Neurosurgeons and neurologists both manage headache disorders. My specific advantage is the ability to offer the full range — from prescribing CGRP antibodies to performing nerve blocks, RFA, and surgical neuromodulation — within a single clinical relationship."
+    answer: "Neurosurgeons and neurologists both manage headache disorders. In my clinic I can offer the full range, from CGRP antibodies to nerve blocks, RFA and surgical neuromodulation, within a single clinical relationship."
 ---
 
 # Chronic Migraine Treatment in Kuala Lumpur
 
 **In short:** Chronic migraine means headache on 15 or more days a month for more than 3 months, with at least 8 of those days having migraine features (International Headache Society criteria). First-line care is medical: preventive medication and avoiding medication-overuse headache. When medication fails, interventional options such as nerve blocks and radiofrequency ablation, and surgery in selected cases, can reduce attacks. Dr Nor Faizal Ahmad Bahuri, a neurosurgeon and interventional pain specialist in Kuala Lumpur, treats migraine that has not responded to medication.
 
-Most headache doctors manage migraines with medications. As a neurosurgeon who has also trained specifically in interventional pain management at the University of Malaya, I approach migraine from both directions — medical and surgical — which means I can offer options most neurologists cannot.
+Medication is the foundation of migraine care. As a neurosurgeon who has also trained specifically in interventional pain management at the University of Malaya, I approach migraine from both directions, medical and interventional, so the next step is available when medication alone is not enough.
 
 If you have been on preventive medications for years and still suffer frequent attacks, this page is for you.
 
@@ -146,7 +146,7 @@ Coverage varies by policy and insurer. I can provide clinical documentation to s
 Typically 6–18 months. The procedure can be repeated when symptoms return. Over multiple treatment cycles, many patients find the intervals between procedures extend.
 
 **Q: Can a neurosurgeon treat migraine, or should I see a neurologist?**
-Neurosurgeons and neurologists both manage headache disorders. My specific advantage is the ability to offer the full range — from prescribing CGRP antibodies to performing nerve blocks, RFA, and surgical neuromodulation — within a single clinical relationship.
+Neurosurgeons and neurologists both manage headache disorders. In my clinic I can offer the full range, from CGRP antibodies to nerve blocks, RFA and surgical neuromodulation, within a single clinical relationship.
 
 ---
 
@@ -157,6 +157,15 @@ Bring your headache diary (even rough notes on your phone count), a list of ever
 **WhatsApp the clinic:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20I%20would%20like%20a%20consultation%20for%20chronic%20migraine.)
 **Book online:** [Tawakkal Appointment Portal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **Call the clinic:** +603-4026 7777 ext 5099
+
+
+## Sources
+
+The guidelines and trials behind the medical facts on this page.
+
+1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1–211. [doi:10.1177/0333102417738202](https://doi.org/10.1177/0333102417738202)
+2. Dodick DW, et al. OnabotulinumtoxinA for treatment of chronic migraine: pooled results from the PREEMPT clinical program. *Headache*. 2010;50(6):921–936. [doi:10.1111/j.1526-4610.2010.01678.x](https://doi.org/10.1111/j.1526-4610.2010.01678.x)
+3. Blumenfeld A, et al. Expert consensus recommendations for the performance of peripheral nerve blocks for headaches (American Headache Society). *Headache*. 2013;53(3):437–446. [doi:10.1111/head.12053](https://doi.org/10.1111/head.12053)
 
 ---
 *Educational purposes only. All treatment decisions require direct clinical consultation.*

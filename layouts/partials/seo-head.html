@@ -255,9 +255,11 @@
   "description": "{{ .Params.description | default .Site.Params.siteDescription | default .Site.Params.description }}",
   "url": "{{ .Permalink }}",
   "inLanguage": "{{ .Lang }}",
-  "lastReviewed": "{{ .Lastmod.Format "2006-01-02" }}",
-  "author": { "@id": "https://drnorfaizal.com/#person" },
+  {{- with .Params.reviewed }}
+  "lastReviewed": "{{ (time.AsTime .).Format "2006-01-02" }}",
   "reviewedBy": { "@id": "https://drnorfaizal.com/#person" },
+  {{- end }}
+  "author": { "@id": "https://drnorfaizal.com/#person" },
   {{- $conds := .Params.medicalCondition | default .Title }}
   {{- if reflect.IsSlice $conds }}
   "about": [

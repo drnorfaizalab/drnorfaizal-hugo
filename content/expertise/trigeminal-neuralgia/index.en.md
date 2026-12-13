@@ -13,7 +13,7 @@ medicalCondition: "Trigeminal Neuralgia"
 ogImage: "/images/og-head.jpg"
 date: 2026-04-26
 layout: condition
-lastmod: 2026-11-25
+lastmod: 2026-12-13
 ---
 
 # Trigeminal Neuralgia: Treatment in Malaysia
@@ -114,6 +114,15 @@ What I commit to: I will explain all the options clearly, give you my honest rec
 **WhatsApp the clinic:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20I%20would%20like%20a%20consultation%20for%20trigeminal%20neuralgia.)
 **Book online:** [Tawakkal Appointment Portal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **Call the clinic:** +603-4026 7777 ext 5099
+
+
+## Sources
+
+The guidelines and trials behind the medical facts on this page.
+
+1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1–211. [doi:10.1177/0333102417738202](https://doi.org/10.1177/0333102417738202)
+2. Bendtsen L, et al. European Academy of Neurology guideline on trigeminal neuralgia. *Eur J Neurol*. 2019;26(6):831–849. [doi:10.1111/ene.13950](https://doi.org/10.1111/ene.13950)
+3. Barker FG, et al. The long-term outcome of microvascular decompression for trigeminal neuralgia. *N Engl J Med*. 1996;334(17):1077–1083. [doi:10.1056/NEJM199604253341701](https://doi.org/10.1056/NEJM199604253341701)
 
 ---
 *Educational purposes only. All treatment decisions require direct clinical consultation.*
