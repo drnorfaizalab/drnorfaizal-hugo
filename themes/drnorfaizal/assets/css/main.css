@@ -1795,3 +1795,13 @@ html.dark-mode .social-embed-instagram-container {
   margin-bottom: var(--spacing-sm);
   opacity: 1;
 }
+
+/* Homepage: story-first layout */
+.home-story-inner { max-width: 680px; }
+.home-story-kicker { color: var(--color-accent); font-weight: 600; margin-bottom: var(--spacing-xs); }
+.home-story-inner .btn { margin-top: var(--spacing-sm); }
+.home-trust-link { margin-top: var(--spacing-md); }
+@media (max-width: 640px) {
+  .home-paths .card p { margin-bottom: var(--spacing-xs); }
+  .home-paths .card { padding: var(--spacing-sm) var(--spacing-md); }
+}
