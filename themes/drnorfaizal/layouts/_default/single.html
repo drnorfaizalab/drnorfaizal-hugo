@@ -3,7 +3,7 @@
   <div class="container container-sm">
     <header style="margin-bottom: 2rem; border-bottom: 1px solid var(--gray-200); padding-bottom: 2rem;">
       {{ with .Params.type }}<span class="badge" style="margin-bottom:1rem; display:inline-block;">{{ . | title }}</span>{{ end }}
-      <h1>{{ .Title }}</h1>
+      <h1>{{ partial "page-heading.html" . }}</h1>
       {{ with .Description }}<p class="text-gray">{{ . }}</p>{{ end }}
       {{ if not .Date.IsZero }}
       <p class="text-gray" style="font-size:0.875rem; margin-top:1rem;">

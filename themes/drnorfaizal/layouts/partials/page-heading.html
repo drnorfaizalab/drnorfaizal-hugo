@@ -1,0 +1,2 @@
+{{- /* Visible page heading: drop a trailing "| Dr Nor Faizal". The <title> tag and schema keep the full title. */ -}}
+{{- return replaceRE `\s*\|\s*Dr Nor Faizal( Ahmad Bahuri)?\s*$` "" .Title -}}
