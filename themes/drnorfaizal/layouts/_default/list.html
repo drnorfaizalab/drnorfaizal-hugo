@@ -13,12 +13,7 @@
     {{ if .Pages }}
     <div class="grid grid-3">
       {{ range .Pages }}
-      <a class="card link-card" href="{{ .RelPermalink }}">
-        {{ with .Params.image }}<img src="{{ . }}" alt="" class="link-card-img" loading="lazy">{{ end }}
-        <h3 class="link-card-title">{{ trim (index (split .Title "|") 0) " " }}</h3>
-        {{ with or .Params.card_summary .Description }}<p class="link-card-text">{{ . }}</p>{{ end }}
-        <span class="link-card-cta">{{ if eq $.Lang "ms" }}Baca lagi{{ else }}Read more{{ end }} <span aria-hidden="true">→</span></span>
-      </a>
+      {{ partial "link-card.html" (dict "url" .RelPermalink "lang" $.Lang "image" .Params.image "title" (trim (index (split .Title "|") 0) " ") "text" (or .Params.card_summary .Description)) }}
       {{ end }}
     </div>
     {{ end }}

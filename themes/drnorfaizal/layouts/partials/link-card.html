@@ -1,0 +1,9 @@
+{{- /* The one card design: navy title band, whole card is the link.
+  url, title, lang are required. text, image, meta (HTML), class, type are optional. */ -}}
+<a class="card link-card{{ with .class }} {{ . }}{{ end }}" href="{{ .url }}"{{ with .type }} data-type="{{ . }}"{{ end }}>
+  {{ with .image }}<img src="{{ . }}" alt="" class="link-card-img" loading="lazy">{{ end }}
+  <h3 class="link-card-title">{{ .title }}</h3>
+  {{ with .meta }}<div class="link-card-meta">{{ . }}</div>{{ end }}
+  {{ with .text }}<p class="link-card-text">{{ . }}</p>{{ end }}
+  <span class="link-card-cta">{{ if eq .lang "ms" }}Baca lagi{{ else }}Read more{{ end }} <span aria-hidden="true">→</span></span>
+</a>
