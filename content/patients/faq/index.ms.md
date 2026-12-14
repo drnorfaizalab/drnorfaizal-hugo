@@ -1,6 +1,7 @@
 ---
 title: "Soalan Lazim | Dr Nor Faizal"
 description: "Jawapan kepada soalan lazim tentang tumor otak, bedah saraf, pengurusan kesakitan, temujanji, dan apa yang boleh dijangkakan semasa berjumpa Dr Nor Faizal."
+card_summary: "Ketumbuhan otak, kesakitan, temujanji dan lawatan pertama anda."
 draft: false
 type: "page"
 show_appointment_button: true

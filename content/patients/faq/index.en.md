@@ -1,6 +1,7 @@
 ---
 title: "FAQs | Dr Nor Faizal"
 description: "Answers to frequently asked questions about brain tumors, neurosurgery, pain management, appointments, and what to expect when seeing Dr Nor Faizal."
+card_summary: "Brain tumours, pain, appointments and your first visit."
 draft: false
 type: "page"
 show_appointment_button: true

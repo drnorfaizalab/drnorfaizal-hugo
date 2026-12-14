@@ -1,6 +1,7 @@
 ---
 title: "Neurological Symptom Checklist | When to See a Neurosurgeon"
 description: "Use this checklist to evaluate your neurological symptoms. Red flag symptoms requiring immediate assessment, yellow flags to monitor, and green flags are explained."
+card_summary: "Check your symptoms and know which ones need urgent care."
 draft: false
 type: "page"
 show_appointment_button: true
