@@ -5,6 +5,7 @@ description: "Oxford-trained Consultant Neurosurgeon and Interventional Pain Spe
 ogImage: "/images/og-about.jpg"
 draft: false
 type: "page"
+career_timeline: true
 show_appointment_button: true
 lastmod: 2026-11-25
 ---
