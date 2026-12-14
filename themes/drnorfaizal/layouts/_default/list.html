@@ -8,6 +8,8 @@
 
     {{ with .Content }}<div class="content" style="margin-bottom:3rem;">{{ . }}</div>{{ end }}
 
+    {{ if .Params.career_timeline }}{{ partial "career-timeline.html" . }}{{ end }}
+
     {{ if .Pages }}
     <div class="grid grid-3">
       {{ range .Pages }}

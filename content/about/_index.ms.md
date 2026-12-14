@@ -3,6 +3,7 @@ title: "Dr Nor Faizal Ahmad Bahuri | DPhil (Oxon) · MS (Universiti Malaya) · M
 description: "Pakar Perunding Bedah Saraf dan Pakar Pengurusan Kesakitan Kronik, lulusan Universiti Oxford. Pakar dalam rawatan tumor otak, sakit kepala, dan pengurusan kesakitan kronik di Tawakkal Specialist Hospital, Kuala Lumpur."
 draft: false
 type: "page"
+career_timeline: true
 show_appointment_button: true
 lastmod: 2026-11-25
 ---
