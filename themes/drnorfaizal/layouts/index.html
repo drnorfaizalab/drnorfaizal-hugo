@@ -39,26 +39,16 @@
     <p class="section-subtitle text-center text-gray">{{ if eq .Lang "ms" }}Kepala. Otak. Kesakitan.{{ else }}Head. Brain. Pain.{{ end }}</p>
 
     <div class="grid grid-3">
-      <div class="card">
-        <div class="badge card-badge">{{ if eq .Lang "ms" }}Kepala{{ else }}Head{{ end }}</div>
-        <h3 class="card-title">{{ if eq .Lang "ms" }}Migraine &amp; Sakit Muka{{ else }}Migraine &amp; Facial Pain{{ end }}</h3>
-        <p>{{ if eq .Lang "ms" }}Diagnosis dan rawatan pakar untuk migraine, sakit kepala, dan Trigeminal Neuralgia.{{ else }}Specialist care for chronic migraine, cluster headache, and trigeminal neuralgia.{{ end }}</p>
-        <a href="{{ "/expertise/head" | relLangURL }}" class="btn btn-secondary card-btn">{{ if eq .Lang "ms" }}Baca Lagi{{ else }}Learn More{{ end }}</a>
-      </div>
-
-      <div class="card">
-        <div class="badge card-badge">{{ if eq .Lang "ms" }}Otak{{ else }}Brain{{ end }}</div>
-        <h3 class="card-title">{{ if eq .Lang "ms" }}Ketumbuhan Otak{{ else }}Brain Tumour{{ end }}</h3>
-        <p>{{ if eq .Lang "ms" }}Pembedahan tepat untuk meningioma, glioma, medulloblastoma dan lebih banyak lagi.{{ else }}Precision surgery for meningioma, glioma, medulloblastoma, and more.{{ end }}</p>
-        <a href="{{ "/expertise/brain" | relLangURL }}" class="btn btn-secondary card-btn">{{ if eq .Lang "ms" }}Baca Lagi{{ else }}Learn More{{ end }}</a>
-      </div>
-
-      <div class="card">
-        <div class="badge card-badge">{{ if eq .Lang "ms" }}Sakit{{ else }}Pain{{ end }}</div>
-        <h3 class="card-title">{{ if eq .Lang "ms" }}Pengurusan Kesakitan Kronik{{ else }}Interventional Pain Management{{ end }}</h3>
-        <p>{{ if eq .Lang "ms" }}Rawatan sakit kronik menggunakan teknik minimal invasif yang tepat ke sasaran.{{ else }}Targeted minimally invasive treatment for chronic and neuropathic pain.{{ end }}</p>
-        <a href="{{ "/expertise/pain" | relLangURL }}" class="btn btn-secondary card-btn">{{ if eq .Lang "ms" }}Baca Lagi{{ else }}Learn More{{ end }}</a>
-      </div>
+      {{ $ms := eq .Lang "ms" }}
+      {{ partial "link-card.html" (dict "url" ("/expertise/head" | relLangURL) "lang" .Lang
+          "title" (cond $ms "Migraine & Sakit Muka" "Migraine & Facial Pain")
+          "text" (cond $ms "Diagnosis dan rawatan pakar untuk migraine, sakit kepala, dan Trigeminal Neuralgia." "Specialist care for chronic migraine, cluster headache, and trigeminal neuralgia.")) }}
+      {{ partial "link-card.html" (dict "url" ("/expertise/brain" | relLangURL) "lang" .Lang
+          "title" (cond $ms "Ketumbuhan Otak" "Brain Tumour")
+          "text" (cond $ms "Pembedahan tepat untuk meningioma, glioma, medulloblastoma dan lebih banyak lagi." "Precision surgery for meningioma, glioma, medulloblastoma, and more.")) }}
+      {{ partial "link-card.html" (dict "url" ("/expertise/pain" | relLangURL) "lang" .Lang
+          "title" (cond $ms "Pengurusan Kesakitan Kronik" "Interventional Pain Management")
+          "text" (cond $ms "Rawatan sakit kronik menggunakan teknik minimal invasif yang tepat ke sasaran." "Targeted minimally invasive treatment for chronic and neuropathic pain.")) }}
     </div>
   </div>
 </section>
@@ -117,18 +107,9 @@
         {{ $imgSrc := "/images/insights/insights-default.jpg" }}
         {{ with .Resources.GetMatch "hero.*" }}{{ $imgSrc = .RelPermalink }}{{ end }}
         {{ if and (eq $imgSrc "/images/insights/insights-default.jpg") .Params.image }}{{ $imgSrc = .Params.image }}{{ end }}
-        <div class="insight-preview-card">
-          <img src="{{ $imgSrc }}" alt="{{ .Title }}" class="insight-preview-img" loading="lazy">
-          <div class="insight-preview-body">
-            <div class="blog-preview-meta">
-              <span class="blog-preview-date">{{ .Date.Format "2 Jan 2006" }}</span>
-              {{ with index .Params.categories 0 }}<span class="badge badge-sm">{{ . }}</span>{{ end }}
-            </div>
-            <h3 class="blog-preview-title">{{ .Title }}</h3>
-            {{ with .Params.description }}<p class="blog-preview-desc">{{ . | truncate 140 }}</p>{{ end }}
-            <a href="{{ .RelPermalink }}" class="blog-preview-link" aria-label="{{ if eq $.Lang "ms" }}Baca: {{ .Title }}{{ else }}Read: {{ .Title }}{{ end }}">{{ if eq $.Lang "ms" }}Baca →{{ else }}Read →{{ end }}</a>
-          </div>
-        </div>
+        {{ $meta := partial "inline/preview-meta.html" . }}
+        {{ $text := "" }}{{ with .Params.description }}{{ $text = . | truncate 140 }}{{ end }}
+        {{ partial "link-card.html" (dict "url" .RelPermalink "lang" $.Lang "class" "insight-preview-card" "image" $imgSrc "title" .Title "meta" $meta "text" $text) }}
         {{ end }}
       </div>
       <button type="button" class="carousel-btn insight-carousel-next" aria-label="{{ if eq .Lang "ms" }}Renungan seterusnya{{ else }}Next insight{{ end }}">&#8250;</button>
@@ -268,4 +249,9 @@
   </div>
 </section>
 
+{{ end }}
+
+{{ define "partials/inline/preview-meta.html" }}
+<span class="blog-preview-date">{{ .Date.Format "2 Jan 2006" }}</span>
+{{ with index .Params.categories 0 }}<span class="badge badge-sm">{{ . }}</span>{{ end }}
 {{ end }}
