@@ -1813,3 +1813,6 @@ html.dark-mode .social-embed-instagram-container {
 .link-card-text { margin-bottom: var(--spacing-sm); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .link-card-cta { margin-top: auto; font-weight: 600; color: var(--color-accent); }
 .link-card:hover .link-card-cta, .link-card:focus-visible .link-card-cta { text-decoration: underline; }
+.link-card .link-card-title { background: var(--navy); color: var(--white); margin: calc(-1 * var(--spacing-md)) calc(-1 * var(--spacing-md)) var(--spacing-sm); padding: var(--spacing-sm) var(--spacing-md); }
+.link-card { overflow: hidden; }
+.link-card-img + .link-card-title { margin-top: 0; }
