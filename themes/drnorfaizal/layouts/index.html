@@ -11,10 +11,9 @@
         <span class="hero-specialty-sep">·</span>
         <a href="{{ "/expertise/pain" | relLangURL }}" class="hero-specialty">{{ if eq .Lang "ms" }}Kesakitan{{ else }}Pain{{ end }}</a>
       </div>
-      <h1>{{ if eq .Lang "ms" }}Pakar Runding Bedah Saraf & Intervensi Kesakitan{{ else }}Consultant Neurosurgeon & Interventional Pain Specialist{{ end }}</h1>
-      <p class="hero-credentials fade-in">{{ .Site.Params.credentials }}</p>
+      <h1>{{ if eq .Lang "ms" }}Sakit kepala yang tidak hilang? Mari cari puncanya.{{ else }}Headache that won't go away? Let's find the cause.{{ end }}</h1>
+      <p class="hero-credentials fade-in">Dr Nor Faizal Ahmad Bahuri · DPhil (Oxon)<br>{{ if eq .Lang "ms" }}Pakar Runding Bedah Saraf dan Otak · Intervensi Kesakitan{{ else }}Consultant Neurosurgeon &amp; Interventional Pain Specialist{{ end }}</p>
       <p class="hero-tagline fade-in" lang="ms">Usaha sentiasa, tawakkal selalu.</p>
-      <p class="fade-in">{{ if eq .Lang "ms" }}Terlatih di Oxford. Rawatan yang tepat dan minimum invasif untuk tumor otak, migrain dan kesakitan kronik.{{ else }}Oxford-trained. Precise, minimally invasive care for brain tumours, migraines and chronic pain.{{ end }}</p>
       <div class="hero-cta">
         <a href="https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri" target="_blank" rel="noopener" class="btn btn-cta">
           {{ if eq .Lang "ms" }}Buat Temujanji{{ else }}Book Consultation{{ end }}
@@ -33,28 +32,8 @@
   </div>
 </section>
 
-<!-- Trust Badges -->
-<section class="section-trust">
-  <div class="container">
-    <div class="trust-grid">
-      <div class="trust-item">
-        <h3 class="trust-stat">DPhil (Oxon)</h3>
-        <p class="trust-label">{{ if eq .Lang "ms" }}Universiti Oxford{{ else }}University of Oxford{{ end }}</p>
-      </div>
-      <div class="trust-item">
-        <h3 class="trust-stat">18+</h3>
-        <p class="trust-label">{{ if eq .Lang "ms" }}Tahun Pengalaman{{ else }}Years Experience{{ end }}</p>
-      </div>
-      <div class="trust-item">
-        <h3 class="trust-stat">Tawakkal</h3>
-        <p class="trust-label">{{ .Site.Params.clinic_name }}</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- Expertise -->
-<section class="section-alt">
+<section class="section-alt home-paths">
   <div class="container">
     <h2 class="section-title text-center">{{ if eq .Lang "ms" }}Bidang Kepakaran{{ else }}Areas of Expertise{{ end }}</h2>
     <p class="section-subtitle text-center text-gray">{{ if eq .Lang "ms" }}Kepala. Otak. Kesakitan.{{ else }}Head. Brain. Pain.{{ end }}</p>
@@ -84,9 +63,40 @@
   </div>
 </section>
 
-<!-- Career Timeline -->
-{{ partial "career-timeline.html" . }}
+<!-- Primer Story -->
+{{ $story := .Site.Data.primer_story }}
+{{ $t := index $story .Lang }}
+{{ with .Site.GetPage $story.page }}
+<section class="home-story">
+  <div class="container home-story-inner">
+    <p class="home-story-kicker">{{ $t.kicker }}</p>
+    <h2>{{ $t.title }}</h2>
+    {{ range $t.paragraphs }}<p>{{ . }}</p>{{ end }}
+    <a href="{{ .RelPermalink }}" class="btn btn-primary">{{ $t.link }}</a>
+  </div>
+</section>
+{{ end }}
 
+<!-- Trust Badges -->
+<section class="section-trust">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <h3 class="trust-stat">DPhil (Oxon)</h3>
+        <p class="trust-label">{{ if eq .Lang "ms" }}Universiti Oxford{{ else }}University of Oxford{{ end }}</p>
+      </div>
+      <div class="trust-item">
+        <h3 class="trust-stat">18+</h3>
+        <p class="trust-label">{{ if eq .Lang "ms" }}Tahun Pengalaman{{ else }}Years Experience{{ end }}</p>
+      </div>
+      <div class="trust-item">
+        <h3 class="trust-stat">Tawakkal</h3>
+        <p class="trust-label">{{ .Site.Params.clinic_name }}</p>
+      </div>
+    </div>
+    <p class="text-center home-trust-link"><a href="{{ "/about" | relLangURL }}">{{ if eq .Lang "ms" }}Lihat perjalanan kerjaya penuh →{{ else }}See the full career journey →{{ end }}</a></p>
+  </div>
+</section>
 
 <!-- Latest Insights -->
 <section>
@@ -98,7 +108,8 @@
 
     {{ $insights := .Site.GetPage "insights" }}
     {{ if $insights }}
-    {{ $latestInsights := first 3 ($insights.RegularPages.ByDate.Reverse) }}
+    {{ $primer := .Site.GetPage .Site.Data.primer_story.page }}
+    {{ $latestInsights := first 3 (complement (slice $primer) $insights.RegularPages.ByDate.Reverse) }}
     <div class="insight-preview-carousel-wrap">
       <button type="button" class="carousel-btn insight-carousel-prev" aria-label="{{ if eq .Lang "ms" }}Renungan sebelumnya{{ else }}Previous insight{{ end }}">&#8249;</button>
       <div class="insight-preview-carousel" id="insightCarousel">
