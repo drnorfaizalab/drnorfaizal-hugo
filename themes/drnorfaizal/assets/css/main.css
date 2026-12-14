@@ -1805,3 +1805,11 @@ html.dark-mode .social-embed-instagram-container {
   .home-paths .card p { margin-bottom: var(--spacing-xs); }
   .home-paths .card { padding: var(--spacing-sm) var(--spacing-md); }
 }
+
+/* List-page cards: whole card is the link */
+.link-card { color: inherit; text-decoration: none; padding: var(--spacing-md); }
+.link-card-img { width: 100%; height: 180px; object-fit: cover; border-radius: 4px; margin-bottom: var(--spacing-sm); }
+.link-card-title { font-size: 1.25rem; color: var(--primary); margin-bottom: var(--spacing-xs); }
+.link-card-text { margin-bottom: var(--spacing-sm); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.link-card-cta { margin-top: auto; font-weight: 600; color: var(--color-accent); }
+.link-card:hover .link-card-cta, .link-card:focus-visible .link-card-cta { text-decoration: underline; }

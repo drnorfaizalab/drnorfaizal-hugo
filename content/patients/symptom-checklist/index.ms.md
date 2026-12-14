@@ -1,6 +1,7 @@
 ---
 title: "Senarai Semak Gejala Neurologi | Bila Perlu Berjumpa Pakar Bedah Saraf"
 description: "Gunakan senarai semak ini untuk menilai gejala neurologi anda. Gejala tanda merah yang memerlukan penilaian segera, tanda kuning untuk dipantau, dan tanda hijau dijelaskan."
+card_summary: "Semak gejala anda dan kenali yang perlu rawatan segera."
 draft: false
 type: "page"
 show_appointment_button: true
