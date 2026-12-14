@@ -1,6 +1,6 @@
 ---
-title: "Pakar Sakit Kepala Kuala Lumpur"
-seoTitle: "Pakar Sakit Kepala KL | Rawatan Sakit Kepala Kronik Malaysia"
+title: "Sakit Kepala Kronik: Bila Perlu Jumpa Pakar Bedah Saraf"
+seoTitle: "Sakit Kepala Kronik KL | Bila Perlu Pakar Bedah Saraf"
 description: "Rawatan sakit kepala kronik dan sakit kepala sekunder di Kuala Lumpur oleh Dr Nor Faizal Ahmad Bahuri — pakar bedah saraf dan pakar kesakitan intervensional di Tawakkal. Ketahui bila sakit kepala anda memerlukan pakar bedah saraf, bukan sekadar ubat tahan sakit."
 keywords:
   - pakar sakit kepala KL
@@ -32,7 +32,7 @@ faq_schema:
 lastmod: 2026-11-25
 ---
 
-# Pakar Sakit Kepala di Kuala Lumpur
+# Sakit Kepala Kronik: Bila Perlu Jumpa Pakar Bedah Saraf
 
 **Ringkasnya:** Kebanyakan sakit kepala, termasuk sakit kepala jenis tegang, migrain dan sakit kepala kluster, adalah tidak berbahaya dan dirawat dengan ubat. Sakit kepala memerlukan imbasan segera dan penilaian pakar jika ia datang tiba-tiba dan teruk (thunderclap), bermula selepas umur 50 tahun, semakin teruk, menyebabkan anda terjaga daripada tidur, atau disertai kelemahan, perubahan penglihatan, masalah pertuturan atau sawan, kerana ia mungkin berpunca daripada masalah struktur atau salur darah. Dr Nor Faizal Ahmad Bahuri, pakar bedah saraf dan pakar kesakitan intervensi di Kuala Lumpur, menyiasat sakit kepala sekunder ini dan merawat sakit kepala yang tidak bertindak balas terhadap ubat.
 

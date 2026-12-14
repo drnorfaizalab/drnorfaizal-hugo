@@ -1,6 +1,6 @@
 ---
-title: "Migraine Specialist Kuala Lumpur"
-seoTitle: "Migraine Specialist KL | Chronic Migraine Treatment"
+title: "Chronic Migraine: When to See a Neurosurgeon"
+seoTitle: "Chronic Migraine KL | When to See a Neurosurgeon"
 description: "Chronic migraine and cluster headache treatment in Kuala Lumpur by Dr Nor Faizal Ahmad Bahuri — neurosurgeon and interventional pain specialist. Radiofrequency ablation, nerve block, and surgical options for migraine that has failed medication."
 keywords:
   - migraine specialist KL

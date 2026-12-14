@@ -1,6 +1,6 @@
 ---
-title: "Pakar Migrain Kuala Lumpur"
-seoTitle: "Pakar Migrain KL | Rawatan Migrain Kronik"
+title: "Migrain Kronik: Bila Perlu Jumpa Pakar Bedah Saraf"
+seoTitle: "Migrain Kronik KL | Bila Perlu Pakar Bedah Saraf"
 description: "Rawatan migrain kronik dan sakit kepala kluster di Kuala Lumpur oleh Dr Nor Faizal Ahmad Bahuri — pakar bedah neuro dan pakar rawatan sakit intervensi. Pilihan rawatan seperti ablasi radiofrekuensi, sekatan saraf, dan pembedahan untuk migrain yang tidak bertindak balas terhadap ubat."
 keywords:
   - pakar migrain KL

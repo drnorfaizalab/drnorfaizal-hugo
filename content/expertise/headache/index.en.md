@@ -1,6 +1,6 @@
 ---
-title: "Headache Specialist Kuala Lumpur"
-seoTitle: "Headache Specialist KL | Chronic Headache Doctor Malaysia"
+title: "Chronic Headache: When to See a Neurosurgeon"
+seoTitle: "Chronic Headache KL | When to See a Neurosurgeon"
 description: "Chronic headache and secondary headache treatment in Kuala Lumpur by Dr Nor Faizal Ahmad Bahuri — neurosurgeon and interventional pain specialist at Tawakkal. Know when your headache needs a neurosurgeon, not just a painkiller."
 keywords:
   - headache specialist KL
@@ -32,7 +32,7 @@ faq_schema:
 lastmod: 2026-11-25
 ---
 
-# Headache Specialist in Kuala Lumpur
+# Chronic Headache: When to See a Neurosurgeon
 
 **In short:** Most headaches, including tension-type headache, migraine and cluster headache, are benign and treated with medication. A headache needs urgent imaging and specialist review if it is sudden and severe (thunderclap), new after age 50, progressively worsening, wakes you from sleep, or comes with weakness, vision change, speech difficulty or seizure, because it may have a structural or vascular cause. Dr Nor Faizal Ahmad Bahuri, a neurosurgeon and interventional pain specialist in Kuala Lumpur, investigates these secondary headaches and treats headache that has not responded to medication.
 
