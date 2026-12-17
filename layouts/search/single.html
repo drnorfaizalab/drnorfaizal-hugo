@@ -1,0 +1,54 @@
+{{ define "main" }}
+{{- $ms := eq .Lang "ms" -}}
+{{- $wa := .Site.Params.clinic_whatsapp | replaceRE `[^0-9]` "" -}}
+<section class="search-page">
+  <div class="container container-sm">
+    <h1 class="search-title">{{ if $ms }}Cari di laman ini{{ else }}Search this site{{ end }}</h1>
+
+    <form class="search-form" action="{{ .RelPermalink }}" method="get" role="search">
+      <label for="search-q" class="sr-only">{{ if $ms }}Cari{{ else }}Search{{ end }}</label>
+      <input id="search-q" name="q" type="search" autocomplete="off" autofocus maxlength="100"
+             placeholder="{{ if $ms }}Cth: migrain, sakit belakang, meningioma{{ else }}e.g. migraine, back pain, meningioma{{ end }}">
+      <button type="submit" class="btn btn-primary">{{ if $ms }}Cari{{ else }}Search{{ end }}</button>
+    </form>
+
+    <p id="search-status" class="search-status" aria-live="polite"></p>
+    <ol id="search-results" class="search-results"></ol>
+
+    {{/* Shown when a search finds nothing: the question becomes a WhatsApp enquiry. */}}
+    <div id="search-empty" class="search-empty" hidden>
+<p></p>
+      <a id="search-wa" class="btn btn-whatsapp" target="_blank" rel="noopener"
+         data-base="https://wa.me/{{ $wa }}?text="
+         data-prefix="{{ if $ms }}Salam Dr, saya mencari maklumat tentang: {{ else }}Hello Dr, I am looking for information on: {{ end }}"
+         href="https://wa.me/{{ $wa }}">{{ if $ms }}Tanya di WhatsApp{{ else }}Ask on WhatsApp{{ end }}</a>
+    </div>
+
+    <div id="search-popular" class="search-popular">
+      <h2>{{ if $ms }}Topik popular{{ else }}Popular topics{{ end }}</h2>
+      <ul>
+        {{- range slice "/expertise/chronic-migraine" "/expertise/headache" "/expertise/neck-headache" "/expertise/cluster-headache" "/expertise/trigeminal-neuralgia" "/expertise/meningioma" "/expertise/brain-tumour-malaysia" "/expertise/chronic-back-pain" "/expertise/nerve-impingement" "/patients/symptom-checklist" }}
+        {{- with $.Site.GetPage . }}
+        <li><a href="{{ .RelPermalink }}">{{ partial "page-heading.html" . }}</a></li>
+        {{- end }}
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script id="search-config" type="application/json">{{ dict
+  "index" ("search-index.json" | relLangURL)
+  "lang" .Lang
+  "synonyms" .Site.Data.search_synonyms.groups
+  "text" (dict
+    "results" (cond $ms "%n hasil untuk “%q”" "%n results for “%q”")
+    "one" (cond $ms "1 hasil untuk “%q”" "1 result for “%q”")
+    "none" (cond $ms "Tiada hasil untuk “%q”" "No results for “%q”")
+    "didyoumean" (cond $ms "Menunjukkan hasil untuk “%q”" "Showing results for “%q”")
+    "nomatch" (cond $ms "Tiada halaman yang sepadan. Tanya terus melalui WhatsApp, klinik saya akan membalas." "No page matches yet. Ask on WhatsApp and my clinic will reply.")
+    "partial" (cond $ms "Tidak jumpa jawapan yang anda cari? Tanya terus melalui WhatsApp." "Not quite what you need? Ask on WhatsApp and my clinic will reply.")
+    "error" (cond $ms "Carian tidak dapat dimuatkan. Sila cuba lagi." "Search could not load. Please try again."))
+  | jsonify | safeJS }}</script>
+<script src="{{ "/js/search.js" | relURL }}" defer></script>
+{{ end }}

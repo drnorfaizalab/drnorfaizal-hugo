@@ -11,13 +11,18 @@
         {{ end }}
       </ul>
 
-      <div style="display:flex; align-items:center; gap:1rem;">
+      <div class="nav-actions">
         {{ if .IsTranslated }}
         <div class="lang-switch" style="font-size: 0.8rem; font-weight: 500;">
           {{ range .AllTranslations }}
           <a href="{{ .Permalink }}" style="margin-right: 0.5rem; text-decoration: none; color: inherit; opacity: {{ if eq .Lang $.Lang }}1{{ else }}0.5{{ end }};">{{ .Language.LanguageName }}</a>
           {{ end }}
         </div>
+        {{ end }}
+{{ with site.GetPage "/search" }}
+        <a href="{{ .RelPermalink }}" class="nav-search" aria-label="{{ if eq $.Lang "ms" }}Cari{{ else }}Search{{ end }}" title="{{ if eq $.Lang "ms" }}Cari{{ else }}Search{{ end }}">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </a>
         {{ end }}
 <a href="https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri" target="_blank" rel="noopener" class="btn btn-cta" style="font-size:0.875rem; padding:0.5rem 1.25rem;">
           {{ if eq .Lang "ms" }}Temujanji{{ else }}Book Now{{ end }}

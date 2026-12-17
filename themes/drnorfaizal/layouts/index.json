@@ -1,4 +1,4 @@
-{{- $pages := where .Site.RegularPages "Type" "not in" (slice "page") -}}
+{{- $pages := where .Site.RegularPages "Type" "not in" (slice "page" "search") -}}
 [
   {{- range $i, $page := $pages -}}
   {{- if $i -}},{{- end -}}

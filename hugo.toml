@@ -164,13 +164,20 @@ theme = "drnorfaizal"
   tag = "tags"
 
 [outputs]
-  home = ["HTML", "JSON", "RSS", "Sitemap", "ROBOTS", "LLMS"]
+  home = ["HTML", "JSON", "RSS", "Sitemap", "ROBOTS", "LLMS", "SearchIndex"]
   page = ["HTML"]
   section = ["HTML", "RSS"]
 
 [outputFormats.LLMS]
   mediaType = "text/plain"
   baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+# Site search index, one per language: /search-index.json and /ms/search-index.json
+[outputFormats.SearchIndex]
+  mediaType = "application/json"
+  baseName = "search-index"
   isPlainText = true
   notAlternative = true
 

@@ -1,0 +1,29 @@
+{{- /* Site search index for this language. Read by /js/search.js on the search page.
+     One entry per indexable page: t title, u url, s section label, d description,
+     k keywords and tags, h sub-headings, b body text (trimmed). */ -}}
+{{- $ms := eq .Lang "ms" -}}
+{{- $labels := dict "expertise" (cond $ms "Kepakaran" "Expertise") "insights" (cond $ms "Renungan" "Insights") "patients" (cond $ms "Pesakit" "Patients") "about" (cond $ms "Tentang" "About") "contact" (cond $ms "Hubungi" "Contact") "faq" (cond $ms "Soalan lazim" "FAQ") "temujanji" (cond $ms "Temujanji" "Appointments") -}}
+{{- $out := slice -}}
+{{- range .Site.Pages -}}
+  {{- if and (in (slice "page" "section") .Kind) (not .Params.noindex) (ne .Type "search") (not .Draft) -}}
+    {{- $heads := slice -}}
+    {{- range findRE `<h[23][^>]*>(.|\n)*?</h[23]>` .Content -}}
+      {{- $heads = $heads | append (. | plainify | htmlUnescape | strings.TrimSpace) -}}
+    {{- end -}}
+    {{- $kw := slice -}}
+    {{- with .Params.keywords -}}{{- $kw = $kw | append . -}}{{- end -}}
+    {{- with .Params.tags -}}{{- $kw = $kw | append . -}}{{- end -}}
+    {{- with .Params.medicalCondition -}}{{- $kw = $kw | append . -}}{{- end -}}
+    {{- range .Params.faq_schema -}}{{- with .question -}}{{- $heads = $heads | append . -}}{{- end -}}{{- end -}}
+    {{- $body := .Plain | htmlUnescape | replaceRE `\s+` " " | truncate 3500 "" -}}
+    {{- $out = $out | append (dict
+        "t" (partial "page-heading.html" .)
+        "u" .RelPermalink
+        "s" (index $labels .Section | default "")
+        "d" (.Description | default .Summary | plainify | htmlUnescape)
+        "k" (delimit $kw " · ")
+        "h" (delimit $heads " · ")
+        "b" $body) -}}
+  {{- end -}}
+{{- end -}}
+{{- $out | jsonify -}}
