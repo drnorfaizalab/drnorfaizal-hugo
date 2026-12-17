@@ -95,7 +95,7 @@ Ramai pesakit datang dalam keadaan kurang dirawat. Ubat pencegahan barisan perta
 Apabila ubat-ubatan gagal, saya menawarkan pilihan intervensi bersasar — kepakaran saya dalam bidang bedah neuro.
 
 **Sekatan Saraf Oksipital**
-Suntikan anestetik tempatan dan steroid di sekitar saraf oksipital *greater* dan *lesser* di pangkal tengkorak. Memberi kelegaan serta-merta untuk sakit kepala oksipital; boleh mengganggu kitaran migrain. Berguna untuk diagnosis dan juga rawatan. Dilakukan di klinik, tidak memerlukan sedasi.
+Suntikan anestetik tempatan dan steroid di sekitar saraf oksipital *greater* dan *lesser* di pangkal tengkorak. Bius setempat boleh melegakan sakit kepala oksipital dalam beberapa minit bagi sebahagian pesakit, dan blok ini mungkin membantu memutuskan rentetan serangan migrain. Tindak balas dan tempohnya berbeza. Berguna untuk diagnosis dan juga rawatan. Dilakukan di klinik, tidak memerlukan sedasi.
 
 **Sekatan Ganglion Sfenopalatin (SPG)**
 Sekatan pada SPG, sekumpulan kecil sel saraf di belakang tulang pipi yang berkait dengan sakit dan ciri autonomik sakit kepala kluster serta sebahagian migrain. Saya menggunakan pendekatan infrazigomatik di bawah fluoroskopi. Ia dipertimbangkan apabila rawatan asas tidak mencukupi, dan tindak balas berbeza antara pesakit. Lihat [Sakit kepala kluster dan ganglion sfenopalatin](/ms/expertise/cluster-headache/).

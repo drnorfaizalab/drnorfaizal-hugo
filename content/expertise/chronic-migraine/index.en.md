@@ -95,7 +95,7 @@ Many patients arrive undertreated. First-line preventive agents — topiramate, 
 When medications fail, I offer targeted interventional options — my speciality within the neurosurgical field.
 
 **Occipital Nerve Block**
-Injection of local anaesthetic and steroid around the greater and lesser occipital nerves at the base of the skull. Immediate relief of occipital headache; can interrupt the migraine cycle. Useful both diagnostically and therapeutically. Performed in the clinic, no sedation required.
+Injection of local anaesthetic and steroid around the greater and lesser occipital nerves at the base of the skull. The local anaesthetic can ease occipital headache within minutes in some patients, and the block may help break a run of migraine attacks. Response and duration vary. Useful both diagnostically and therapeutically. Performed in the clinic, no sedation required.
 
 **Sphenopalatine Ganglion (SPG) Block**
 A block of the SPG, a small nerve cluster behind the cheekbone linked to the pain and autonomic features of cluster headache and some migraine. I use the infrazygomatic approach under fluoroscopy. It is considered when first-line treatment is not enough, and response varies. See [Cluster headache and the sphenopalatine ganglion](/expertise/cluster-headache/).
