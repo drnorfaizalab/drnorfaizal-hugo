@@ -98,7 +98,7 @@ Apabila ubat-ubatan gagal, saya menawarkan pilihan intervensi bersasar — kepak
 Suntikan anestetik tempatan dan steroid di sekitar saraf oksipital *greater* dan *lesser* di pangkal tengkorak. Memberi kelegaan serta-merta untuk sakit kepala oksipital; boleh mengganggu kitaran migrain. Berguna untuk diagnosis dan juga rawatan. Dilakukan di klinik, tidak memerlukan sedasi.
 
 **Sekatan Ganglion Sfenopalatin (SPG)**
-Sekatan bersasar pada ganglion SPG — nod utama dalam laluan trigeminovaskular yang bertanggungjawab untuk migrain dan sakit kepala kluster. Boleh dilakukan melalui pendekatan intranasal atau transoral. Sangat berkesan untuk sakit kepala kluster.
+Sekatan pada SPG, sekumpulan kecil sel saraf di belakang tulang pipi yang berkait dengan sakit dan ciri autonomik sakit kepala kluster serta sebahagian migrain. Saya menggunakan pendekatan infrazigomatik di bawah fluoroskopi. Ia dipertimbangkan apabila rawatan asas tidak mencukupi, dan tindak balas berbeza antara pesakit. Lihat [Sakit kepala kluster dan ganglion sfenopalatin](/ms/expertise/cluster-headache/).
 
 **Ablasi Radiofrekuensi (RFA) Saraf Oksipital**
 Apabila sekatan saraf memberikan kelegaan sementara tetapi simptom berulang, RFA menghantar tenaga haba terkawal untuk melumpuhkan isyarat sakit saraf selama 6–12 bulan. Dilakukan di bawah panduan fluoroskopi dengan anestesia tempatan, biasanya sebagai prosedur harian.

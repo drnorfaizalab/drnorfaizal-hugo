@@ -98,7 +98,7 @@ When medications fail, I offer targeted interventional options — my speciality
 Injection of local anaesthetic and steroid around the greater and lesser occipital nerves at the base of the skull. Immediate relief of occipital headache; can interrupt the migraine cycle. Useful both diagnostically and therapeutically. Performed in the clinic, no sedation required.
 
 **Sphenopalatine Ganglion (SPG) Block**
-Targeted block of the SPG — a key node in the trigeminovascular pathway responsible for migraine and cluster headache. Can be performed via intranasal or transoral approach. Particularly effective for cluster headache.
+A block of the SPG, a small nerve cluster behind the cheekbone linked to the pain and autonomic features of cluster headache and some migraine. I use the infrazygomatic approach under fluoroscopy. It is considered when first-line treatment is not enough, and response varies. See [Cluster headache and the sphenopalatine ganglion](/expertise/cluster-headache/).
 
 **Radiofrequency Ablation (RFA) of Occipital Nerves**
 Where nerve block provides temporary relief but symptoms recur, RFA delivers controlled thermal energy to disable the nerve's pain signalling for 6–12 months. Performed under fluoroscopic guidance with local anaesthesia, typically as a day procedure.
