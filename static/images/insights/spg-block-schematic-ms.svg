@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" font-family="Georgia, serif" role="img" aria-label="Blok SPG infrazigomatik: titik masuk dan sasaran">
+<rect width="1080" height="1350" fill="#F7F3EC"/>
+<text x="60" y="90" font-size="44" fill="#182D52" font-weight="bold">Blok ganglion sfenopalatin</text>
+<text x="60" y="135" font-size="26" fill="#002147">Titik masuk dan sasaran, gambar rajah</text>
+<rect x="40" y="170" width="1000" height="520" rx="14" fill="#fff" stroke="#B2C9D7" stroke-width="2"/>
+<text x="70" y="215" font-size="26" fill="#182D52" text-anchor="start" font-weight="bold">A  Permukaan: tanda X semasa sedar, mulut terbuka</text>
+<path d="M150,320 C260,300 420,300 520,318" fill="none" stroke="#002147" stroke-width="10" stroke-linecap="round"/>
+<path d="M150,590 L320,590 C350,560 360,530 355,500 L320,355 L345,350 L395,440 C410,455 430,455 445,440 L470,360 C480,345 500,345 505,362 C507,380 500,395 495,410 L505,560 C505,590 480,610 440,612 L150,612 Z" fill="#F7F3EC" stroke="#002147" stroke-width="4" stroke-linejoin="round"/>
+<path d="M345,350 L395,440 C410,455 430,455 445,440 L470,360 Z" fill="#B2C9D7" opacity="0.55"/>
+<g stroke="#B49A6A" stroke-width="7" stroke-linecap="round"><line x1="403" y1="368" x2="433" y2="398"/><line x1="433" y1="368" x2="403" y2="398"/></g>
+<line x1="325" y1="360" x2="600" y2="280" stroke="#002147" stroke-width="1.3"/><circle cx="325" cy="360" r="4" fill="#002147"/>
+<text x="610" y="287" font-size="21" fill="#002147" text-anchor="start">Prosesus koronoid (ke depan bila mulut dibuka)</text>
+<line x1="490" y1="352" x2="600" y2="345" stroke="#002147" stroke-width="1.3"/><circle cx="490" cy="352" r="4" fill="#002147"/>
+<text x="610" y="352" font-size="21" fill="#002147" text-anchor="start">Kondil</text>
+<line x1="520" y1="318" x2="600" y2="240" stroke="#002147" stroke-width="1.3"/><circle cx="520" cy="318" r="4" fill="#002147"/>
+<text x="610" y="247" font-size="21" fill="#002147" text-anchor="start">Lengkung zigomatik</text>
+<line x1="420" y1="445" x2="600" y2="420" stroke="#002147" stroke-width="1.3"/><circle cx="420" cy="445" r="4" fill="#002147"/>
+<text x="610" y="427" font-size="21" fill="#002147" text-anchor="start">Takuk mandibel, lebih luas</text>
+<line x1="433" y1="383" x2="600" y2="490" stroke="#002147" stroke-width="1.3"/><circle cx="433" cy="383" r="4" fill="#002147"/>
+<text x="610" y="497" font-size="21" fill="#8B6F47" text-anchor="start" font-weight="bold">X: titik masuk, tinggi dalam takuk</text>
+<text x="70" y="650" font-size="20" fill="#002147" text-anchor="start">Diraba di bawah lengkung semasa pesakit sedar dan mulut terbuka. Ditanda, kemudian disahkan dengan fluoroskopi.</text>
+<rect x="40" y="720" width="1000" height="520" rx="14" fill="#fff" stroke="#B2C9D7" stroke-width="2"/>
+<text x="70" y="765" font-size="26" fill="#182D52" text-anchor="start" font-weight="bold">B  Pandangan sisi: pasu terbalik</text>
+<path d="M260,830 C280,900 320,980 345,1060 C352,1090 355,1120 355,1150" fill="none" stroke="#002147" stroke-width="5"/>
+<path d="M480,830 C460,900 420,980 395,1060 C388,1090 385,1120 385,1150" fill="none" stroke="#002147" stroke-width="5"/>
+<path d="M262,838 C282,905 322,985 347,1062 C353,1092 356,1120 356,1145 L384,1145 C384,1120 387,1092 393,1062 C418,985 458,905 478,838 Z" fill="#B2C9D7" opacity="0.6"/>
+<line x1="220" y1="830" x2="520" y2="830" stroke="#002147" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="370" cy="885" r="18" fill="none" stroke="#B49A6A" stroke-width="5"/>
+<line x1="610" y1="1170" x2="376" y2="893" stroke="#B49A6A" stroke-width="4" stroke-dasharray="2 0"/>
+<line x1="230" y1="830" x2="560" y2="800" stroke="#002147" stroke-width="1.3"/><circle cx="230" cy="830" r="4" fill="#002147"/>
+<text x="570" y="807" font-size="21" fill="#002147" text-anchor="start">Sfenoid (bumbung fosa)</text>
+<line x1="318" y1="975" x2="560" y2="960" stroke="#002147" stroke-width="1.3"/><circle cx="318" cy="975" r="4" fill="#002147"/>
+<text x="570" y="967" font-size="21" fill="#002147" text-anchor="start">Dinding belakang maksila</text>
+<line x1="422" y1="975" x2="560" y2="1030" stroke="#002147" stroke-width="1.3"/><circle cx="422" cy="975" r="4" fill="#002147"/>
+<text x="570" y="1037" font-size="21" fill="#002147" text-anchor="start">Plat pterigoid</text>
+<line x1="370" y1="885" x2="560" y2="880" stroke="#002147" stroke-width="1.3"/><circle cx="370" cy="885" r="4" fill="#002147"/>
+<text x="570" y="887" font-size="21" fill="#8B6F47" text-anchor="start" font-weight="bold">Sasaran: sepertiga atas fosa</text>
+<line x1="525" y1="1068" x2="560" y2="1100" stroke="#002147" stroke-width="1.3"/><circle cx="525" cy="1068" r="4" fill="#002147"/>
+<text x="570" y="1107" font-size="21" fill="#002147" text-anchor="start">Jarum: ke dalam, ke atas, sedikit ke depan</text>
+<text x="70" y="1205" font-size="20" fill="#002147" text-anchor="start">Disahkan dalam pandangan AP: hujung jarum di dinding sisi hidung. Kontras sebelum suntikan.</text>
+<text x="60" y="1300" font-size="18" fill="#8B6F47" text-anchor="start">Gambar rajah, bukan skala sebenar · Ilustrasi: drnorfaizal.com · pendidikan sahaja</text>
+</svg>
