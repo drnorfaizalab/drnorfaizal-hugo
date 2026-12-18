@@ -17,7 +17,7 @@ Dua cara untuk berjumpa Dr Nor Faizal di Hospital Pakar Tawakkal, Kuala Lumpur.
 **2. WhatsApp klinik**
 [+6011-3723 5061](https://wa.me/601137235061?text=Salam%2C%20saya%20ingin%20membuat%20temujanji%20klinik%20dengan%20Dr%20Nor%20Faizal.)
 
-Talian klinik: [+603-4026 7777](tel:+60340267777) (sambungan 5099)
+Hospital Pakar Tawakkal: [+603-4026 7777](tel:+60340267777), minta sambungan 5099 (klinik Dr Nor Faizal)
 
 Untuk kecemasan, pergi terus ke Jabatan Kecemasan terdekat atau hubungi **999**.
 
@@ -32,4 +32,4 @@ Two ways to see Dr Nor Faizal at Tawakkal Specialist Hospital, Kuala Lumpur.
 
 Not sure what to bring? Read the [patient FAQ]({{< relref "faq" >}}).
 
-Clinic line: [+603-4026 7777](tel:+60340267777) (ext 5099). In an emergency, go to the nearest Emergency Department or call **999**.
+Tawakkal Specialist Hospital: [+603-4026 7777](tel:+60340267777), ask for ext 5099 (Dr Nor Faizal's clinic). In an emergency, go to the nearest Emergency Department or call **999**.

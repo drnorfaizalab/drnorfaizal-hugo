@@ -156,7 +156,7 @@ Jika sakit kepala anda semakin teruk, mempunyai ciri-ciri bendera merah, atau ti
 
 **WhatsApp klinik:** [+6011-3723 5061](https://wa.me/601137235061?text=Hai%2C%20saya%20ingin%20menempah%20konsultasi%20sakit%20kepala.)
 **Tempah dalam talian:** [Portal Temujanji Tawakkal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
-**Hubungi klinik:** +603-4026 7777 sambungan 5099
+**Hubungi Hospital Pakar Tawakkal:** +603-4026 7777, samb. 5099 (klinik Dr Nor Faizal)
 
 *Hospital Pakar Tawakkal, Jalan Pahang Barat, Kuala Lumpur.*
 

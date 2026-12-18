@@ -113,7 +113,7 @@ Komitmen saya: Saya akan menerangkan semua pilihan dengan jelas, memberikan cada
 
 **WhatsApp klinik:** [+6011-3723 5061](https://wa.me/601137235061?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20rawatan%20trigeminal%20neuralgia.)
 **Tempah dalam talian:** [Portal Temujanji Tawakkal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
-**Hubungi klinik:** +603-4026 7777 samb. 5099
+**Hubungi Hospital Pakar Tawakkal:** +603-4026 7777, samb. 5099 (klinik Dr Nor Faizal)
 
 
 ## Rujukan

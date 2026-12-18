@@ -205,7 +205,7 @@ Terima kasih.
 
 Jika pesakit anda mengalami **kemerosotan neurologi yang pantas**, **sawan baharu dengan ketumbuhan pada imej**, **sindrom cauda equina**, atau **sakit kepala mendadak yang teruk (thunderclap headache)** — sila rujuk terus ke Jabatan Kecemasan Tawakkal atau hubungi klinik segera melalui WhatsApp. Kes segera ditriaj dan diberi keutamaan.
 
-**Talian Terus Kecemasan:** +603 4026 7777  
+**Hospital Pakar Tawakkal (24 jam, minta Kecemasan):** +603 4026 7777  
 **WhatsApp (Segera):** [+6011-3723 5061](https://wa.me/601137235061?text=RUJUKAN%20SEGERA%3A%20)
 
 ---

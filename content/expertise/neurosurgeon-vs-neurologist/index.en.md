@@ -106,7 +106,7 @@ If you're unsure whether you need a neurologist or neurosurgeon — just come. I
 
 **WhatsApp the clinic:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20I%20would%20like%20to%20book%20a%20consultation.)
 **Book online:** [Tawakkal Appointment Portal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
-**Call the clinic:** +603-4026 7777 ext 5099
+**Call Tawakkal Specialist Hospital:** +603-4026 7777, ext 5099 (Dr Nor Faizal's clinic)
 
 ---
 *Educational purposes only.*

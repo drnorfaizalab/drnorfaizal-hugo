@@ -6,7 +6,7 @@
 - {{ if $ms }}Kelayakan{{ else }}Qualifications{{ end }}: DPhil (University of Oxford), MS Neurosurgery (Universiti Malaya), MBBS (Malaya)
 - {{ if $ms }}Hospital utama{{ else }}Main practice{{ end }}: Tawakkal Specialist Hospital, Jalan Pahang Barat, Pekeliling, 53000 Kuala Lumpur, Malaysia ({{ if $ms }}Isnin–Jumaat 9 pagi–4 petang, Sabtu 9 pagi–12 tengah hari, tutup pada hari Ahad dan cuti umum{{ else }}Monday–Friday 9 AM–4 PM, Saturday 9 AM–12 PM, closed Sundays and public holidays{{ end }})
 - {{ if $ms }}Klinik tambahan{{ else }}Also at{{ end }}: Ampang Puteri Hospital, No. 1, Jalan Mamanda 9, Taman Dato' Ahmad Razali, 68000 Ampang, Selangor ({{ if $ms }}dengan temujanji{{ else }}by appointment{{ end }})
-- {{ if $ms }}Janji temu{{ else }}Appointments{{ end }}: +60 3-4026 7777 · {{ .Site.BaseURL }}{{ if $ms }}ms/{{ end }}contact/
+- {{ if $ms }}Janji temu{{ else }}Appointments{{ end }}: WhatsApp +60 11-3723 5061; {{ if $ms }}atau Hospital Pakar Tawakkal +60 3-4026 7777, sambungan 5099{{ else }}or Tawakkal Specialist Hospital +60 3-4026 7777, ext 5099{{ end }} · {{ .Site.BaseURL }}{{ if $ms }}ms/{{ end }}contact/
 - {{ if $ms }}Bahasa{{ else }}Languages{{ end }}: English, Bahasa Malaysia
 - {{ if $ms }}Versi lain{{ else }}Other language{{ end }}: {{ range .Translations }}{{ .Language.LanguageName }} — {{ .Permalink }}llms.txt{{ end }}
 

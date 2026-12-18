@@ -162,7 +162,7 @@ Jika sakit kepala anda bermula di leher dan tidak reda dengan rawatan asas, bawa
 
 **Tempah dalam talian:** [Portal temujanji KPJ](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
 **WhatsApp klinik:** [+6011-3723 5061](https://wa.me/601137235061?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20sakit%20kepala%20dari%20leher.)
-**Hubungi klinik:** +603-4026 7777 samb. 5099
+**Hubungi Hospital Pakar Tawakkal:** +603-4026 7777, samb. 5099 (klinik Dr Nor Faizal)
 
 *Tawakkal Specialist Hospital, Jalan Pahang Barat, Kuala Lumpur · Ampang Puteri Specialist Hospital*
 

@@ -8,7 +8,7 @@ show_appointment_button: false
 lastmod: 2026-12-02
 faq_schema:
   - question: "How do I book an appointment?"
-    answer: "Use the booking page at drnorfaizal.com/temujanji, or WhatsApp +6011-3723 5061 with your name, phone number and preferred hospital. You can also call the clinic on +603-4026 7777 ext 5099."
+    answer: "Use the booking page at drnorfaizal.com/temujanji, or WhatsApp +6011-3723 5061 with your name, phone number and preferred hospital. You can also call Tawakkal Specialist Hospital on +603-4026 7777 and ask for ext 5099."
   - question: "Where and when can I see Dr Faizal?"
     answer: "Tawakkal Specialist Hospital, Jalan Pahang Barat, Kuala Lumpur. Monday to Friday, 9am to 4pm. Saturday, 9am to 12pm. Ampang Puteri Specialist Hospital, 1 Jalan Memanda 9, Taman Dato Ahmad Razali, 68000 Ampang, Selangor. Tuesday and Thursday, 2pm to 4pm, by appointment only. I attend there when a patient is registered. Otherwise I am at Tawakkal."
   - question: "What should I bring?"
@@ -31,7 +31,7 @@ Patients ask me many of the same things before a first visit. I have put the ans
 
 ## How do I book an appointment?
 
-Use the [booking page]({{< relref "temujanji" >}}), or WhatsApp [+6011-3723 5061](https://wa.me/601137235061) with your name, phone number and preferred hospital. You can also call the clinic on [+603-4026 7777](tel:+60340267777) ext 5099.
+Use the [booking page]({{< relref "temujanji" >}}), or WhatsApp [+6011-3723 5061](https://wa.me/601137235061) with your name, phone number and preferred hospital. You can also call Tawakkal Specialist Hospital on [+603-4026 7777](tel:+60340267777) and ask for ext 5099.
 
 ## Where and when can I see Dr Faizal?
 
