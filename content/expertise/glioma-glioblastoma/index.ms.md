@@ -131,7 +131,7 @@ Jika anda atau ahli keluarga telah didiagnosis dengan glioma — atau mempunyai 
 
 **WhatsApp klinik:** [+6011-3723 5061](https://wa.me/601137235061?text=Salam%2C%20saya%20ingin%20mendapatkan%20konsultasi%20mengenai%20glioma.)
 **Tempah dalam talian:** [Portal Janji Temu Tawakkal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
-**Hubungi klinik:** +603-4026 7777 samb. 5099
+**Hubungi Hospital Pakar Tawakkal:** +603-4026 7777, samb. 5099 (klinik Dr Nor Faizal)
 
 
 ## Rujukan

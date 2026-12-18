@@ -78,18 +78,21 @@
 
 {{/* ── 8. JSON-LD SCHEMA ───────────────────────────────────────── */}}
 
-{{/* 8a. Physician + MedicalBusiness — on every page */}}
+{{/* 8a. IndividualPhysician — on every page.
+     He is a doctor who practises at Tawakkal Specialist Hospital, not a business of his own.
+     The hospital's switchboard (+603-4026 7777) belongs to the hospital entity only: never give
+     the physician entity its own telephone, geo or opening hours, or Google can file the hospital
+     number under his name (caller ID, Maps). */}}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["Physician", "MedicalBusiness"],
+  "@type": "IndividualPhysician",
   "@id": "https://drnorfaizal.com/#physician",
   "name": "Dr Nor Faizal Ahmad Bahuri",
   "alternateName": ["Dr Faizal Neurosurgeon", "Pakar Bedah Saraf Dr Nor Faizal"],
   "description": "Oxford-trained Consultant Neurosurgeon and Interventional Pain Specialist specialising in brain tumour surgery, paediatric neurosurgery, chronic migraine, and minimally invasive pain management at Tawakkal Specialist Hospital, Kuala Lumpur.",
   "url": "https://drnorfaizal.com/",
   "image": "https://drnorfaizal.com/profile.jpg",
-  "telephone": "+60340267777",
   "email": "hello@drnorfaizal.com",
   "medicalSpecialty": ["Neurological Surgery", "Pain Medicine", "Neuro-Oncology", "Pediatric Surgery"],
   "hasCredential": [
@@ -113,8 +116,9 @@
     }
   ],
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Oxford", "url": "https://www.ox.ac.uk" },
-  "worksFor": {
+  "practicesAt": {
     "@type": "Hospital",
+    "@id": "https://www.kpjhealth.com.my/tawakkal#hospital",
     "name": "Tawakkal Specialist Hospital",
     "address": {
       "@type": "PostalAddress",
@@ -127,7 +131,7 @@
     "url": "https://www.kpjhealth.com.my/tawakkal"
   },
   "hospitalAffiliation": [
-    { "@type": "Hospital", "name": "Tawakkal Specialist Hospital", "url": "https://www.kpjhealth.com.my/tawakkal" },
+    { "@id": "https://www.kpjhealth.com.my/tawakkal#hospital" },
     {
       "@type": "Hospital",
       "name": "Ampang Puteri Hospital",
@@ -143,17 +147,11 @@
   ],
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Jalan Pahang Barat, Pekeliling",
+    "streetAddress": "Doctor Suite 1, Level 5, Tawakkal Specialist Hospital, 1 Jalan Pahang Barat, Pekeliling",
     "addressLocality": "Kuala Lumpur",
     "postalCode": "53000",
     "addressCountry": "MY"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 3.1783, "longitude": 101.7036 },
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "16:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "12:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "00:00", "closes": "00:00" }
-  ],
   "availableService": [
     { "@type": "MedicalProcedure", "name": "Brain Tumour Surgery", "procedureType": "https://schema.org/SurgicalProcedure" },
     { "@type": "MedicalProcedure", "name": "Paediatric Brain Tumour Surgery", "procedureType": "https://schema.org/SurgicalProcedure" },
@@ -188,7 +186,7 @@
   "jobTitle": "Consultant Neurosurgeon and Interventional Pain Specialist",
   "url": "https://drnorfaizal.com/about/",
   "image": "https://drnorfaizal.com/profile.jpg",
-  "worksFor": { "@id": "https://drnorfaizal.com/#physician" },
+  "worksFor": { "@id": "https://www.kpjhealth.com.my/tawakkal#hospital" },
   "alumniOf": [
     { "@type": "CollegeOrUniversity", "name": "University of Oxford" },
     { "@type": "CollegeOrUniversity", "name": "Universiti Malaya" }
@@ -216,13 +214,7 @@
   "url": "https://drnorfaizal.com/",
   "name": "Dr Nor Faizal Ahmad Bahuri",
   "description": "Official website of Dr Nor Faizal Ahmad Bahuri, Consultant Neurosurgeon and Interventional Pain Specialist, Kuala Lumpur.",
-  "publisher": { "@id": "https://drnorfaizal.com/#physician" },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+60340267777",
-    "contactType": "appointment",
-    "availableLanguage": ["English", "Malay"]
-  }
+  "publisher": { "@id": "https://drnorfaizal.com/#physician" }
 }
 </script>
 {{ end }}

@@ -132,7 +132,7 @@ Bawa bersama imbasan MRI anda, senarai semua rawatan yang telah anda cuba, dan d
 
 **WhatsApp klinik:** [+6011-3723 5061](https://wa.me/601137235061?text=Hello%2C%20saya%20ingin%20membuat%20janji%20temu%20konsultasi%20untuk%20sakit%20belakang%20kronik.)
 **Tempah dalam talian:** [Portal Janji Temu Tawakkal](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri)
-**Hubungi klinik:** +603-4026 7777 samb. 5099
+**Hubungi Hospital Pakar Tawakkal:** +603-4026 7777, samb. 5099 (klinik Dr Nor Faizal)
 
 ## Rujukan
 

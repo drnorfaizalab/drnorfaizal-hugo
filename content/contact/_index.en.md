@@ -39,7 +39,7 @@ Dr Nor Faizal runs his main neurosurgery and pain clinic at Tawakkal Specialist 
 | Method | Contact Details |
 | :--- | :--- |
 | **Digital Appointment** | [Book Your Slot](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri) |
-| **Clinic Line** | [+603 4026 7777](tel:+60340267777) (Ext: **5099**) |
+| **Tawakkal Specialist Hospital** | [+603 4026 7777](tel:+60340267777), ask for ext **5099** (Dr Nor Faizal's clinic) |
 | **Official WhatsApp** | [+6011-3723 5061](https://wa.me/601137235061) |
 | **Official Email** | [hello@drnorfaizal.com](mailto:hello@drnorfaizal.com) |
 

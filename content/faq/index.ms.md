@@ -8,7 +8,7 @@ show_appointment_button: false
 lastmod: 2026-12-02
 faq_schema:
   - question: "Bagaimana saya membuat temujanji?"
-    answer: "Anda boleh menggunakan halaman temujanji di drnorfaizal.com/ms/temujanji, atau menghantar mesej WhatsApp ke +6011-3723 5061 dengan nama, nombor telefon dan hospital pilihan anda. Anda juga boleh menelefon klinik di +603-4026 7777 sambungan 5099."
+    answer: "Anda boleh menggunakan halaman temujanji di drnorfaizal.com/ms/temujanji, atau menghantar mesej WhatsApp ke +6011-3723 5061 dengan nama, nombor telefon dan hospital pilihan anda. Anda juga boleh menelefon Hospital Pakar Tawakkal di +603-4026 7777 dan minta sambungan 5099."
   - question: "Di mana dan bila saya boleh berjumpa Dr Faizal?"
     answer: "Tawakkal Specialist Hospital, Jalan Pahang Barat, Kuala Lumpur. Isnin hingga Jumaat, 9 pagi hingga 4 petang. Sabtu, 9 pagi hingga 12 tengah hari. Ampang Puteri Specialist Hospital, 1 Jalan Memanda 9, Taman Dato Ahmad Razali, 68000 Ampang, Selangor. Selasa dan Khamis, 2 hingga 4 petang, dengan temujanji sahaja. Saya hadir di sana apabila ada pesakit berdaftar. Jika tidak, saya berada di Tawakkal."
   - question: "Apa yang perlu saya bawa?"
@@ -31,7 +31,7 @@ Ramai pesakit bertanya perkara yang sama sebelum temujanji pertama. Saya kumpulk
 
 ## Bagaimana saya membuat temujanji?
 
-Anda boleh menggunakan [halaman temujanji]({{< relref "temujanji" >}}), atau menghantar mesej WhatsApp ke [+6011-3723 5061](https://wa.me/601137235061) dengan nama, nombor telefon dan hospital pilihan anda. Anda juga boleh menelefon klinik di [+603-4026 7777](tel:+60340267777) sambungan 5099.
+Anda boleh menggunakan [halaman temujanji]({{< relref "temujanji" >}}), atau menghantar mesej WhatsApp ke [+6011-3723 5061](https://wa.me/601137235061) dengan nama, nombor telefon dan hospital pilihan anda. Anda juga boleh menelefon Hospital Pakar Tawakkal di [+603-4026 7777](tel:+60340267777) dan minta sambungan 5099.
 
 ## Di mana dan bila saya boleh berjumpa Dr Faizal?
 

@@ -37,7 +37,7 @@ Dr Nor Faizal menjalankan klinik bedah saraf dan kesakitan utamanya di Hospital 
 | Kaedah | Maklumat Hubungan |
 | :--- | :--- |
 | **Temujanji Digital** | [Tempah Slot Anda](https://www.kpjhealth.com.my/dr-nor-faizal-ahmad-bahuri) |
-| **Talian Klinik** | [+603 4026 7777](tel:+60340267777) (Sambungan: **5099**) |
+| **Hospital Pakar Tawakkal** | [+603 4026 7777](tel:+60340267777), minta sambungan **5099** (klinik Dr Nor Faizal) |
 | **WhatsApp Rasmi** | [+6011-3723 5061](https://wa.me/601137235061) |
 | **E-mel Rasmi** | [hello@drnorfaizal.com](mailto:hello@drnorfaizal.com) |
 
