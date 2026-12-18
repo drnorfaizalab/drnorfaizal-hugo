@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{- /* Link-in-bio page for Instagram and TikTok. Own page, no third-party tool.
+       Posts are listed in data/bio_links.yaml. Visits are measured by GA4 like any page. */ -}}
+{{- $ms := eq .Lang "ms" -}}
+{{- $wa := .Site.Params.clinic_whatsapp | replaceRE `[^0-9]` "" -}}
+{{- $waText := cond $ms "Salam Dr, saya ingin membuat temujanji klinik." "Hello Dr, I would like to book a clinic appointment." -}}
+<section class="links-page">
+  <div class="container container-sm links-wrap">
+    <header class="links-head">
+      <p class="links-name">Dr Nor Faizal Ahmad Bahuri</p>
+      <p class="links-role">{{ if $ms }}Pakar Bedah Saraf · Kepala. Otak. Kesakitan.{{ else }}Consultant Neurosurgeon · Head. Brain. Pain.{{ end }}</p>
+    </header>
+
+    <h1 class="links-label">{{ if $ms }}Terkini{{ else }}Latest{{ end }}</h1>
+    <ul class="links-list">
+      {{- range .Site.Data.bio_links.featured }}
+      {{- $new := .new }}
+      {{- with $.Site.GetPage .page }}
+      <li><a class="links-item" href="{{ .RelPermalink }}">
+        {{- if $new }}<span class="links-new">{{ if $ms }}Baru{{ else }}New{{ end }}</span>{{ end -}}
+        <span class="links-item-title">{{ partial "page-heading.html" . }}</span>
+      </a></li>
+      {{- end }}
+      {{- end }}
+    </ul>
+
+    <div class="links-actions">
+      <a class="btn btn-primary links-btn" href="{{ .Site.Params.bookingURL }}" target="_blank" rel="noopener">{{ if $ms }}Buat temujanji (portal KPJ){{ else }}Book an appointment (KPJ portal){{ end }}</a>
+      <a class="btn btn-whatsapp links-btn" href="https://wa.me/{{ $wa }}?text={{ $waText | urlquery }}" target="_blank" rel="noopener">{{ if $ms }}WhatsApp klinik{{ else }}Clinic WhatsApp{{ end }}</a>
+      <a class="btn links-btn links-btn-plain" href="{{ "search/" | relLangURL }}">{{ if $ms }}Cari topik{{ else }}Search a topic{{ end }}</a>
+      <a class="btn links-btn links-btn-plain" href="{{ "/" | relLangURL }}">drnorfaizal.com</a>
+    </div>
+
+    <p class="links-note">{{ if $ms }}Untuk pendidikan sahaja. Kecemasan: hubungi 999.{{ else }}For education only. Emergency: call 999.{{ end }}</p>
+  </div>
+</section>
+{{ end }}

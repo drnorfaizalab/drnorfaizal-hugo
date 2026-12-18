@@ -1,0 +1,9 @@
+# Link-in-bio page (/pautan/ BM, /links/ EN). Newest first.
+# Add one entry per new post: the page path (content folder) and, if wanted, new: true.
+# The title comes from the page itself, in the visitor's language.
+featured:
+  - page: /expertise/cluster-headache
+    new: true
+  - page: /insights/sakit-kepala-selepas-urut-leher
+  - page: /expertise/neck-headache
+  - page: /expertise/chronic-migraine
