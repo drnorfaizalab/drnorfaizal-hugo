@@ -1,0 +1,46 @@
+# Search synonyms for the site search (BM and EN, plus common patient spellings).
+# Each group is a set of words or phrases that mean the same thing to a patient.
+# Typing any one of them also finds pages that use the others.
+# Keep entries lower case. To add a word patients use, add it to the right group.
+groups:
+  # Headache and migraine
+  - [headache, headaches, sakit kepala, kepala sakit, pening, pening kepala, migraine, migraines, migrain, migren, sakit kepala sebelah, head pain]
+  - [cluster headache, cluster, kluster, sakit kepala kluster, sphenopalatine, sfenopalatin, spg]
+  - [neck, leher, tengkuk, occipital, oksipital, cervicogenic, servikogenik, neck pain, sakit leher, tengkuk sakit]
+  - [massage, urut, urutan, mengurut]
+  - [trigeminal neuralgia, trigeminal, neuralgia trigeminal, sakit muka, facial pain, face pain, muka, mvd, microvascular decompression]
+  # Brain and tumours
+  - [tumour, tumor, tumours, tumors, ketumbuhan, barah, kanser, cancer, growth, benjolan]
+  - [brain tumour, brain tumor, tumor otak, ketumbuhan otak, barah otak, kanser otak, brain cancer]
+  - [meningioma, meningiomas, selaput otak]
+  - [glioma, glioblastoma, gbm, astrocytoma]
+  - [neurooncology, neuro-oncology, neuro oncology, neuro-onkologi, neuro onkologi]
+  - [child, children, kid, kids, kanak-kanak, kanak kanak, anak, budak, paediatric, pediatric]
+  - [brain, otak]
+  - [stroke, strok, angin ahmar, bleed, bleeding, haemorrhage, hemorrhage, pendarahan, berdarah, clot, blood clot, darah beku, hematoma]
+  - [fall, falls, jatuh, terjatuh, tergelincir]
+  - [skull, tempurung kepala, tengkorak, cranioplasty, kranioplasti]
+  - [craniotomy, kraniotomi, brain surgery, pembedahan otak, bedah otak]
+  # Spine and pain
+  - [back pain, sakit belakang, sakit pinggang, pinggang, lower back, back, belakang]
+  - [spine, spinal, tulang belakang, saraf tunjang]
+  - [slipped disc, disc, cakera, cakera tergelincir, herniated disc]
+  - [pinched nerve, nerve impingement, saraf tersepit, sciatica, siatika, kebas, numbness, tingling, cucuk-cucuk]
+  - [pain, sakit, kesakitan, nyeri]
+  - [chronic, kronik, berpanjangan]
+  - [injection, injections, suntikan, cucuk, block, nerve block, sekatan saraf, sekatan]
+  # General
+  - [surgery, surgeries, operation, operate, pembedahan, bedah, operasi, prosedur, procedure]
+  - [treatment, treatments, rawatan, merawat, therapy, terapi, ubat, medication, cure, sembuh]
+  - [symptom, symptoms, gejala, simptom, tanda, sign, signs, checklist, senarai semak]
+  - [red flag, red flags, bendera merah, tanda bahaya, warning sign, warning signs, bahaya, danger, serious, teruk, risau]
+  - [recovery, pemulihan, pulih, recover]
+  - [neurologist, neurologi, pakar neurologi, pakar saraf]
+  - [neurosurgeon, pakar bedah saraf, bedah saraf, neurosurgery, brain surgeon]
+  - [appointment, appointments, temujanji, temu janji, book, booking, tempah, consultation, konsultasi, rundingan, jumpa doktor, clinic, klinik]
+  - [cost, costs, price, harga, kos, fee, fees, yuran, bayaran, caj, charge, charges]
+  - [insurance, insurans, panel, guarantee letter, gl, takaful]
+  - [referral, refer, merujuk, surat rujukan, referring]
+  - [seizure, seizures, sawan, fits, epilepsy, epilepsi]
+  - [dizzy, dizziness, vertigo, pitam, berpinar]
+  - [where, lokasi, location, alamat, address, hospital, tawakkal]
